@@ -843,11 +843,11 @@ gather_hint.rule,galchamgol,gather_hint,조각, 도는 바늘이 금빛 칸에 �
 gather_more.1,galchamgol,gather_more,알림,더 캐냈다 · {item} ×{n},,확정,gather.js:100 금빛으로 더 캤을 때
 gather_rare.1,galchamgol,gather_rare,알림,{item} ×{n} · {rare}도 나왔다,,확정,gather.js:99 덤 재료가 나왔을 때
 gather.diary,galchamgol,gather,일기,흙을 살살 달래 가며 뿌리를 캤다. 서두르면 뿌리가 다친다고 엄마가 그랬다.,,확정,"region.js:11 gatherDiary(첫 칡뿌리 캐기, D-1529)"
-stamp_intro.1,전체,stamp_intro,너구리,"(손가락이 길게 벌어진 너구리 손바닥 자국.\n아빠 수첩 첫 장에 찍힌 손이랑 똑같다.)",,확정,"engine/field.js:1193 dadStampIntro(D-1202, 처음 찾은 도장 한 번)"
-stamp_intro.2,전체,stamp_intro,너구리,"(아빠가 그랬지. 보부상은 뒤에 올 사람 보라고\n쓸 만한 자리마다 길표를 남긴다고.)",,확정,engine/field.js:1194
-stamp_intro.3,전체,stamp_intro,너구리,"(아빠는 손바닥으로 남겼구나.\n이 길을 따라가면 아빠 손이 또 있겠다.)",,확정,engine/field.js:1195
+stamp_intro.1,전체,stamp_intro,너구리,(손가락이 길게 벌어진 너구리 손바닥 자국.\n아빠 수첩 첫 장에 찍힌 손이랑 똑같다.),,확정,"engine/field.js:1193 dadStampIntro(D-1202, 처음 찾은 도장 한 번)"
+stamp_intro.2,전체,stamp_intro,너구리,(아빠가 그랬지. 보부상은 뒤에 올 사람 보라고\n쓸 만한 자리마다 길표를 남긴다고.),,확정,engine/field.js:1194
+stamp_intro.3,전체,stamp_intro,너구리,(아빠는 손바닥으로 남겼구나.\n이 길을 따라가면 아빠 손이 또 있겠다.),,확정,engine/field.js:1195
 stamp_intro.4,전체,stamp_intro,너구리,(찾는 대로 수첩에 그려 두자.),,확정,engine/field.js:1196
-stamp_found.1,전체,stamp_found,속말,"아빠 손바닥 도장이다!\n여긴 무슨 표시일까? 수첩에 그려 두자.",,확정,"engine/field.js:1182 findStamp(D-706·D-1431, 처음 찾은 도장이 아닐 때)"
+stamp_found.1,전체,stamp_found,속말,아빠 손바닥 도장이다!\n여긴 무슨 표시일까? 수첩에 그려 두자.,,확정,"engine/field.js:1182 findStamp(D-706·D-1431, 처음 찾은 도장이 아닐 때)"
 stamp_recall.none,전체,stamp_recall,속말,수첩에 그려 둔 아빠 손이다.,,확정,engine/field.js:1165 stampRecall(수첩 글이 없을 때)
 kudzu_sight.1,galchamgol,kudzu_sight,너구리,(저게 엉킨 칡이구나…\n큰 뱀이 당산나무를 칭칭 감은 것 같아.),,확정,"regions/galchamgol/field.js:217 언덕에서 칡을 처음 봄(D-547, SIGHT_X 960)"
 kudzu_sight.2,galchamgol,kudzu_sight,너구리,(꽃 속에 보랏빛 알이 비쳐. 해머루야!\n무서워도… 가까이 가 보자.),,확정,regions/galchamgol/field.js:217
@@ -2941,6 +2941,988 @@ ui_feedback.scene_talk,전체,ui_feedback,화면,"대화: {who} ""{text}""",,확
 ui_feedback.scene_battle,전체,ui_feedback,화면,전투: {name},,확정,GDScript feedback_pad.gd:179
 ui_feedback.build,전체,ui_feedback,화면,판 {label},,확정,GDScript feedback_pad.gd:180
 ui_feedback.document_started,전체,ui_feedback,화면,새 문서: {path} (다음 저장부터 여기에 쌓입니다),,확정,GDScript feedback_pad.gd:319
-jt_morak_quern_ask.1,jangteo,jt_morak_quern_ask,모락,"시루는 깨었는데, 떡집 맷돌은 아직 금이 간 채야.\n설 지나면 쌀 갈러 오는 손님이 줄을 설 텐데.",,제안,"결정 D-1555 C++판: 김 올리기를 마친 뒤(morakPowder) 말을 걸면 한 번. 들은 뒤 교환 창에 맷돌 때우기 부탁(t_morak_quern)이 보인다"
+jt_morak_quern_ask.1,jangteo,jt_morak_quern_ask,모락,"시루는 깨었는데, 떡집 맷돌은 아직 금이 간 채야.\n설 지나면 쌀 갈러 오는 손님이 줄을 설 텐데.",,제안,결정 D-1555 C++판: 김 올리기를 마친 뒤(morakPowder) 말을 걸면 한 번. 들은 뒤 교환 창에 맷돌 때우기 부탁(t_morak_quern)이 보인다
 jt_morak_quern_ask.2,jangteo,jt_morak_quern_ask,모락,"고운 돌가루라도 있으면 물에 개어 금을 메우련만,\n이 장터엔 그런 게 없네.",,제안,
 jt_morak_quern_ask.3,jangteo,jt_morak_quern_ask,너구리,돌가루요? 돌너머 돌쇠 할배 작업장에 잔뜩 쌓여 있었어요.,,제안,
+ys_______engine_battle_names_l31.1,yeongsan,ys_______engine_battle_names_l31,서술,빠름 · 미끄러움,,제안,engine/battle-names.js:31; guards: typeof BATTLE_FORM_TRAITS!=='undefined'
+ys_______engine_battle_names_l31.2,yeongsan,ys_______engine_battle_names_l31,서술,"수달 · 미끄러지듯 빠르게 움직이고, 좁게 닿는다",,제안,engine/battle-names.js:31; guards: typeof BATTLE_FORM_TRAITS!=='undefined'
+ys_NAME_VOICES.1,yeongsan,ys_NAME_VOICES,서술,"가루 보부상! 이리 와 봐, 빨리!",,제안,engine/battle-names.js:36
+ys_NAME_VOICES.2,yeongsan,ys_NAME_VOICES,서술,"맞아, 가루 보부상! 내가 지었거든!",,제안,engine/battle-names.js:36
+ys_NAME_VOICES.3,yeongsan,ys_NAME_VOICES,서술,사뿐발 보부상… 나 여기 있어…,,제안,engine/battle-names.js:37
+ys_NAME_VOICES.4,yeongsan,ys_NAME_VOICES,서술,사뿐발 보부상! 발소리 작게!,,제안,engine/battle-names.js:37
+ys_NAME_VOICES.5,yeongsan,ys_NAME_VOICES,서술,"물소리 보부상, 이리 오너라.",,제안,engine/battle-names.js:38
+ys_NAME_VOICES.6,yeongsan,ys_NAME_VOICES,서술,"그래, 물소리 보부상. 물길은 네 손이 안다.",,제안,engine/battle-names.js:38
+ys_NAME_VOICES.7,yeongsan,ys_NAME_VOICES,서술,"까치밥 보부상, 이리 오너라.",,제안,engine/battle-names.js:39
+ys_NAME_VOICES.8,yeongsan,ys_NAME_VOICES,서술,"그래, 까치밥 보부상. 꼭대기 몇 알은 남길 줄 알지.",,제안,engine/battle-names.js:39
+ys_NAME_VOICES.9,yeongsan,ys_NAME_VOICES,서술,돌손아.,,제안,engine/battle-names.js:40
+ys_NAME_VOICES.10,yeongsan,ys_NAME_VOICES,서술,…그래. 돌손이로구나.,,제안,engine/battle-names.js:40
+ys_NAME_VOICES.11,yeongsan,ys_NAME_VOICES,서술,짐 동무! 이쪽 좀 받쳐 줘!,,제안,engine/battle-names.js:41
+ys_NAME_VOICES.12,yeongsan,ys_NAME_VOICES,서술,"그렇지, 짐 동무! 같이 받치자고!",,제안,engine/battle-names.js:41
+ys_NAME_VOICES.13,yeongsan,ys_NAME_VOICES,서술,"바람막이야, 이리 와 손 녹여라.",,제안,engine/battle-names.js:42
+ys_NAME_VOICES.14,yeongsan,ys_NAME_VOICES,서술,"그래, 바람막이. 바람 오는 쪽은 네가 막지.",,제안,engine/battle-names.js:42
+ys_NAME_VOICES.15,yeongsan,ys_NAME_VOICES,서술,연 건지는 손! 연이 또 걸렸어!,,제안,engine/battle-names.js:43
+ys_NAME_VOICES.16,yeongsan,ys_NAME_VOICES,서술,"맞아, 연 건지는 손! 네가 건졌잖아!",,제안,engine/battle-names.js:43
+ys_NAME_VOICES.17,yeongsan,ys_NAME_VOICES,서술,"한판 벗, 한 판 더 해야지?",,제안,engine/battle-names.js:44
+ys_NAME_VOICES.18,yeongsan,ys_NAME_VOICES,서술,"암, 우리 한판 벗이지.",,제안,engine/battle-names.js:44
+ys_NAME_VOICES.19,yeongsan,ys_NAME_VOICES,서술,"상단 막내, 장부 들고 이리 오너라.",,제안,engine/battle-names.js:45
+ys_NAME_VOICES.20,yeongsan,ys_NAME_VOICES,서술,…그래. 상단 막내다.,,제안,engine/battle-names.js:45
+ys_NAME_VOICES.21,yeongsan,ys_NAME_VOICES,서술,"…어이, 눈길 보부상.",,제안,engine/battle-names.js:46
+ys_NAME_VOICES.22,yeongsan,ys_NAME_VOICES,서술,…그래. 눈길 보부상.,,제안,engine/battle-names.js:46
+ys_NAME_VOICES.23,yeongsan,ys_NAME_VOICES,서술,"머, 멈춤이…? 거기 있어…?",,제안,engine/battle-names.js:47
+ys_NAME_VOICES.24,yeongsan,ys_NAME_VOICES,서술,"머, 멈춤이… 맞아. 넌 멈춰 줬잖아.",,제안,engine/battle-names.js:47
+ys_nameVoice_v1.1,yeongsan,ys_nameVoice_v1,서술,…{n_text}.,,제안,engine/battle-names.js:49; runtime expression: kind==='call'?'…'+n.text+'.':'…그래. '+n.text+'.'
+ys_nameVoice_v2.1,yeongsan,ys_nameVoice_v2,서술,…그래. {n_text}.,,제안,engine/battle-names.js:49; runtime expression: kind==='call'?'…'+n.text+'.':'…그래. '+n.text+'.'
+ys_nameCallBegin_v1.1,yeongsan,ys_nameCallBegin_v1,서술,다 풀린 적패지 끝에서 낯익은 숨소리가 난다.,,제안,engine/battle-names.js:83
+ys_nameCallBegin_v2.1,yeongsan,ys_nameCallBegin_v2,서술,붉은 적패지가 들린다. 갓 아래 어둠이 숨을 들이켠다.,,제안,engine/battle-names.js:83
+ys_nameCallFire_l98.1,yeongsan,ys_nameCallFire_l98,서술,(…아무 이름도 불리지 않았다.),,제안,engine/battle-names.js:99; guards: !held.length
+ys_nameCallFire_l101.1,yeongsan,ys_nameCallFire_l101,알림,(…부엉 영감님 장부의 빈 칸이 떠오른다.),,제안,engine/battle-names.js:101; guards: !held.length / G.f.jangteoArcsKid2||G.f.jangteoArcsKid3
+ys_nameCallFire_l104.1,yeongsan,ys_nameCallFire_l104,서술,(…이번엔 아무도 돌아보게 하지 못했다.),,제안,engine/battle-names.js:104; guards: !free.length
+ys_nameCallLine_l109.1,yeongsan,ys_nameCallLine_l109,서술,"""……, 이리 온.""",,제안,engine/battle-names.js:109; guards: c.final
+ys_nameCallLine_l109.2,yeongsan,ys_nameCallLine_l109,서술,"""……? 아빠다.""",,제안,engine/battle-names.js:109; guards: c.final
+ys_nameCallNarration_l114.1,yeongsan,ys_nameCallNarration_l114,서술,첫 번째 부름. 낯익은 목소리다.,,제안,engine/battle-names.js:114; guards: c.final
+ys_nameCallNarration_l114.2,yeongsan,ys_nameCallNarration_l114,서술,두 번째 부름. 산이 그 목소리를 되받는다.,,제안,engine/battle-names.js:114; guards: c.final
+ys_nameCallNarration_l114.3,yeongsan,ys_nameCallNarration_l114,서술,세 번째 부름. 붉은 붓이 먹을 찍는다.,,제안,engine/battle-names.js:114; guards: c.final
+ys_nameCallNarration.1,yeongsan,ys_nameCallNarration,서술,첫 번째 부름이 언 호수를 건너온다.,,제안,engine/battle-names.js:115
+ys_nameCallNarration.2,yeongsan,ys_nameCallNarration,서술,두 번째 부름. 산이 그 이름을 되받아 운다.,,제안,engine/battle-names.js:115
+ys_nameCallNarration.3,yeongsan,ys_nameCallNarration,서술,세 번째 부름. 붉은 붓이 먹을 찍는다.,,제안,engine/battle-names.js:115
+ys_nameCallEnd_l144.1,yeongsan,ys_nameCallEnd_l144,알림,"(…아빠 이름을 먹을 때, 아빠가 기억하던 것까지 먹었구나.)",,제안,engine/battle-names.js:148; guards: c.final / how==='frozen'
+ys_nameCallEnd_l144.2,yeongsan,ys_nameCallEnd_l144,알림,(아빠는 집 밖에선 그 이름을 안 불렀어.),,제안,engine/battle-names.js:153; guards: c.final / how==='frozen'
+ys_nameCallEnd_l144.3,yeongsan,ys_nameCallEnd_l144,알림,붓이 미끄러졌다. 새잎 빛을 묶은 붉은 낙관 매듭이 느슨해진다.,,제안,engine/battle-names.js:154; guards: c.final / how==='frozen'
+ys_nameCallEnd_l160.1,yeongsan,ys_nameCallEnd_l160,알림,(…세 번째가 오지 않았다.),,제안,engine/battle-names.js:161; guards: how==='cut'
+ys_nameCallEnd_l164_v1.1,yeongsan,ys_nameCallEnd_l164_v1,알림,"(…돌아보지 않았다. {n_text}, 지켰다.)",,제안,"engine/battle-names.js:166; guards: how==='kept'||how==='feather'; runtime expression: how==='feather'?'(…돌아보지 않았다. '+n.text+', 지켰다.)':'(…세 번째. 돌아보지 않았다.)'"
+ys_nameCallEnd_l164_v2.1,yeongsan,ys_nameCallEnd_l164_v2,알림,(…세 번째. 돌아보지 않았다.),,제안,engine/battle-names.js:166; guards: how==='kept'||how==='feather'
+ys_nameTake.1,yeongsan,ys_nameTake,알림,(…{n_text}? 누가 나를 그렇게 불렀더라.),,제안,engine/battle-names.js:182; runtime expression: '(…'+n.text+'? 누가 나를 그렇게 불렀더라.)'
+ys_nameCallStep_l204.1,yeongsan,ys_nameCallStep_l204,서술,"""아가!""",,제안,engine/battle-names.js:206; guards: c.k===3 / c.moved>limit / has('magpie_feather')&&!N.featherUsed
+ys_nameCallStep_l204.2,yeongsan,ys_nameCallStep_l204,서술,"(깃이 떨린다. 귓가에서 ""아가!"" 하는 소리가 겹친다.)",,제안,engine/battle-names.js:206; guards: c.k===3 / c.moved>limit / has('magpie_feather')&&!N.featherUsed
+ys_nameCallStep_l220.1,yeongsan,ys_nameCallStep_l220,알림,(…내 이름이다. 아빠 목소리로.),,제안,engine/battle-names.js:220; guards: c.k===1&&c.final
+ys_nameCallStep_l221.1,yeongsan,ys_nameCallStep_l221,알림,(세 번째엔… 돌아보지 말자.),,제안,engine/battle-names.js:221; guards: c.k===1&&c.final / c.k===1&&!N.taboo&&knows('lore:three_calls')
+ys_nameStep_l241.1,yeongsan,ys_nameStep_l241,알림,(…아무도 나를 부르지 않는다. 손이 내 손 같지 않다.),,제안,engine/battle-names.js:241; guards: hollow&&!N.hollow
+ys_nameReturnIds_l264_v1.1,yeongsan,ys_nameReturnIds_l264_v1,알림,"(…그래, 다 나였지.)",,제안,engine/battle-names.js:264; guards: texts.length
+ys_nameReturnIds_l264_v2.1,yeongsan,ys_nameReturnIds_l264_v2,알림,"(…{texts}. 그래, 나였지.)",,제안,"engine/battle-names.js:264; guards: texts.length; runtime expression: texts.length>1?'(…그래, 다 나였지.)':'(…'+texts[0]+'. 그래, 나였지.)'"
+ys_nameOnPartHit_l270.1,yeongsan,ys_nameOnPartHit_l270,서술,적패지를 쳤다! 부르던 소리가 끊겼다.,,제안,engine/battle-names.js:270; guards: m&&m.cut&&N.call&&N.call.k===2&&!N.call.final
+ys_nameOnPartHit_l271.1,yeongsan,ys_nameOnPartHit_l271,알림,찢긴 소매에서 쪽지 문 까마귀들이 흩어진다.,,제안,engine/battle-names.js:271; guards: p.id===B.E.names.body&&p.broken&&N.eaten.length
+ys_openNameMenu_l306.1,yeongsan,ys_openNameMenu_l306,서술,지금은 이름을 댈 틈이 없다.,,제안,engine/battle-names.js:306; guards: B.st!=='open'
+ys_openNameMenu.1,yeongsan,ys_openNameMenu,서술,어떤 이름을 댈까?,,제안,engine/battle-names.js:308
+ys_chooseName.1,yeongsan,ys_chooseName,서술,(나는 {jo_n_text}.),,제안,"engine/battle-names.js:321; runtime expression: '(나는 '+jo(n.text,'이다','다')+'.)'"
+ys_nameHitText.1,yeongsan,ys_nameHitText,서술,{jo_p_name} 쳤다. 잘 먹힌다!,,제안,"engine/battle-names.js:331; runtime expression: jo(p.name,'을','를')+' 쳤다. 잘 먹힌다!'"
+ys_NAME_CLUES.1,yeongsan,ys_NAME_CLUES,단서,"""눈 오던 밤에 섬의 그게 누굴 부르는데, 아줌마 목소리 같았어. 너구리 아저씨가 돌아보더라. 그 뒤로는 불러도 안 돌아봐.""",,제안,engine/core.js:395
+ys_NAME_CLUES.2,yeongsan,ys_NAME_CLUES,단서,아빠가 품에 안고 놓지 않는 손바닥만 한 나무 패. 끈은 엄마 매듭이다. 글씨 쪽은 아빠 가슴에 붙어 있다.,,제안,engine/core.js:397
+ys_NAME_CLUES.3,yeongsan,ys_NAME_CLUES,단서,"내가 앓아누웠던 그 여름, 엄마는 나를 살리려고 혼자 영산에 올라와, 내 이름을 쓴 명패를 엄마 매듭으로 신목에 매고 둔갑과 말을 값으로 냈다. 아빠는 그해 겨울 가진 귀한 것을 바치러 왔다가, 어둑차사가 엄마 목소리로 아빠 이름을 세 번 부르자 돌아봐 이름을 잃었다.",,제안,engine/core.js:400
+ys_disguise_ongdal.1,yeongsan,ys_disguise_ongdal,옹달 할미,(할미가 코를 킁킁거린다.)\n…낯선 짐승이구먼. 누구여.,,제안,engine/disguise.js:98
+ys_disguise_ongdal.2,yeongsan,ys_disguise_ongdal,옹달 할미,(할미가 코를 킁킁거린다.)\n…누구여. 냄새는 아는 냄샌데.,,제안,engine/disguise.js:98
+ys_disguise_ongdal.3,yeongsan,ys_disguise_ongdal,옹달 할미,…누구여.,,제안,engine/disguise.js:98
+ys_disguise_ongdal.4,yeongsan,ys_disguise_ongdal,옹달 할미,…그 꼬마구먼.,,제안,engine/disguise.js:99
+ys_disguise_ongdal.5,yeongsan,ys_disguise_ongdal,옹달 할미,…너구리구먼.,,제안,engine/disguise.js:99
+ys_disguise_salgeumi.1,yeongsan,ys_disguise_salgeumi,살금이,"너, 너였어? 귀가 다 쭈뼛했잖아.",,제안,engine/disguise.js:102
+ys_disguise_salgeumi.2,yeongsan,ys_disguise_salgeumi,살금이,너구리구나… 휴.,,제안,engine/disguise.js:102
+ys_disguise_dad.1,yeongsan,ys_disguise_dad,너구리,"아빠, 저예요.",,제안,engine/disguise.js:105
+ys_disguise_dad.2,yeongsan,ys_disguise_dad,너구리,"아빠, 저예요.",,제안,engine/disguise.js:105
+ys_disguise_dad.3,yeongsan,ys_disguise_dad,너구리,"저예요, 아빠.",,제안,engine/disguise.js:105
+ys_disguise_dad.4,yeongsan,ys_disguise_dad,아빠,(아빠가 낯선 짐승을 물끄러미 본다.\n누구냐고 묻는 눈이다.),,제안,engine/disguise.js:106
+ys_disguise_dad.5,yeongsan,ys_disguise_dad,아빠,(아빠가 짐짓 고개를 갸웃한다.\n어디서 온 손님이냐는 얼굴이다.),,제안,engine/disguise.js:106
+ys_disguise_dad.6,yeongsan,ys_disguise_dad,아빠,(아빠가 또 짐짓 고개를 갸웃한다.),,제안,engine/disguise.js:107
+ys_disguise_dad.7,yeongsan,ys_disguise_dad,아빠,(아빠가 보따리 끈의 잎사귀를 손가락으로 톡 친다.)\n…다 보인다.,,제안,engine/disguise.js:108
+ys_disguise_durumi.1,yeongsan,ys_disguise_durumi,두루미,(두루미는 고개를 돌리지 않는다.)\n…발소리가 낯설구나. 누구냐.,,제안,engine/disguise.js:112
+ys_disguise_durumi.2,yeongsan,ys_disguise_durumi,두루미,(두루미는 고개를 돌리지 않는다.)\n…발소리가 다르구나. 너냐?,,제안,engine/disguise.js:112
+ys_disguise_durumi.3,yeongsan,ys_disguise_durumi,두루미,…또 낯선 발소리구나.,,제안,engine/disguise.js:112
+ys_disguise_durumi.4,yeongsan,ys_disguise_durumi,두루미,"그래, 그 목소리다.",,제안,engine/disguise.js:113
+ys_disguise_durumi.5,yeongsan,ys_disguise_durumi,두루미,너구리 목소리로구나.,,제안,engine/disguise.js:113
+ys_disguise_y_bear_lullaby.1,yeongsan,ys_disguise_y_bear_lullaby,아기 곰,"누구야? 쉿, 엄마 자.",,제안,engine/disguise.js:115
+ys_disguise_y_bear_lullaby.2,yeongsan,ys_disguise_y_bear_lullaby,아기 곰,"누구야? 쉿, 엄마 자.",,제안,engine/disguise.js:115
+ys_disguise_y_bear_lullaby.3,yeongsan,ys_disguise_y_bear_lullaby,아기 곰,누구야? 쉿.,,제안,engine/disguise.js:115
+ys_disguise_y_bear_lullaby.4,yeongsan,ys_disguise_y_bear_lullaby,아기 곰,너였구나! 쉿.,,제안,engine/disguise.js:116
+ys_disguise_y_bear_lullaby.5,yeongsan,ys_disguise_y_bear_lullaby,아기 곰,너구리구나. 쉿.,,제안,engine/disguise.js:116
+ys_disguise_y_crow_direction.1,yeongsan,ys_disguise_y_crow_direction,잣까마귀,누구야?\n위에서 봐도 처음 보는 얼굴인데.,,제안,engine/disguise.js:118
+ys_disguise_y_crow_direction.2,yeongsan,ys_disguise_y_crow_direction,잣까마귀,누구야? 어디서 본 것 같기도 하고.,,제안,engine/disguise.js:118
+ys_disguise_y_crow_direction.3,yeongsan,ys_disguise_y_crow_direction,잣까마귀,또 누구야?,,제안,engine/disguise.js:118
+ys_disguise_y_crow_direction.4,yeongsan,ys_disguise_y_crow_direction,잣까마귀,"아, 너였구나.",,제안,engine/disguise.js:119
+ys_disguise_y_crow_direction.5,yeongsan,ys_disguise_y_crow_direction,잣까마귀,너구리였어?,,제안,engine/disguise.js:119
+ys_disguise_y_otter_wait.1,yeongsan,ys_disguise_y_otter_wait,낚시하는 수달,"쉿, 누구야? 물고기 놀라.",,제안,engine/disguise.js:121
+ys_disguise_y_otter_wait.2,yeongsan,ys_disguise_y_otter_wait,낚시하는 수달,"쉿, 누구야? 물고기 놀라.",,제안,engine/disguise.js:121
+ys_disguise_y_otter_wait.3,yeongsan,ys_disguise_y_otter_wait,낚시하는 수달,"쉿, 또 누구야?",,제안,engine/disguise.js:121
+ys_disguise_y_otter_wait.4,yeongsan,ys_disguise_y_otter_wait,낚시하는 수달,너였구나. 쉿.,,제안,engine/disguise.js:122
+ys_disguise_y_otter_wait.5,yeongsan,ys_disguise_y_otter_wait,낚시하는 수달,너구리구나. 쉿.,,제안,engine/disguise.js:122
+ys_dadStampIntro.1,yeongsan,ys_dadStampIntro,너구리,(손가락이 길게 벌어진 너구리 손바닥 자국.\n아빠 수첩 첫 장에 찍힌 손이랑 똑같다.),,제안,engine/field.js:1193
+ys_dadStampIntro.2,yeongsan,ys_dadStampIntro,너구리,(아빠가 그랬지. 보부상은 뒤에 올 사람 보라고\n쓸 만한 자리마다 길표를 남긴다고.),,제안,engine/field.js:1194
+ys_dadStampIntro.3,yeongsan,ys_dadStampIntro,너구리,(아빠는 손바닥으로 남겼구나.\n이 길을 따라가면 아빠 손이 또 있겠다.),,제안,engine/field.js:1195
+ys_dadStampIntro.4,yeongsan,ys_dadStampIntro,너구리,(찾는 대로 수첩에 그려 두자.),,제안,engine/field.js:1196
+ys_homeReply_jangteo_v1.1,yeongsan,ys_homeReply_jangteo_v1,너구리,(까치 어르신이 빈 떡보자기를 물고 돌아왔다.),,제안,regions/jangteo/story.js:1467
+ys_homeReply_jangteo_v2.1,yeongsan,ys_homeReply_jangteo_v2,너구리,(까치 어르신이 빈 보자기를 물고 돌아왔다.),,제안,regions/jangteo/story.js:1467
+ys_homeReply_jangteo.1,yeongsan,ys_homeReply_jangteo,너구리,(엄마가 빨아 갠 보자기에 말린 감 꼭지가 싸여 있다.),,제안,regions/jangteo/story.js:1468
+ys_homeReply_jangteo.2,yeongsan,ys_homeReply_jangteo,너구리,"(까치가 엄마처럼 날개를 볼에 대고 끄덕인다.\n그러고는 부리를 열었다가, 그냥 닫는다.)",,제안,regions/jangteo/story.js:1469
+ys_homeReply_jangteo.3,yeongsan,ys_homeReply_jangteo,너구리,(엄마가 아침마다 내 이름 앞에서 하던 거다.),,제안,regions/jangteo/story.js:1470
+ys_homeReply_jangteo_l1471.1,yeongsan,ys_homeReply_jangteo_l1471,너구리,(…그래도 설 떡은 맛있게 드셨구나.),,제안,regions/jangteo/story.js:1471; guards: gift?.seolTteok
+ys_SUMMER.1,yeongsan,ys_SUMMER,두루미,네가 앓던 그 여름이다.\n너구리 하나가 작은 배를 저어 건너왔다.,,제안,regions/yeongsan/cinematic.js:306
+ys_SUMMER.2,yeongsan,ys_SUMMER,두루미,혼자였다.\n품에 나무 패 하나만 안고서.,,제안,regions/yeongsan/cinematic.js:307
+ys_SUMMER.3,yeongsan,ys_SUMMER,두루미,아이가 숨이 넘어간다 했다.\n그 이름을 신목에 걸겠다고.,,제안,regions/yeongsan/cinematic.js:312
+ys_SUMMER.4,yeongsan,ys_SUMMER,두루미,값으로 제 둔갑과 말을 내놓았다.,,제안,regions/yeongsan/cinematic.js:313
+ys_SUMMER.5,yeongsan,ys_SUMMER,두루미,"제 손으로 가지에 매더구나.\n두 번 감고, 한 번 당겨서.",,제안,regions/yeongsan/cinematic.js:319
+ys_SUMMER.6,yeongsan,ys_SUMMER,두루미,그러고는 아이 이름을 한 번 불렀다.,,제안,regions/yeongsan/cinematic.js:325
+ys_SUMMER.7,yeongsan,ys_SUMMER,두루미,어미 몸에서 빛 두 줄기가 빠져나가\n나무로 들었다.,,제안,regions/yeongsan/cinematic.js:326
+ys_SUMMER.8,yeongsan,ys_SUMMER,두루미,어미는 절을 하고 돌아갔다.,,제안,regions/yeongsan/cinematic.js:337
+ys_SUMMER.9,yeongsan,ys_SUMMER,두루미,그날부터 나무가 그 아이 숨을 쥐었다.,,제안,regions/yeongsan/cinematic.js:338
+ys_SNOWFALL.1,yeongsan,ys_SNOWFALL,두루미,"그해 겨울 네 아비가 왔다.\n언 호수를 건너, 지게에 짐을 한가득 지고.",,제안,regions/yeongsan/cinematic.js:352
+ys_SNOWFALL.2,yeongsan,ys_SNOWFALL,두루미,어미 일을 다 듣고 왔다더구나.\n평생 장삿길에서 모은 것을 바치겠다고.,,제안,regions/yeongsan/cinematic.js:353
+ys_SNOWFALL.3,yeongsan,ys_SNOWFALL,두루미,그 무렵 그게 내려앉았다.\n먼저 신목을 부르더구나.,,제안,regions/yeongsan/cinematic.js:362
+ys_SNOWFALL.4,yeongsan,ys_SNOWFALL,두루미,나무는 대답할 줄 모르니…\n세 번째에 이름이 나갔지.,,제안,regions/yeongsan/cinematic.js:363
+ys_SNOWFALL.5,yeongsan,ys_SNOWFALL,두루미,그 뒤로 나무는 그냥 나무다.\n제가 신목인 줄도 잊었지.,,제안,regions/yeongsan/cinematic.js:364
+ys_SNOWFALL.6,yeongsan,ys_SNOWFALL,두루미,그다음엔 가지의 명패들을 불렀다.\n지켜 줄 나무가 없으니.,,제안,regions/yeongsan/cinematic.js:376
+ys_SNOWFALL.7,yeongsan,ys_SNOWFALL,두루미,세 번째마다 패가 하나씩\n끈째 끌려가 이름이 먹혔다.,,제안,regions/yeongsan/cinematic.js:377
+ys_SNOWFALL.8,yeongsan,ys_SNOWFALL,두루미,네 아비는 지고 온 것을 다 풀어 놓고\n제 이름을 대며 빌었다.,,제안,regions/yeongsan/cinematic.js:389
+ys_SNOWFALL.9,yeongsan,ys_SNOWFALL,두루미,나무는 받지 못했다.\n제 이름을 잃은 나무는 셈도 못 한다.,,제안,regions/yeongsan/cinematic.js:390
+ys_SNOWFALL.10,yeongsan,ys_SNOWFALL,두루미,아비는 남은 패 가운데 하나를 풀어 품에 안았다.\n네 어미 매듭이 매인 것.,,제안,regions/yeongsan/cinematic.js:401
+ys_SNOWFALL.11,yeongsan,ys_SNOWFALL,두루미,며칠이고 그걸 안고\n섬에 앉아 궁리하더구나.,,제안,regions/yeongsan/cinematic.js:402
+ys_SNOWFALL.12,yeongsan,ys_SNOWFALL,두루미,어느 밤 그게 네 아비 이름을 불렀다.\n네 어미 목소리로.,,제안,regions/yeongsan/cinematic.js:409
+ys_SNOWFALL.13,yeongsan,ys_SNOWFALL,두루미,나는 돌아보지 말라 했다.\n…세 번째가 왔다.,,제안,regions/yeongsan/cinematic.js:410
+ys_SNOWFALL.14,yeongsan,ys_SNOWFALL,두루미,아비가 돌아봤다.\n그 이름이 붉은 천에 적혔다.,,제안,regions/yeongsan/cinematic.js:411
+ys_SNOWFALL.15,yeongsan,ys_SNOWFALL,두루미,"아비는 이름이 많은 보부상이었는데,\n다 그 이름 하나에 매달려 있더구나.",,제안,regions/yeongsan/cinematic.js:422
+ys_SNOWFALL.16,yeongsan,ys_SNOWFALL,두루미,넋이 나간 채로도 그 패는 놓지 않았다.\n그걸 안고 호숫가 쪽으로 건너갔지.,,제안,regions/yeongsan/cinematic.js:423
+ys_LEDGER_NAMES.1,yeongsan,ys_LEDGER_NAMES,서술,말순,,제안,regions/yeongsan/enemies.js:52
+ys_LEDGER_NAMES.2,yeongsan,ys_LEDGER_NAMES,서술,갑돌,,제안,regions/yeongsan/enemies.js:53
+ys_LEDGER_NAMES.3,yeongsan,ys_LEDGER_NAMES,서술,봉순이,,제안,regions/yeongsan/enemies.js:54
+ys_LEDGER_NAMES.4,yeongsan,ys_LEDGER_NAMES,서술,순덕,,제안,regions/yeongsan/enemies.js:55
+ys_LEDGER_NAMES.5,yeongsan,ys_LEDGER_NAMES,서술,개똥이,,제안,regions/yeongsan/enemies.js:56
+ys_LEDGER_NAMES.6,yeongsan,ys_LEDGER_NAMES,서술,간난이,,제안,regions/yeongsan/enemies.js:57
+ys_LEDGER_NAMES.7,yeongsan,ys_LEDGER_NAMES,서술,바우,,제안,regions/yeongsan/enemies.js:58
+ys_LEDGER_NAMES.8,yeongsan,ys_LEDGER_NAMES,서술,삼월이,,제안,regions/yeongsan/enemies.js:59
+ys_LEDGER_NAMES.9,yeongsan,ys_LEDGER_NAMES,서술,막동이,,제안,regions/yeongsan/enemies.js:60
+ys_LEDGER_NAMES.10,yeongsan,ys_LEDGER_NAMES,서술,꽃분이,,제안,regions/yeongsan/enemies.js:61
+ys_freeFloorName_v1.1,yeongsan,ys_freeFloorName_v1,알림,닳은 이름이 하늘로 풀려 간다.,,제안,regions/yeongsan/enemies.js:75
+ys_freeFloorName_v2.1,yeongsan,ys_freeFloorName_v2,알림,"""{f_text}."" 이름이 신목 가지로 돌아가 감긴다.",,제안,"regions/yeongsan/enemies.js:75; runtime expression: f.old?'닳은 이름이 하늘로 풀려 간다.':f.to==='tree'?'""'+f.text+'."" 이름이 신목 가지로 돌아가 감긴다.':'""'+f.text+'."" 이름이 호숫가 쪽으로 날아간다.'"
+ys_freeFloorName_v3.1,yeongsan,ys_freeFloorName_v3,알림,"""{f_text}."" 이름이 호숫가 쪽으로 날아간다.",,제안,"regions/yeongsan/enemies.js:75; runtime expression: f.old?'닳은 이름이 하늘로 풀려 간다.':f.to==='tree'?'""'+f.text+'."" 이름이 신목 가지로 돌아가 감긴다.':'""'+f.text+'."" 이름이 호숫가 쪽으로 날아간다.'"
+ys_ropeBind.1,yeongsan,ys_ropeBind,서술,붉은 오랏줄이 손목을 감았다!,,제안,regions/yeongsan/enemies.js:392
+ys_chasaStrike_l402.1,yeongsan,ys_chasaStrike_l402,서술,솔기가 찢어졌다! 빛이 쏟아져 들어온다.,,제안,regions/yeongsan/enemies.js:402; guards: seam / seam.hits>=T().chasa_robe_tear_hits
+ys_chasaStrike_l399.1,yeongsan,ys_chasaStrike_l399,서술,탁! 솔기 틈이 벌어진다.,,제안,regions/yeongsan/enemies.js:403; guards: seam
+ys_chasaStrike_v1.1,yeongsan,ys_chasaStrike_v1,서술,탁! 오랏줄 올이 튀었다.,,제안,regions/yeongsan/enemies.js:409
+ys_chasaStrike_v2.1,yeongsan,ys_chasaStrike_v2,서술,탁! 오랏줄이 반쯤 끊겼다.,,제안,regions/yeongsan/enemies.js:409
+ys_ropeRelease_l415.1,yeongsan,ys_ropeRelease_l415,서술,오랏줄이 끊어졌다!,,제안,regions/yeongsan/enemies.js:415; guards: how==='cut'
+ys_ropeRelease_l417.1,yeongsan,ys_ropeRelease_l417,서술,오랏줄이 이름 하나를 묶어 끌고 간다.,,제안,regions/yeongsan/enemies.js:417; guards: n
+ys_ropeRelease_l418.1,yeongsan,ys_ropeRelease_l418,서술,오랏줄이 손목을 조이다 풀렸다.,,제안,regions/yeongsan/enemies.js:418; guards: n / B.st!=='end'
+ys_crowHit_l449.1,yeongsan,ys_crowHit_l449,서술,까마귀 한 마리가 이름을 물고 날아오른다.,,제안,regions/yeongsan/enemies.js:449; guards: n
+ys_LEDGER.1,yeongsan,ys_LEDGER,서술,적패지가 사방으로 풀린다. 먹은 목소리들이 한꺼번에 깨어난다.,,제안,regions/yeongsan/enemies.js:523
+ys_step_l642.1,yeongsan,ys_step_l642,서술,두 자락이 맞닿은 솔기에 빛 한 줄이 갈라진다.,,제안,regions/yeongsan/enemies.js:643; guards: b.ph==='wait' / !B.bullets.some(q=>q.k==='chasaHand'&&!q.dead)
+ys_step_l645.1,yeongsan,ys_step_l645,서술,빛이 닫힌다. 도포가 조여 온다.,,제안,regions/yeongsan/enemies.js:645; guards: b.ph==='lit' / b.t>=t.chasa_robe_tear_frames
+ys_step_l648.1,yeongsan,ys_step_l648,서술,도포가 이름 하나를 감싸 쥐고 풀린다.,,제안,regions/yeongsan/enemies.js:648; guards: b.ph==='squeeze' / b.t>=t.chasa_robe_squeeze_frames / n
+ys_step_l648.2,yeongsan,ys_step_l648,서술,도포가 조이다 풀렸다.,,제안,regions/yeongsan/enemies.js:648; guards: b.ph==='squeeze' / b.t>=t.chasa_robe_squeeze_frames / n / B.st!=='end'
+ys_chasaOpen_l741.1,yeongsan,ys_chasaOpen_l741,서술,(…도포 속에서 겨우 풀려났다.) {b_msg},,제안,regions/yeongsan/enemies.js:741; guards: freed&&B.mark; runtime expression: '(…도포 속에서 겨우 풀려났다.) '+B.msg
+ys_chasaOpenAt_l749.1,yeongsan,ys_chasaOpenAt_l749,서술,손 바로 곁 바닥에서 낯익은 이름이 떠오른다.,,제안,regions/yeongsan/enemies.js:752; guards: nameHollow()&&N&&N.eaten.length
+ys_chasaOpenAt_l753.1,yeongsan,ys_chasaOpenAt_l753,서술,새잎 빛을 묶은 낙관 매듭에 빈틈.,,제안,regions/yeongsan/enemies.js:753; guards: N&&N.finalDone&&N.bigOpen&&!S.seal&&!coreHidden()
+ys_chasaOpenAt_l754.1,yeongsan,ys_chasaOpenAt_l754,서술,갓 아래 새잎 빛이 드리운다.,,제안,regions/yeongsan/enemies.js:754; guards: !coreHidden()
+ys_chasaOpenAt_v1.1,yeongsan,ys_chasaOpenAt_v1,서술,닳아 읽히지 않는 이름 하나가 바닥에 떠오른다.,,제안,regions/yeongsan/enemies.js:759
+ys_chasaOpenAt_v2.1,yeongsan,ys_chasaOpenAt_v2,서술,바닥에서 낯익은 이름이 떠오른다.,,제안,regions/yeongsan/enemies.js:759
+ys_chasaOpenAt_v3.1,yeongsan,ys_chasaOpenAt_v3,서술,바닥에 이름 하나가 떠오른다.,,제안,regions/yeongsan/enemies.js:759
+ys_chasaHit_l765.1,yeongsan,ys_chasaHit_l765,알림,새잎 빛을 쳤다. 갓이 크게 흔들린다.,,제안,regions/yeongsan/enemies.js:765; guards: m.core&&!m.seal&&!p.broken
+ys_chasaHit.1,yeongsan,ys_chasaHit,서술,낙관 매듭을 쳤다! 갓이 크게 흔들린다.,,제안,regions/yeongsan/enemies.js:767
+ys_tickChasa_l790.1,yeongsan,ys_tickChasa_l790,알림,(새잎 빛… 맨 먼저 먹혔다던 신목 이름일까.),,제안,regions/yeongsan/enemies.js:791; guards: !S.revealed&&chasaPartsLeft()<=t.chasa_core_reveal
+ys_enemies.1,yeongsan,ys_enemies,서술,언 호수 위에 갓 쓴 그림자가 서 있다. 붉은 천이 바람도 없이 나부낀다.,,제안,regions/yeongsan/enemies.js:874
+ys_enemies.2,yeongsan,ys_enemies,서술,붉은 적패지가 오랏줄처럼 풀려 나온다.,,제안,regions/yeongsan/enemies.js:881
+ys_enemies.3,yeongsan,ys_enemies,서술,"적패지가 찢겼다. 오랏줄이 사라지고, 붓 자국이 흐려진다.",,제안,regions/yeongsan/enemies.js:881
+ys_enemies.4,yeongsan,ys_enemies,서술,소매가 날개처럼 펼쳐진다. 깃 속에서 까마귀 떼가 쏟아진다.,,제안,regions/yeongsan/enemies.js:882
+ys_enemies.5,yeongsan,ys_enemies,서술,소매가 뜯겼다. 까마귀 떼가 흩어져 더는 모이지 않는다.,,제안,regions/yeongsan/enemies.js:882
+ys_enemies.6,yeongsan,ys_enemies,서술,어둑차사가 도포 자락을 양쪽으로 펼친다. 안은 텅 빈 어둠이다.,,제안,regions/yeongsan/enemies.js:883
+ys_enemies.7,yeongsan,ys_enemies,서술,도포 자락이 찢겼다. 도포를 더는 펼치지 못한다.,,제안,regions/yeongsan/enemies.js:883
+ys_enemies.8,yeongsan,ys_enemies,서술,갓 아래 어둠이 숨을 들이켠다.,,제안,regions/yeongsan/enemies.js:884
+ys_enemies.9,yeongsan,ys_enemies,서술,갓 아래 어둠이 잠시 잠잠해진다.,,제안,regions/yeongsan/enemies.js:886
+ys_enemies.10,yeongsan,ys_enemies,서술,갓 아래 깊은 데는 아직 어둠뿐이다.,,제안,regions/yeongsan/enemies.js:887
+ys_enemies.11,yeongsan,ys_enemies,서술,어둠이 엷어지며 갓 아래 깊은 데서 새잎 빛이 비친다.,,제안,regions/yeongsan/enemies.js:888
+ys_calmWin_v1.1,yeongsan,ys_calmWin_v1,서술,어둑차사가 짚신을 신고 갓을 숙인다. 적패지를 내려놓고 북쪽 길로 걸어 사라진다. 풀린 붉은 천에서 이름들이 흩어진다.,,제안,regions/yeongsan/enemies.js:890
+ys_calmWin_v2.1,yeongsan,ys_calmWin_v2,서술,어둑차사가 주먹밥 앞에 갓을 숙인다. 적패지를 내려놓고 북쪽 길로 걸어 사라진다. 풀린 붉은 천에서 이름들이 흩어진다.,,제안,regions/yeongsan/enemies.js:890
+ys_enemies.12,yeongsan,ys_enemies,서술,"갓이 떨어진다. 그 아래는 텅 비어 있다. 새잎 빛이 섬 쪽으로 날아가고, 풀린 적패지에서 이름들이 흩어진다.",,제안,regions/yeongsan/enemies.js:892
+ys_enemies.13,yeongsan,ys_enemies,서술,어둠에 휩쓸려 호숫가로 밀려났다.,,제안,regions/yeongsan/enemies.js:893
+ys_faint.1,yeongsan,ys_faint,속말,눈보라에 밀려났다…,,제안,regions/yeongsan/field.js:183
+ys_onPickup_l186.1,yeongsan,ys_onPickup_l186,속말,아빠 곁에 새 짚신 한 켤레. 넋이 빠져도\n손은 길 떠날 신을 삼았구나.,,제안,regions/yeongsan/field.js:186; guards: a.item==='jipsin'&&CLASSIC&&!G.f.yJipsin
+ys_bringSpring.diary,yeongsan,ys_bringSpring,일기,붉은 천이 풀리고 신목이 제 이름을 되찾자 호수의 얼음이 풀렸다. 느티나무에 새잎이 돋고 산자락에 진달래가 폈다.,,제안,regions/yeongsan/field.js:191
+ys_bringSpring.1,yeongsan,ys_bringSpring,속말,봄이 왔다! 신목에 새잎이 났어!,,제안,regions/yeongsan/field.js:192
+ys_snowReason_l197.1,yeongsan,ys_snowReason_l197,서술,눈이 허리까지 찬다. 길손 움막의 날쌘에게 설피를 엮어 달라고 하자.,,제안,regions/yeongsan/field.js:223; guards: !CLASSIC
+ys_cliffBefore_l197.1,yeongsan,ys_cliffBefore_l197,서술,얼음 낭떠러지다. 호숫가로 내려갈 길을 못 찾겠다.\n이 산 짐승들은 어디로 다닐까?,,제안,regions/yeongsan/field.js:227; guards: !CLASSIC
+ys_cliffAfter_l197.1,yeongsan,ys_cliffAfter_l197,서술,낭떠러지다. 살금이가 눈을 털어 둔 디딤돌로 내려가자.,,제안,regions/yeongsan/field.js:228; guards: !CLASSIC
+ys_field_l197.1,yeongsan,ys_field_l197,서술,산양으로 눈 덮인 바위턱 디뎌 건너기,,제안,regions/yeongsan/field.js:332; guards: !CLASSIC
+ys_field_l197.2,yeongsan,ys_field_l197,속말,바위 벽이다. 내려온 디딤돌 바위턱으로 올라가자.,,제안,regions/yeongsan/field.js:341; guards: !CLASSIC
+ys_label_l197_v1.1,yeongsan,ys_label_l197_v1,서술,작은 배로 신목 섬에,,제안,regions/yeongsan/field.js:342; guards: !CLASSIC
+ys_label_l197_v2.1,yeongsan,ys_label_l197_v2,서술,언 호수를 걸어 신목 섬에,,제안,regions/yeongsan/field.js:342; guards: !CLASSIC
+ys_field_l197.3,yeongsan,ys_field_l197,속말,아빠가 기다리고 있다. 먼저 호숫가에서 말을 걸어 보자.,,제안,regions/yeongsan/field.js:343; guards: !CLASSIC
+ys_label_l197_v1.2,yeongsan,ys_label_l197_v1,서술,배를 타고 호숫가로,,제안,regions/yeongsan/field.js:349; guards: !CLASSIC
+ys_label_l197_v2.2,yeongsan,ys_label_l197_v2,서술,얼음길로 호숫가에 돌아가기,,제안,regions/yeongsan/field.js:349; guards: !CLASSIC
+ys_field_l197.4,yeongsan,ys_field_l197,서술,얼음 구멍에 쏙 들어갔다 나왔다. 빙어 두 마리를 물고 나왔다!,,제안,regions/yeongsan/field.js:372; guards: !CLASSIC
+ys_field_l197.5,yeongsan,ys_field_l197,서술,얼음 밑에 짚단이 걸려 있었다. 가을에 누가 떨어뜨렸나 보다.,,제안,regions/yeongsan/field.js:373; guards: !CLASSIC
+ys_field_l197.6,yeongsan,ys_field_l197,속말,아빠를 먼저 만나자.,,제안,regions/yeongsan/field.js:404; guards: !CLASSIC
+ys_field_l197.7,yeongsan,ys_field_l197,속말,얼음길이 물에 잠겼다. 오른쪽 선착장에서 배를 타자.,,제안,regions/yeongsan/field.js:407; guards: !CLASSIC
+ys_bringSpring_l197.diary,yeongsan,ys_bringSpring_l197,일기,얼음이 녹자 걸어서 건너온 얼음길이 물에 잠겼다. 호숫가로 돌아가려면 이제 배가 있어야 한다.,,제안,regions/yeongsan/field.js:429; guards: !CLASSIC
+ys_field_l197.8,yeongsan,ys_field_l197,서술,"와, 저기서 여기까지 왔네.\n엄마도 저 불빛 너머에 있겠지.",,제안,regions/yeongsan/field.js:433; guards: !CLASSIC
+ys_field_l197.9,yeongsan,ys_field_l197,서술,눈길 능선 끝 너럭바위에 서서 지나온 고을의 불빛을 보았다. 바위 위엔 지나간 이들이 얹은 작은 돌탑이 있었다. 산 안쪽으로 이어지는 바위턱도 보인다.,,제안,regions/yeongsan/field.js:433; guards: !CLASSIC
+ys_thought_l197_v1.1,yeongsan,ys_thought_l197_v1,서술,새잎이다. 물도 흐르네.\n엄마랑 같이 보고 싶다.,,제안,regions/yeongsan/field.js:436; guards: !CLASSIC
+ys_thought_l197_v2.1,yeongsan,ys_thought_l197_v2,서술,나뭇가지 끝이 통통하네.\n저 안에 잎이 있나?,,제안,regions/yeongsan/field.js:436; guards: !CLASSIC
+ys_field_l197.10,yeongsan,ys_field_l197,서술,금줄 두른 늙은 느티나무 곁에서 호수를 보았다. 겨울눈 안에 새잎이 숨어 있었다.,,제안,regions/yeongsan/field.js:437; guards: !CLASSIC
+ys_Rg_cover_title.1,yeongsan,ys_Rg_cover_title,서술,큰 장터에서 북쪽으로 닷새. 길이 끝나는 곳에 눈 덮인 영산이 있다. 꼭대기 호수 가운데 섬에 오래된 신목이 서 있다고 한다.,,제안,regions/yeongsan/region.js:14
+ys_Rg_cover_title.2,yeongsan,ys_Rg_cover_title,서술,"""값은 이미 치러졌다. 이번엔 내가 치른다."" 아빠의 메모가 보따리 속에서 바스락거린다.",,제안,regions/yeongsan/region.js:15
+ys_Rg_cover_title.3,yeongsan,ys_Rg_cover_title,서술,아빠는 여기 있다. 보따리 끈에 매단 짐표가 찬바람에 달그락거린다.,,제안,regions/yeongsan/region.js:16
+ys_Rg_cover_end.1,yeongsan,ys_Rg_cover_end,서술,아빠와 함께 봄 길을 걸어 집으로 돌아왔다.,,제안,regions/yeongsan/region.js:18
+ys_Rg_cover_end.2,yeongsan,ys_Rg_cover_end,서술,그날 밤.,,제안,regions/yeongsan/region.js:19
+ys_onStart.diary,yeongsan,ys_onStart,일기,영산에 왔다. 눈이 허리까지 쌓였다. 산 어귀 길손 움막에 불빛이 보인다.,,제안,regions/yeongsan/region.js:42
+ys_onStart_l44.1,yeongsan,ys_onStart_l44,너구리,(북쪽 영산이다.\n아빠가 마지막 편지에 간다고 적은 산.),,제안,regions/yeongsan/region.js:45; guards: !CLASSIC&&!G.f.yOpening
+ys_onStart_l44.2,yeongsan,ys_onStart_l44,너구리,(눈이 소리를 다 덮었다.\n내 숨소리밖에 안 들린다.),,제안,regions/yeongsan/region.js:46; guards: !CLASSIC&&!G.f.yOpening
+ys_onStart_l44.3,yeongsan,ys_onStart_l44,너구리,(…아빠도 이 눈을 밟고 올라갔겠지.\n이제 정말 가까이 왔다.),,제안,regions/yeongsan/region.js:47; guards: !CLASSIC&&!G.f.yOpening
+ys_region.1,yeongsan,ys_region,속말,눈 덮인 덤불 속 덩굴을 낫으로 벤다.,,제안,regions/yeongsan/region.js:107
+ys_crossIce.1,yeongsan,ys_crossIce,너구리,(얼음 위에 발자국 한 줄이 섬까지 나 있었다.\n아빠가 앉아 있던 바위에서 시작한 자국이다.),Rg.pics.dadPrints,제안,regions/yeongsan/region.js:147
+ys_crossIce.2,yeongsan,ys_crossIce,너구리,(그 발자국만 골라 밟고 건넜다.\n아빠가 날마다 오간 데라 얼음이 단단했다.),,제안,regions/yeongsan/region.js:148
+ys_crossIce.diary,yeongsan,ys_crossIce,일기,아빠가 앉아 있던 바위에서 섬 기슭까지 발자국 한 줄이 나 있었다. 날마다 섬까지 갔다가 되돌아온 자국이다. 그 발자국만 밟고 얼음을 건넜다.,,제안,regions/yeongsan/region.js:149
+ys_prepareBoat_l153.1,yeongsan,ys_prepareBoat_l153,너구리,아까 손본 자리다.,,제안,regions/yeongsan/region.js:153; guards: G.f[key]
+ys_prepareBoat_l154.1,yeongsan,ys_prepareBoat_l154,낚시하는 수달,둑에 둔 노부터 챙기자. 조금 앞에 있어.,,제안,regions/yeongsan/region.js:155; guards: part==='launch'&&(!G.f.yBoatOar||!G.f.yBoatRope)
+ys_prepareBoat_l154.2,yeongsan,ys_prepareBoat_l154,살금이,노 옆 고리도… 보고 와 줘. 내가 배를 잡고 있을게.,,제안,regions/yeongsan/region.js:155; guards: part==='launch'&&(!G.f.yBoatOar||!G.f.yBoatRope)
+ys_prepareBoat_v1.1,yeongsan,ys_prepareBoat_v1,낚시하는 수달,겨울엔 얼음 구멍만 봤지.\n이제 같이 호수에 나가자. 노는 여기 올려 뒀어.,Rg.pics[part],제안,regions/yeongsan/region.js:158
+ys_prepareBoat_v2.1,yeongsan,ys_prepareBoat_v2,낚시하는 수달,물에 뜨면 이젠 이 끈이 배를 잡아 줘야지.\n나중에 풀기 쉬운 고리를 만들자.,Rg.pics[part],제안,regions/yeongsan/region.js:158
+ys_prepareBoat_v3.1,yeongsan,ys_prepareBoat_v3,낚시하는 수달,우린 겨울마다 배를 둑에 올려 둬. 이번엔 네가 뒤를 받쳐 줄래?,Rg.pics[part],제안,regions/yeongsan/region.js:158
+ys_prepareBoat.1,yeongsan,ys_prepareBoat,살금이,"나, 나도 도울게. 물가 돌이라면 내가 잘 아니까.",,제안,regions/yeongsan/region.js:159
+ys_prepareBoat.2,yeongsan,ys_prepareBoat,일기,"둑에 올려 둔 노를 수달, 살금이와 함께 손봤다.",,제안,regions/yeongsan/region.js:160
+ys_prepareBoat.3,yeongsan,ys_prepareBoat,일기,배 묶는 고리를 새로 맸다. 살금이가 말뚝 곁을 눌러 줬다.,,제안,regions/yeongsan/region.js:160
+ys_prepareBoat.4,yeongsan,ys_prepareBoat,일기,"수달, 살금이와 작은 배를 물에 띄웠다.",,제안,regions/yeongsan/region.js:160
+ys_prepareBoat.diary,yeongsan,ys_prepareBoat,일기,{boat_part} 겨울에 걸어 건넌 얼음길이 봄 물길로 바뀌었다.,,제안,"regions/yeongsan/region.js:160; runtime expression: {oar:'둑에 올려 둔 노를 수달, 살금이와 함께 손봤다.',rope:'배 묶는 고리를 새로 맸다. 살금이가 말뚝 곁을 눌러 줬다.',launch:'수달, 살금이와 작은 배를 물에 띄웠다.'}[part]+' 겨울에 걸어 건넌 얼음길이 봄 물길로 바뀌었다.'"
+ys_prepareBoat_v1.2,yeongsan,ys_prepareBoat_v1,너구리,배가 떴다! 겨울에 못 본 호수도 보러 가자.,,제안,regions/yeongsan/region.js:161
+ys_prepareBoat_v2.2,yeongsan,ys_prepareBoat_v2,너구리,됐다. 다음 자리도 같이 보자.,,제안,regions/yeongsan/region.js:161
+ys_sail_l167.1,yeongsan,ys_sail_l167,낚시하는 수달,"배는 둑에 올려 뒀어. 노, 고리, 배 밑 차례로 같이 보자.",,제안,regions/yeongsan/region.js:168; guards: !returning&&!boatReady()
+ys_sail_l167.2,yeongsan,ys_sail_l167,살금이,마른 돌길로 걸어와. 나는 선착장에서 기다릴게.,,제안,regions/yeongsan/region.js:168; guards: !returning&&!boatReady()
+ys_sail_l170.1,yeongsan,ys_sail_l170,낚시하는 수달,물이 풀리자마자 살금이랑 노를 챙겨 왔어.\n봄마다 내가 타던 배야.,,제안,regions/yeongsan/region.js:171; guards: returning&&!G.f.yBoatReturn
+ys_sail_l170.2,yeongsan,ys_sail_l170,살금이,"너, 너도 타. 호숫가까지 데려다줄게.",,제안,regions/yeongsan/region.js:171; guards: returning&&!G.f.yBoatReturn
+ys_sail_l170.3,yeongsan,ys_sail_l170,낚시하는 수달,다음엔 네 손으로도 띄워 보자. 둑에 올릴 때 같이 들면 돼.,,제안,regions/yeongsan/region.js:171; guards: returning&&!G.f.yBoatReturn
+ys_sail.1,yeongsan,ys_sail,낚시하는 수달,이번엔 어느 길로 갈까?,,제안,regions/yeongsan/region.js:173
+ys_sail.c1,yeongsan,ys_sail,고르기,겨울에 걸어 건넌 길 따라 노를 젓는다,,제안,regions/yeongsan/region.js:173
+ys_sail.c2,yeongsan,ys_sail,고르기,앞서 건넌 물길로 바로 간다,,제안,regions/yeongsan/region.js:174
+ys_sail.c3,yeongsan,ys_sail,고르기,아직 물가를 더 본다,,제안,regions/yeongsan/region.js:175
+ys_voyage.diary,yeongsan,ys_voyage,일기,"수달, 살금이와 노를 저었다. 겨울에 아빠 발자국을 따라 걸어 건넌 길을 이번엔 배로 건넜다. 물길은 열렸고 둑에서 다시 배를 띄울 수 있다.",,제안,regions/yeongsan/region.js:180
+ys_voyage.1,yeongsan,ys_voyage,살금이,돌만 보던 길인데… 물 건너서 보니 다르네.,,제안,regions/yeongsan/region.js:182
+ys_voyage.2,yeongsan,ys_voyage,너구리,우리 발자국 있던 데로 배가 왔어.,,제안,regions/yeongsan/region.js:182
+ys_traceStamp.1,yeongsan,ys_traceStamp,서술,움막 문설주에 아빠 손바닥 도장이 있어.\n둘레에 서리꽃이 폈네.,,제안,regions/yeongsan/region.js:190
+ys_traceStamp.2,yeongsan,ys_traceStamp,서술,눈보라 치면 여기 들어와 묵으라는 표구나.\n눈을 털고 내 손으로 따라가 볼까?,,제안,regions/yeongsan/region.js:190
+ys_traceStamp.3,yeongsan,ys_traceStamp,서술,아빠 손 덕에 눈길에서도 이 문을 찾겠다.\n수첩에 옮겨 그려 두자.,,제안,regions/yeongsan/region.js:190
+ys_traceStamp.4,yeongsan,ys_traceStamp,서술,쉼바위 옆면에 아빠 손이 있어.\n윗면엔 지게 다리 받치던 홈이 패였고.,,제안,regions/yeongsan/region.js:192
+ys_traceStamp.5,yeongsan,ys_traceStamp,서술,지게 받쳐 두고 숨 돌리라는 표구나.\n무늬를 짚으면서 아빠가 보던 쪽으로 서 보자.,,제안,regions/yeongsan/region.js:192
+ys_traceStamp.6,yeongsan,ys_traceStamp,서술,여기 서니 지나온 길이 다 보여.\n아빠도 여기서 숨을 돌렸겠지.,,제안,regions/yeongsan/region.js:192
+ys_traceStamp.7,yeongsan,ys_traceStamp,서술,바위의 오래된 손 무늬와\n눈에 찍힌 새 발자국이 나란히 있어.,,제안,regions/yeongsan/region.js:193
+ys_traceStamp.8,yeongsan,ys_traceStamp,서술,무늬가 바람에 닳아 아주 옅다.\n미끄럽지 않은 바위 쪽에서부터 짚어 보자.,,제안,regions/yeongsan/region.js:193
+ys_traceStamp.9,yeongsan,ys_traceStamp,서술,호수 건너 신목 섬이 보이는 자리라는 표구나.\n아빠가 찾던 데가 저기야.,,제안,regions/yeongsan/region.js:193
+ys_traceStamp_l197.1,yeongsan,ys_traceStamp_l197,너구리,손끝으로 따라가 보고 수첩에 옮겨 그린 무늬다.,,제안,regions/yeongsan/region.js:197; guards: traced[s.id]
+ys_traceStamp_l201.1,yeongsan,ys_traceStamp_l201,너구리,(아빠 손바닥 도장이다!),,제안,regions/yeongsan/region.js:201; guards: fresh / l.length
+ys_traceStamp.c1,yeongsan,ys_traceStamp,고르기,손끝으로 무늬를 따라가 본다,,제안,regions/yeongsan/region.js:203
+ys_go.diary,yeongsan,ys_go,일기,아빠 도장의 홈을 손끝으로 짚어 보고 수첩에 옮겨 그렸다. {details_after_replace_n},,제안,"regions/yeongsan/region.js:205; runtime expression: '아빠 도장의 홈을 손끝으로 짚어 보고 수첩에 옮겨 그렸다. '+details.after.replace('\n',' ')"
+ys_go.1,yeongsan,ys_go,너구리,(손끝으로 홈을 따라간다. 아빠 손가락 끝이\n내 손가락보다 한 마디 길다.),,제안,regions/yeongsan/region.js:206
+ys_traceStamp.c2,yeongsan,ys_traceStamp,고르기,무늬는 찾았으니 나중에 볼게,,제안,regions/yeongsan/region.js:207
+ys_namesPost_l214.1,yeongsan,ys_namesPost_l214,너구리,(매끈하던 자리에 글씨가 돌아왔다.\n아빠 이름이다. 날쌘 아저씨 이름 바로 곁.),pic.namesPostBack,제안,regions/yeongsan/region.js:214; guards: Rg.namesBack()
+ys_namesPost_l215.1,yeongsan,ys_namesPost_l215,너구리,(빼곡한 이름 사이에 한 자리만 매끈하다.\n그 밑 짐 걸이엔 엄마 매듭.),pic.namesPost,제안,regions/yeongsan/region.js:215; guards: F.yNamesPost
+ys_namesPost.1,yeongsan,ys_namesPost,너구리,(움막 옆 기둥에 칼끝으로 새긴 이름이\n빼곡하다. 여기 묵어 간 보부상들이 남긴 거다.),pic.namesPost,제안,regions/yeongsan/region.js:216
+ys_namesPost.2,yeongsan,ys_namesPost,너구리,(날쌘 아저씨 이름도 있다. 그 곁에…\n한 자리만 매끈하다.),,제안,regions/yeongsan/region.js:217
+ys_namesPost.3,yeongsan,ys_namesPost,너구리,(내 짐표 앞면처럼.),,제안,regions/yeongsan/region.js:218
+ys_namesPost.4,yeongsan,ys_namesPost,너구리,"(그 밑 짐 걸이에 끈이 묶여 있다.\n두 번 감고, 한 번 당긴 매듭.)",,제안,regions/yeongsan/region.js:219
+ys_namesPost.5,yeongsan,ys_namesPost,너구리,(엄마가 가르쳐 준 보따리 매듭이다.\n…아빠가 여기 묵었구나.),,제안,regions/yeongsan/region.js:220
+ys_namesPost.diary,yeongsan,ys_namesPost,일기,길손 움막 옆 이름 새긴 기둥에 지나간 보부상들이 칼끝으로 새긴 이름이 빼곡했다. 날쌘 아저씨 이름 곁에 한 자리만 매끈했다. 내 짐표 앞면처럼. 그 밑 짐 걸이에 엄마가 가르쳐 준 매듭이 묶여 있었다. 아빠가 여기 묵었다.,,제안,regions/yeongsan/region.js:222
+ys_rest.1,yeongsan,ys_rest,호수 쪽 목소리,"""…곰실아.""",,제안,regions/yeongsan/region.js:231
+ys_rest.2,yeongsan,ys_rest,아기 곰,(아기 곰이 몸을 떤다.\n발이 얼음 쪽으로 움찔한다.),,제안,regions/yeongsan/region.js:232
+ys_rest.3,yeongsan,ys_rest,호수 쪽 목소리,"""곰실아아.""",,제안,regions/yeongsan/region.js:233
+ys_rest_v1.1,yeongsan,ys_rest_v1,너구리,(귀를 꼭 덮은 채 아기 곰을 끌어안았다.\n…세 번째다. 돌아보지 마.),,제안,regions/yeongsan/region.js:234
+ys_rest_v2.1,yeongsan,ys_rest_v2,너구리,(아기 곰 손을 꽉 쥐었다.\n…세 번째다. 돌아보지 마.),,제안,regions/yeongsan/region.js:234
+ys_rest.4,yeongsan,ys_rest,너구리,(바람 소리만 남았다.\n세 번째가 지나갔다.),,제안,regions/yeongsan/region.js:235
+ys_rest.5,yeongsan,ys_rest,아기 곰,…엄마 목소리였는데.,,제안,regions/yeongsan/region.js:236
+ys_rest.6,yeongsan,ys_rest,너구리,네 엄마는 저기 계셔.\n목소리는 저기서 안 났어.,,제안,regions/yeongsan/region.js:237
+ys_rest.7,yeongsan,ys_rest,아기 곰,(아기 곰이 문간의 엄마를 본다. 엄마는 돌아보지 않는다.)\n…엄마는 요즘 나를 안 불러.,,제안,regions/yeongsan/region.js:238
+ys_rest.8,yeongsan,ys_rest,너구리,(그놈은 아주머니 목소리를 안다.\n아주머니 이름을 먹었으니까.),,제안,regions/yeongsan/region.js:239
+ys_rest.9,yeongsan,ys_rest,너구리,(아빠도… 이렇게 돌아봤을까.),,제안,regions/yeongsan/region.js:240
+ys_finish.diary,yeongsan,ys_finish,일기,호숫가 마을에서 호수 쪽 목소리가 아기 곰을 엄마 목소리로 불렀다. 진짜 엄마는 문간에 앉아 꿈쩍도 안 했다. 아기 곰을 붙잡고 세 번째 부름까지 함께 버텼다. 세 번째가 지나가자 바람 소리만 남았다. 그것은 먹은 이름의 목소리로 부른다.,,제안,regions/yeongsan/region.js:242
+ys_block_l243_v1.1,yeongsan,ys_block_l243_v1,너구리,(날쌘 아저씨가 준 털토시를\n아기 곰 귀에 씌웠다.),,제안,regions/yeongsan/region.js:243; guards: ears
+ys_block_l243_v2.1,yeongsan,ys_block_l243_v2,너구리,(두 손으로 아기 곰 귀를 덮었다.),,제안,regions/yeongsan/region.js:243; guards: ears
+ys_block_l243.1,yeongsan,ys_block_l243,너구리,(아기 곰 앞을 막아서 손을 잡았다.)\n돌아보지 마. 세 번째가 데려가는 거래.,,제안,regions/yeongsan/region.js:244; guards: ears
+ys_lureScene.1,yeongsan,ys_lureScene,너구리,(곰 아주머니 문간에 아기 곰이 쪼그려 앉아 있다.\n아주머니는 돌아보지 않는다.),,제안,regions/yeongsan/region.js:245
+ys_lureScene.2,yeongsan,ys_lureScene,호수 쪽 목소리,"(호수 쪽에서 누가 부른다.)\n""곰실아… 곰실아, 이리 온.""",Rg.pics.lure,제안,regions/yeongsan/region.js:246
+ys_lureScene.3,yeongsan,ys_lureScene,아기 곰,엄마다!\n(아기 곰이 벌떡 일어나 얼음 쪽으로 걸어간다.),,제안,regions/yeongsan/region.js:247
+ys_lureScene.4,yeongsan,ys_lureScene,너구리,"(…엄마는 저기, 문간에 앉아 계신데?)",,제안,regions/yeongsan/region.js:248
+ys_lureScene.c1,yeongsan,ys_lureScene,고르기,아기 곰 귀를 막아 준다,,제안,regions/yeongsan/region.js:249
+ys_lureScene.c2,yeongsan,ys_lureScene,고르기,앞을 막고 같이 센다,,제안,regions/yeongsan/region.js:250
+ys_jipsinGive.diary,yeongsan,ys_jipsinGive,일기,호숫가 마을의 빈 지게 할아버지 곁에 짚 한 단을 놓았다. 할아버지는 돌아보지도 않고 짚신 한 켤레를 삼아 내 쪽으로 밀어 주었다. 이름을 잃어도 손은 안 잊었다.,,제안,regions/yeongsan/region.js:255
+ys_jipsinGive.1,yeongsan,ys_jipsinGive,너구리,(짚 한 단을 할아버지 무릎 곁에 놓았다.),,제안,regions/yeongsan/region.js:256
+ys_jipsinGive.2,yeongsan,ys_jipsinGive,빈 지게 할아버지,"(손이 짚을 집는다. 말없이, 빠르게 꼰다.\n짚신 한 켤레가 금세 삼아진다.)",,제안,regions/yeongsan/region.js:257
+ys_jipsinGive.3,yeongsan,ys_jipsinGive,빈 지게 할아버지,(다 삼은 짚신을 내 쪽으로 밀어 준다.\n돌아보지는 않는다.),,제안,regions/yeongsan/region.js:258
+ys_jipsinGive.4,yeongsan,ys_jipsinGive,너구리,{얻음 jipsin 1},,제안,regions/yeongsan/region.js:259
+ys_jipsinGive.5,yeongsan,ys_jipsinGive,너구리,(…손은 안 잊었구나.),,제안,regions/yeongsan/region.js:260
+ys_talkCub_l265.1,yeongsan,ys_talkCub_l265,아기 곰,…세 번째는 참았어.\n진짜 엄마는 언제 날 불러?,,제안,regions/yeongsan/region.js:265; guards: !Rg.namesBack()
+ys_talkCub_l266.1,yeongsan,ys_talkCub_l266,아기 곰,엄마가 세 번 불렀어! 히히.,,제안,regions/yeongsan/region.js:266; guards: F.wanderersDone?.[expansionKey('y_lost_bear')]
+ys_talkCub.1,yeongsan,ys_talkCub,아기 곰,엄마가 나 봐! 엄마한테 가 봐.\n(아기 곰이 문간 쪽으로 손짓한다.),,제안,regions/yeongsan/region.js:267
+ys_lost_y_lost_loom_winter.1,yeongsan,ys_lost_y_lost_loom_winter,너구리,아주머니?,,제안,regions/yeongsan/region.js:286
+ys_lost_y_lost_loom_winter.2,yeongsan,ys_lost_y_lost_loom_winter,물레 앞 아주머니,(돌아보지 않는다. 실도 없이 물레만 돈다.),,제안,regions/yeongsan/region.js:286
+ys_lost_y_lost_loom_spring.1,yeongsan,ys_lost_y_lost_loom_spring,순덕 아주머니,(물레를 멈추고 나를 본다.)\n…호수 쪽에서 내 이름이 날아왔어.,,제안,regions/yeongsan/region.js:287
+ys_lost_y_lost_loom_spring.2,yeongsan,ys_lost_y_lost_loom_spring,순덕 아주머니,"누가 ""순덕아"" 부르는 것처럼.\n겨울 내내 뭘 하고 살았는지 모르겠네.",,제안,regions/yeongsan/region.js:288
+ys_lost_y_lost_loom_spring.3,yeongsan,ys_lost_y_lost_loom_spring,너구리,물레 돌리셨어요. 실도 없이.,,제안,regions/yeongsan/region.js:289
+ys_lost_y_lost_loom_spring.4,yeongsan,ys_lost_y_lost_loom_spring,순덕 아주머니,…손은 안 잊었구나.,,제안,regions/yeongsan/region.js:290
+ys_lost_y_lost_loom_thanks.1,yeongsan,ys_lost_y_lost_loom_thanks,순덕 아주머니,"수달이 그러는데, 네가 섬에 건너갔다며.\n실 자으려고 모아 둔 솜이야. 가져가.",,제안,regions/yeongsan/region.js:291
+ys_lost_y_lost_loom_thanks.2,yeongsan,ys_lost_y_lost_loom_thanks,너구리,{얻음 eoksae_som 2},,제안,regions/yeongsan/region.js:291
+ys_lost_y_lost_loom_after.1,yeongsan,ys_lost_y_lost_loom_after,순덕 아주머니,(물레가 돈다. 이번엔 실이 감긴다.),,제안,regions/yeongsan/region.js:292
+ys_lost_y_lost_jige_winter.1,yeongsan,ys_lost_y_lost_jige_winter,빈 지게 할아버지,…어디 가던 길이더라.,,제안,regions/yeongsan/region.js:296
+ys_lost_y_lost_jige_winter.2,yeongsan,ys_lost_y_lost_jige_winter,너구리,"(지게를 지고 문간을 나섰다가, 도로 들어간다.)",,제안,regions/yeongsan/region.js:296
+ys_lost_y_lost_jige_winter_v1.1,yeongsan,ys_lost_y_lost_jige_winter_v1,너구리,(할아버지 손이 또 빈손으로 짚을 꼬는 시늉을 한다.),,제안,regions/yeongsan/region.js:297
+ys_lost_y_lost_jige_winter_v2.1,yeongsan,ys_lost_y_lost_jige_winter_v2,너구리,(문간에 앉아 빈손으로 짚을 꼬는 시늉을 한다.\n짚신 삼던 손이다. 짚은 다 떨어졌다.),,제안,regions/yeongsan/region.js:297
+ys_lost_y_lost_jige_winter_l298.c1,yeongsan,ys_lost_y_lost_jige_winter_l298,고르기,짚 한 단을 곁에 놓아 드린다,,제안,regions/yeongsan/region.js:298; guards: !G.f.yJipsin&&has('jip')&&ITEMS.jipsin
+ys_lost_y_lost_jige_winter_l298.c2,yeongsan,ys_lost_y_lost_jige_winter_l298,고르기,그냥 둔다,,제안,regions/yeongsan/region.js:298; guards: !G.f.yJipsin&&has('jip')&&ITEMS.jipsin
+ys_lost_y_lost_jige_spring.1,yeongsan,ys_lost_y_lost_jige_spring,갑돌 할아버지,(지게에 장작을 얹다 말고 나를 본다.)\n…장에 가던 길이었지. 이제 생각났다.,,제안,regions/yeongsan/region.js:299
+ys_lost_y_lost_jige_spring.2,yeongsan,ys_lost_y_lost_jige_spring,갑돌 할아버지,수달 녀석이 그러더구나.\n꼬마 보부상이 섬에 건너갔다고.,,제안,regions/yeongsan/region.js:300
+ys_lost_y_lost_jige_thanks.1,yeongsan,ys_lost_y_lost_jige_thanks,갑돌 할아버지,보부상이면 짐은 받아야지.\n불쏘시개다. 겨울 산엔 이만한 게 없어.,,제안,regions/yeongsan/region.js:301
+ys_lost_y_lost_jige_thanks.2,yeongsan,ys_lost_y_lost_jige_thanks,너구리,{얻음 solbang 3},,제안,regions/yeongsan/region.js:301
+ys_lost_y_lost_jige_after.1,yeongsan,ys_lost_y_lost_jige_after,갑돌 할아버지,장에 갔다 오마. 겨울에 못 간 몫까지.,,제안,regions/yeongsan/region.js:302
+ys_lost_y_lost_kid_winter.1,yeongsan,ys_lost_y_lost_kid_winter,문간 아이,내 이름 알아? …나도 몰라.,,제안,regions/yeongsan/region.js:304
+ys_lost_y_lost_kid_winter.2,yeongsan,ys_lost_y_lost_kid_winter,너구리,(아이가 문지르는 문패가 하얗다.\n글씨 자리만 매끈하다.),,제안,regions/yeongsan/region.js:304
+ys_lost_y_lost_kid_winter.3,yeongsan,ys_lost_y_lost_kid_winter,너구리,(…내 짐표 앞면이랑 똑같다.),,제안,regions/yeongsan/region.js:304
+ys_lost_y_lost_kid_spring.1,yeongsan,ys_lost_y_lost_kid_spring,봉순이,나 봉순이야! 봉순이!,,제안,regions/yeongsan/region.js:305
+ys_lost_y_lost_kid_spring.2,yeongsan,ys_lost_y_lost_kid_spring,봉순이,문패에 써 있잖아! 봐 봐!,,제안,regions/yeongsan/region.js:305
+ys_lost_y_lost_kid_spring.3,yeongsan,ys_lost_y_lost_kid_spring,너구리,(문패에 먹 글씨가 또렷하다.),,제안,regions/yeongsan/region.js:305
+ys_lost_y_lost_kid_thanks.1,yeongsan,ys_lost_y_lost_kid_thanks,봉순이,수달 아저씨가 그러는데 너 덕분이래.\n이거 줄게. 내가 제일 아끼는 거.,,제안,regions/yeongsan/region.js:306
+ys_lost_y_lost_kid_thanks.2,yeongsan,ys_lost_y_lost_kid_thanks,너구리,{얻음 gongi 1},,제안,regions/yeongsan/region.js:306
+ys_lost_y_lost_kid_after.1,yeongsan,ys_lost_y_lost_kid_after,봉순이,"봉순아! 봉순아!\n…헤헤, 내가 나 불렀어.",,제안,regions/yeongsan/region.js:307
+ys_lost_y_lost_bear_winter.1,yeongsan,ys_lost_y_lost_bear_winter,너구리,아주머니?,,제안,regions/yeongsan/region.js:312
+ys_lost_y_lost_bear_winter.2,yeongsan,ys_lost_y_lost_bear_winter,문간 곰 아주머니,(돌아보지 않는다. 빈 바구니에\n도토리를 넣는 시늉만 되풀이한다.),,제안,regions/yeongsan/region.js:312
+ys_lost_y_lost_bear_spring.1,yeongsan,ys_lost_y_lost_bear_spring,말순 아주머니,(아주머니가 문간에서 벌떡 일어난다.)\n곰실아!,,제안,regions/yeongsan/region.js:313
+ys_lost_y_lost_bear_spring.2,yeongsan,ys_lost_y_lost_bear_spring,아기 곰,(아기 곰이 귀를 쫑긋 세우더니… 꾹 참는다.),,제안,regions/yeongsan/region.js:314
+ys_lost_y_lost_bear_spring.3,yeongsan,ys_lost_y_lost_bear_spring,말순 아주머니,곰실아! …곰실아?,,제안,regions/yeongsan/region.js:315
+ys_lost_y_lost_bear_spring.4,yeongsan,ys_lost_y_lost_bear_spring,너구리,(…둘.),,제안,regions/yeongsan/region.js:316
+ys_lost_y_lost_bear_spring.5,yeongsan,ys_lost_y_lost_bear_spring,말순 아주머니,곰실아아! 엄마 여기 있잖아!,,제안,regions/yeongsan/region.js:317
+ys_lost_y_lost_bear_spring.6,yeongsan,ys_lost_y_lost_bear_spring,아기 곰,"(세 번째에, 아기 곰이 돌아보며 달려간다.)\n엄마는 세 번 불렀어!",,제안,regions/yeongsan/region.js:318
+ys_lost_y_lost_bear_spring.7,yeongsan,ys_lost_y_lost_bear_spring,너구리,"(그것의 세 번은 데려가고,\n엄마의 세 번은 데려온다.)",,제안,regions/yeongsan/region.js:319
+ys_lost_y_lost_bear_spring.8,yeongsan,ys_lost_y_lost_bear_spring,말순 아주머니,(아주머니가 아기 곰을 꼭 끌어안는다.)\n…겨울 내내 엄마가 어디 가 있었나 몰라.,,제안,regions/yeongsan/region.js:320
+ys_lost_y_lost_bear_thanks_l321.1,yeongsan,ys_lost_y_lost_bear_thanks_l321,아기 곰,"엄마, 얘가 나 붙잡아 줬어.\n호수 쪽 목소리 따라가려고 할 때.",,제안,regions/yeongsan/region.js:321; guards: G.f.yLureDone
+ys_lost_y_lost_bear_thanks.1,yeongsan,ys_lost_y_lost_bear_thanks,말순 아주머니,…그랬구나. 굴에 넣어 두려던 겨울 도토리야.\n굴은 다음 겨울에나 가지 뭐.,,제안,regions/yeongsan/region.js:322
+ys_lost_y_lost_bear_thanks.2,yeongsan,ys_lost_y_lost_bear_thanks,너구리,{얻음 acorn 3},,제안,regions/yeongsan/region.js:322
+ys_lost_y_lost_bear_after.1,yeongsan,ys_lost_y_lost_bear_after,말순 아주머니,곰실아! 밥 먹자!,,제안,regions/yeongsan/region.js:323
+ys_lost_y_lost_bear_after.2,yeongsan,ys_lost_y_lost_bear_after,아기 곰,(한 번에 돌아본다.)\n밥은 한 번만 불러도 돼!,,제안,regions/yeongsan/region.js:323
+ys_get.1,yeongsan,ys_get,서술,호숫가 끝에 누가 앉아 있다. 먼저 가 보자.,,제안,regions/yeongsan/region.js:339
+ys_namesSaid_v1.1,yeongsan,ys_namesSaid_v1,서술,{l_join}…\n그렇게들 불러요.,,제안,regions/yeongsan/story.js:14; runtime expression: l.length?l.join('… ')+'…\n그렇게들 불러요.':'그냥… 꼬마요.'
+ys_namesSaid_v2.1,yeongsan,ys_namesSaid_v2,서술,그냥… 꼬마요.,,제안,regions/yeongsan/story.js:14
+ys_SALG_LINES.1,yeongsan,ys_SALG_LINES,살금이,"귀, 귀를 세우면 멈춰 줘.",,제안,regions/yeongsan/story.js:17
+ys_SALG_LINES.2,yeongsan,ys_SALG_LINES,살금이,"나, 발소리에 잘 놀라… 살살 와 줘.",,제안,regions/yeongsan/story.js:17
+ys_SALG_LINES.3,yeongsan,ys_SALG_LINES,살금이,"자, 잠깐… 무슨 소리야?",,제안,regions/yeongsan/story.js:18
+ys_SALG_LINES.4,yeongsan,ys_SALG_LINES,살금이,어… 풀은 그만 뜯고 들어 볼게. 잠깐 멈춰 줘.,,제안,regions/yeongsan/story.js:18
+ys_SALG_LINES.5,yeongsan,ys_SALG_LINES,살금이,응… 그렇게 살금살금 와 줘.,,제안,regions/yeongsan/story.js:19
+ys_SALG_LINES.6,yeongsan,ys_SALG_LINES,살금이,"이, 이제 가까이 와도 괜찮아.",,제안,regions/yeongsan/story.js:19
+ys_SALG_LINES.7,yeongsan,ys_SALG_LINES,살금이,"히익! 까, 깜짝이야…",,제안,regions/yeongsan/story.js:20
+ys_SALG_LINES.8,yeongsan,ys_SALG_LINES,살금이,"자, 잠깐! 발소리 좀…!",,제안,regions/yeongsan/story.js:20
+ys_SALG_LINES.9,yeongsan,ys_SALG_LINES,살금이,"휴… 조, 조금만 늦게 멈췄어도 놀랐겠어.",,제안,regions/yeongsan/story.js:21
+ys_SALG_LINES.10,yeongsan,ys_SALG_LINES,살금이,휴… 멈춰 줘서 다행이야.,,제안,regions/yeongsan/story.js:21
+ys_salgSay.1,yeongsan,ys_salgSay,알림,살금이: {a_math_floor_math_random_a_length},,제안,regions/yeongsan/story.js:23; runtime expression: '살금이: '+a[Math.floor(Math.random()*a.length)]
+ys_talkNal_l31.1,yeongsan,ys_talkNal_l31,날쌘,…여기까지 왔네.,,제안,regions/yeongsan/story.js:33; guards: !F.nalYTalk
+ys_talkNal_l31.2,yeongsan,ys_talkNal_l31,날쌘,"이 고갯길, 나도 넘을 때마다\n숨이 턱까지 차.",,제안,regions/yeongsan/story.js:33; guards: !F.nalYTalk
+ys_talkNal_l31.3,yeongsan,ys_talkNal_l31,날쌘,눈이 허리까지 쌓였어. 그 발로는 어림없어.\n설피를 엮어 주지.,,제안,regions/yeongsan/story.js:33; guards: !F.nalYTalk
+ys_talkNal_l31.4,yeongsan,ys_talkNal_l31,날쌘,다래 덩굴 둘이랑 짚 한 단.\n그것만 가져와.,,제안,regions/yeongsan/story.js:35; guards: !F.nalYTalk
+ys_nalPostAsk.1,yeongsan,ys_nalPostAsk,너구리,이름 새긴 기둥에 아저씨 이름 옆자리요.\n거기만 매끈해요.,,제안,regions/yeongsan/story.js:41
+ys_nalPostAsk.2,yeongsan,ys_nalPostAsk,날쌘,"기둥? …아, 거기.",,제안,regions/yeongsan/story.js:42
+ys_nalPostAsk.3,yeongsan,ys_nalPostAsk,날쌘,누가 새겼어. 분명 나랑 같이 새겼는데.\n이름이… 안 떠올라.,,제안,regions/yeongsan/story.js:43
+ys_nalPostAsk.4,yeongsan,ys_nalPostAsk,날쌘,(날쌘이 제 머리를 툭 친다.)\n…늙었나. 별꼴이야.,,제안,regions/yeongsan/story.js:44
+ys_nalPostAsk.5,yeongsan,ys_nalPostAsk,너구리,(날쌘 아저씨도 그 이름만 기억을 못 한다.),,제안,regions/yeongsan/story.js:45
+ys_nalAskChoices_l50.c1,yeongsan,ys_nalAskChoices_l50,고르기,아빠를 어떻게 알아요?,,제안,regions/yeongsan/story.js:50; guards: !F.yArcsNal4
+ys_nalAskChoices_l51.c1,yeongsan,ys_nalAskChoices_l51,고르기,아빠가 위에 있는 걸 어떻게 알아요?,,제안,regions/yeongsan/story.js:51; guards: !F.yArcsNal4 / !F.yNalAutumn
+ys_nalAskChoices_l53.c1,yeongsan,ys_nalAskChoices_l53,고르기,아빠를 만났다고 말한다,,제안,regions/yeongsan/story.js:53; guards: F.yArcsNal4&&F.dadDone&&!Rg.namesBack()&&!F.yArcsNalDad1
+ys_nalAskChoices_l54.c1,yeongsan,ys_nalAskChoices_l54,고르기,아빠 말을 전한다,,제안,regions/yeongsan/story.js:54; guards: F.yArcsNalDad2&&!F.yArcsNalDad3
+ys_nalPostChoice_l58.c1,yeongsan,ys_nalPostChoice_l58,고르기,이름 새긴 기둥의 매끈한 자리를 묻는다,,제안,regions/yeongsan/story.js:58; guards: G.f.yNamesPost&&!G.f.yNalPost&&!Rg.namesBack()
+ys_nalMenu_l61.c1,yeongsan,ys_nalMenu_l61,고르기,보따리를 펼친다,,제안,regions/yeongsan/story.js:63; guards: !CLASSIC&&F.nalYDone
+ys_nalMenu_l64.c1,yeongsan,ys_nalMenu_l64,고르기,지게에 매달린 대추 꾸러미를 묻는다,,제안,regions/yeongsan/story.js:64; guards: !CLASSIC&&F.nalYDone / !F.yCraftJujube
+ys_nalMenu_l61.c2,yeongsan,ys_nalMenu_l61,고르기,산길로 간다,,제안,regions/yeongsan/story.js:66; guards: !CLASSIC&&F.nalYDone
+ys_nalMenu_l61_v1.1,yeongsan,ys_nalMenu_l61_v1,날쌘,설피에 눈이 꽉 붙었네. 털고 가.\n그 눈도 무게야. 공짜로 지고 다닐 거야?,,제안,regions/yeongsan/story.js:68; guards: !CLASSIC&&F.nalYDone
+ys_nalMenu_l61_v2.1,yeongsan,ys_nalMenu_l61_v2,날쌘,설피 잘 맞지? 내가 엮었으니까.\n…값은 이미 받았어.,,제안,regions/yeongsan/story.js:68; guards: !CLASSIC&&F.nalYDone
+ys_nalMenu_l70.c1,yeongsan,ys_nalMenu_l70,고르기,보따리를 펼친다,,제안,regions/yeongsan/story.js:71; guards: F.nalYDone
+ys_nalMenu_l72.c1,yeongsan,ys_nalMenu_l72,고르기,산길로 간다,,제안,regions/yeongsan/story.js:72; guards: F.nalYDone / c.length>1
+ys_nalMenu_l72.1,yeongsan,ys_nalMenu_l72,날쌘,설피 잘 맞지? 내가 엮었으니까.,,제안,regions/yeongsan/story.js:72; guards: F.nalYDone / c.length>1
+ys_nalMenu_l70.1,yeongsan,ys_nalMenu_l70,날쌘,설피 잘 맞지? 내가 엮었으니까.\n…값은 이미 받았어.,,제안,regions/yeongsan/story.js:73; guards: F.nalYDone
+ys_nalMenu.c1,yeongsan,ys_nalMenu,고르기,보따리를 펼친다,,제안,regions/yeongsan/story.js:75
+ys_nalMenu.c2,yeongsan,ys_nalMenu,고르기,그만두기,,제안,regions/yeongsan/story.js:75
+ys_nalMenu_l76_v1.1,yeongsan,ys_nalMenu_l76_v1,날쌘,다 모았네. 이리 줘.,,제안,regions/yeongsan/story.js:77; guards: arcs()
+ys_nalMenu_l76_v2.1,yeongsan,ys_nalMenu_l76_v2,날쌘,다래 덩굴 둘. 재료 없이 엮는 재주는\n나도 없어.,,제안,regions/yeongsan/story.js:77; guards: arcs()
+ys_nalMenu_l76_v3.1,yeongsan,ys_nalMenu_l76_v3,날쌘,짚 하나면 돼.\n…그것도 없으면 내 꼬리털이라도 뽑게?,,제안,regions/yeongsan/story.js:77; guards: arcs()
+ys_nalMenu_v1.1,yeongsan,ys_nalMenu_v1,날쌘,재료는 다 모았네. 이리 줘 봐.,,제안,regions/yeongsan/story.js:79
+ys_nalMenu_v2.1,yeongsan,ys_nalMenu_v2,날쌘,다래 덩굴 둘. 재료 없이 엮는 재주는\n나도 없어.,,제안,regions/yeongsan/story.js:79
+ys_nalMenu_v3.1,yeongsan,ys_nalMenu_v3,날쌘,짚 하나만 가져와.\n…그것도 없으면 내 꼬리털이라도 뽑게?,,제안,regions/yeongsan/story.js:79
+ys_craftJujube_l85.1,yeongsan,ys_craftJujube_l85,날쌘,말린 대추야. 움막 장작 묶을 끈이 모자라서\n다래 덩굴 하나에 대추 둘로 바꿀까 했지.,,제안,regions/yeongsan/story.js:86; guards: !has('darae_vine')
+ys_craftJujube.1,yeongsan,ys_craftJujube,날쌘,말린 대추야. 움막 장작 묶을 끈이 모자라서\n다래 덩굴 하나랑 바꿀까 했지.,,제안,regions/yeongsan/story.js:88
+ys_craftJujube.2,yeongsan,ys_craftJujube,날쌘,"마침 다래 덩굴이 있네.\n하나에 대추 둘, 어때?",,제안,regions/yeongsan/story.js:88
+ys_craftJujube.c1,yeongsan,ys_craftJujube,고르기,보따리를 펼친다,,제안,regions/yeongsan/story.js:89
+ys_craftJujube.c2,yeongsan,ys_craftJujube,고르기,지금은 놔둘게요,,제안,regions/yeongsan/story.js:89
+ys_jujubeGive_l99.1,yeongsan,ys_jujubeGive_l99,날쌘,다래 덩굴이네. 움막 장작 묶을 끈이\n모자라던 참이야.,,제안,regions/yeongsan/story.js:99; guards: first
+ys_jujubeGive_l99.2,yeongsan,ys_jujubeGive_l99,날쌘,약과까지 얹어? …그럼 대추도 하나 더.\n받은 만큼은 줘야 제값이지.,,제안,regions/yeongsan/story.js:99; guards: yak
+ys_jujubeGive_v1.1,yeongsan,ys_jujubeGive_v1,너구리,(대추 세 알을 얻었다.),,제안,regions/yeongsan/story.js:99
+ys_jujubeGive_v2.1,yeongsan,ys_jujubeGive_v2,너구리,(대추 두 알을 얻었다.),,제안,regions/yeongsan/story.js:99
+ys_jujubeGive.1,yeongsan,ys_jujubeGive,날쌘,잘 말렸지? 네 아빠는 이걸\n마가목이랑 같이 갈더라.,,제안,regions/yeongsan/story.js:99
+ys_salgScaleGive.1,yeongsan,ys_salgScaleGive,살금이,"그, 그거… 그놈 곁에서 나온 깃이지?\n볕에 둬도 안 녹아. 다들 무서워해.",,제안,regions/yeongsan/story.js:106
+ys_salgScaleGive.2,yeongsan,ys_salgScaleGive,살금이,"그놈 걸어간 북쪽 길 끝에 두고 올게.\n그놈 거니까, 그놈이 가져가라고.",,제안,regions/yeongsan/story.js:106
+ys_salgScaleGive.3,yeongsan,ys_salgScaleGive,살금이,"…대신 말려 둔 마가목 열매, 가져가.",,제안,regions/yeongsan/story.js:106
+ys_salgScaleGive.4,yeongsan,ys_salgScaleGive,너구리,{얻음 magamok 2},,제안,regions/yeongsan/story.js:106
+ys_nalTrade.1,yeongsan,ys_nalTrade,서술,다래 덩굴 둘,,제안,regions/yeongsan/story.js:112
+ys_nalTrade_v1.1,yeongsan,ys_nalTrade_v1,서술,짚 하나,,제안,regions/yeongsan/story.js:112
+ys_nalTrade_v2.1,yeongsan,ys_nalTrade_v2,서술,억새 둘,,제안,regions/yeongsan/story.js:112
+ys_nalTrade_l115.diary,yeongsan,ys_nalTrade_l115,일기,날쌘에게 재료를 건네고 설피를 받았다. 이번에는 덤 없이 제값으로 바꿨다.,,제안,regions/yeongsan/story.js:116; guards: arcs()
+ys_nalTrade_l120.1,yeongsan,ys_nalTrade_l120,날쌘,(날쌘이 재료를 무릎에 대고 둥글게 휜다.),,제안,regions/yeongsan/story.js:121; guards: arcs() / F.jangteoArcsBueong2&&!F.yArcsNal4
+ys_nalTrade_l120_v1.c1,yeongsan,ys_nalTrade_l120_v1,고르기,장터에서 하다 만 장부 얘기를 꺼낸다,,제안,regions/yeongsan/story.js:122; guards: arcs() / F.jangteoArcsBueong2&&!F.yArcsNal4
+ys_nalTrade_l120_v2.c1,yeongsan,ys_nalTrade_l120_v2,고르기,장부 얘기를 꺼낸다,,제안,regions/yeongsan/story.js:122; guards: arcs() / F.jangteoArcsBueong2&&!F.yArcsNal4
+ys_nalTrade_l120.c1,yeongsan,ys_nalTrade_l120,고르기,말없이 기다린다,,제안,regions/yeongsan/story.js:123; guards: arcs() / F.jangteoArcsBueong2&&!F.yArcsNal4
+ys_nalTrade_l115.1,yeongsan,ys_nalTrade_l115,날쌘,(날쌘이 재료를 무릎에 대고 둥글게 휜다.),,제안,regions/yeongsan/story.js:125; guards: arcs()
+ys_nalTrade.diary,yeongsan,ys_nalTrade,일기,"날쌘이 설피를 엮으며 아빠와 같은 보부상단이었다고 했다. 다들 날쌘을 얕봤지만, 아빠는 끝까지 그러지 않았단다.",,제안,regions/yeongsan/story.js:129
+ys_nalTrade.2,yeongsan,ys_nalTrade,날쌘,(날쌘이 말없이 테를 휘고 끈을 엮는다.),,제안,regions/yeongsan/story.js:130
+ys_nalTrade.3,yeongsan,ys_nalTrade,날쌘,…나도 네 아빠랑 같은 보부상단에 있었어.,,제안,regions/yeongsan/story.js:130
+ys_nalTrade.4,yeongsan,ys_nalTrade,날쌘,다들 나보고 깍쟁이라고 얕봤지.\n네 아빠만… 끝까지 안 그랬어.,,제안,regions/yeongsan/story.js:131
+ys_nalTrade.5,yeongsan,ys_nalTrade,너구리,{얻음 seolpi 1},,제안,regions/yeongsan/story.js:131
+ys_nalTrade_l132.1,yeongsan,ys_nalTrade_l132,날쌘,"(보따리 끈에 매단 신표를 보더니,\n날쌘이 말없이 털토시를 얹어 준다.)",,제안,regions/yeongsan/story.js:132; guards: has('sinpyo')
+ys_nalTrade_l132.2,yeongsan,ys_nalTrade_l132,너구리,{얻음 fur_tosi 1},,제안,regions/yeongsan/story.js:132; guards: has('sinpyo')
+ys_nalTrade.6,yeongsan,ys_nalTrade,날쌘,제 손으로 재료를 구해 왔네.\n이제 눈길 보부상이야.,,제안,regions/yeongsan/story.js:134
+ys_nalTrade.7,yeongsan,ys_nalTrade,날쌘,두 해 전 겨울에 네 아빠가 이 길로 올라갔어.\n내려오는 건 못 봤고.,,제안,regions/yeongsan/story.js:134
+ys_nalHandover.1,yeongsan,ys_nalHandover,날쌘,"(날쌘이 끈을 꼬아 설피에 매고, 이로 끊는다.)",,제안,regions/yeongsan/story.js:141
+ys_nalHandover.2,yeongsan,ys_nalHandover,날쌘,"{vine}, {bind}. 설피 한 켤레.\n덤은 없어.",,제안,"regions/yeongsan/story.js:142; runtime expression: vine+', '+bind+'. 설피 한 켤레.\n덤은 없어.'"
+ys_nalHandover.3,yeongsan,ys_nalHandover,너구리,{얻음 seolpi 1},,제안,regions/yeongsan/story.js:142
+ys_nalHandover.4,yeongsan,ys_nalHandover,너구리,이번엔 꼬마라고 안 부르네요.,,제안,regions/yeongsan/story.js:143
+ys_nalHandover.5,yeongsan,ys_nalHandover,날쌘,꼬마는 무슨. 이제 눈길 보부상이지.\n보부상끼린 제값이야.,,제안,regions/yeongsan/story.js:144
+ys_nalHandover_l145.1,yeongsan,ys_nalHandover_l145,날쌘,(날쌘의 눈이 보따리 끈의 신표에 머문다.\n말없이 털토시 한 켤레를 설피 위에 얹는다.),,제안,regions/yeongsan/story.js:145; guards: tosi
+ys_nalHandover_l145.2,yeongsan,ys_nalHandover_l145,너구리,{얻음 fur_tosi 1},,제안,regions/yeongsan/story.js:145; guards: tosi
+ys_nalHandover_l145.3,yeongsan,ys_nalHandover_l145,너구리,덤은 없다면서요.,,제안,regions/yeongsan/story.js:146; guards: tosi
+ys_nalHandover_l145.4,yeongsan,ys_nalHandover_l145,날쌘,덤 아니야. 신표 단 보부상끼리 주는 거지.\n…산꼭대기는 손이 먼저 얼어.,,제안,regions/yeongsan/story.js:147; guards: tosi
+ys_nalHandover.6,yeongsan,ys_nalHandover,날쌘,신어. 네 아빠는 위에 있어.,,제안,regions/yeongsan/story.js:148
+ys_nalHandover.7,yeongsan,ys_nalHandover,너구리,아빠 만나면 말할게요.\n날쌘 아저씨가 설피 엮어 줬다고.,,제안,regions/yeongsan/story.js:150
+ys_nalHandover.8,yeongsan,ys_nalHandover,날쌘,…말하지 마. 가.,,제안,regions/yeongsan/story.js:151
+ys_NAL_WARN.1,yeongsan,ys_NAL_WARN,날쌘,위로 가면 누가 이름을 불러도\n돌아보지 마.,,제안,regions/yeongsan/story.js:156
+ys_NAL_WARN.2,yeongsan,ys_NAL_WARN,날쌘,세 번째가 데려가는 거래.\n산 타는 사람들은 다 그렇게 알아.,,제안,regions/yeongsan/story.js:157
+ys_NAL_WARN.3,yeongsan,ys_NAL_WARN,날쌘,"호숫가 마을 사람들, 겨울 들고는\n아무도 장에 안 내려왔어. 가 보면 알 거다.",,제안,regions/yeongsan/story.js:158
+ys_nalConfess_l166.1,yeongsan,ys_nalConfess_l166,너구리,장터에서 하다 만 얘기요.\n부엉 영감님 장부에 있던 거.,,제안,regions/yeongsan/story.js:166; guards: fromLedger / F.jangteoArcsNal3
+ys_nalConfess_l166.2,yeongsan,ys_nalConfess_l166,날쌘,…끝까지 물고 늘어지네.,,제안,regions/yeongsan/story.js:166; guards: fromLedger / F.jangteoArcsNal3
+ys_nalConfess_l166.3,yeongsan,ys_nalConfess_l166,너구리,부엉 영감님 장부에서 봤어요.\n아빠가 아저씨 대신 갚았다면서요.,,제안,regions/yeongsan/story.js:167; guards: fromLedger / F.jangteoArcsNal3
+ys_nalConfess_l166.4,yeongsan,ys_nalConfess_l166,날쌘,…영감이 그걸 보여 줬냐.,,제안,regions/yeongsan/story.js:167; guards: fromLedger / F.jangteoArcsNal3
+ys_nalConfess.1,yeongsan,ys_nalConfess,날쌘,같은 상단이었어. 내가 상단 물건 잃었을 때\n네 아빠가 물어 줬어.,,제안,regions/yeongsan/story.js:169
+ys_nalConfess.2,yeongsan,ys_nalConfess,날쌘,다들 나보고 깍쟁이라고 했어.\n네 아빠만 안 그랬고. 끝까지.,,제안,regions/yeongsan/story.js:170
+ys_nalConfess.3,yeongsan,ys_nalConfess,서술,돌너머에서도,,제안,regions/yeongsan/story.js:171
+ys_nalConfess.4,yeongsan,ys_nalConfess,서술,장터에서도,,제안,regions/yeongsan/story.js:171
+ys_nalConfess_v1.1,yeongsan,ys_nalConfess_v1,너구리,그럼 {met_join}…,,제안,"regions/yeongsan/story.js:172; runtime expression: '그럼 '+(met.length?met.join(', '):'여기서 기다린 것도')+'…'"
+ys_nalConfess_v2.1,yeongsan,ys_nalConfess_v2,너구리,그럼 {met}…,,제안,"regions/yeongsan/story.js:172; runtime expression: '그럼 '+(met.length?met.join(', '):'여기서 기다린 것도')+'…'"
+ys_nalConfess.5,yeongsan,ys_nalConfess,날쌘,단풍골에서 그 모자를 봤어.\n내가 갚을 게 많은 보부상 모자더라.,,제안,regions/yeongsan/story.js:173
+ys_nalConfess_l175.1,yeongsan,ys_nalConfess_l175,날쌘,두 해 전 겨울에 이 길로 올라가는 걸 봤어.\n내려오는 건 못 봤고.,,제안,regions/yeongsan/story.js:175; guards: !fromLedger
+ys_nalConfess.diary,yeongsan,ys_nalConfess,일기,"날쌘은 아빠와 같은 상단이었다. 아빠가 날쌘이 잃은 물건값을 대신 물어 줬고, 다들 깍쟁이라 할 때도 아빠만은 그러지 않았다. 단풍골에서 아빠 모자를 보고 나를 앞질러 다녔단다.",,제안,regions/yeongsan/story.js:179
+ys_nalAutumn.1,yeongsan,ys_nalAutumn,날쌘,두 해 전 겨울에 이 길로 올라가는 걸 봤어.\n내려오는 건 못 봤고.,,제안,regions/yeongsan/story.js:184
+ys_talkSalg_l194.1,yeongsan,ys_talkSalg_l194,살금이,"가, 가까이 왔네. 무서운 애는 아니지?",,제안,regions/yeongsan/story.js:195; guards: !F.salgMet / arcs()
+ys_talkSalg_l194.2,yeongsan,ys_talkSalg_l194,살금이,겨울 끝이라… 먹을 게 없어.,,제안,regions/yeongsan/story.js:196; guards: !F.salgMet / arcs()
+ys_talkSalg_l194.3,yeongsan,ys_talkSalg_l194,살금이,마가목 세 알이나 콩 두 알 줄래? 지름길 알려 줄게.,,제안,regions/yeongsan/story.js:197; guards: !F.salgMet / arcs()
+ys_talkSalg_l194.diary,yeongsan,ys_talkSalg_l194,일기,살금이 가까이 다가가 말을 나눴다. 겨울 끝이라 굶주렸다고 한다.,,제안,regions/yeongsan/story.js:198; guards: !F.salgMet / arcs()
+ys_talkSalg_l193.1,yeongsan,ys_talkSalg_l193,살금이,(고라니가 귀를 쫑긋 세우고 몸을 떤다.),,제안,regions/yeongsan/story.js:202; guards: !F.salgMet
+ys_talkSalg_l193.2,yeongsan,ys_talkSalg_l193,살금이,"…너, 무서운 애는 아니지? 겨울 끝이라 먹을 게 없어.",,제안,regions/yeongsan/story.js:202; guards: !F.salgMet
+ys_talkSalg_l193.3,yeongsan,ys_talkSalg_l193,살금이,비탈의 빨간 마가목 열매 세 알…\n아니면 콩 두 알 줄래? 호숫가 지름길 알려 줄게.,,제안,regions/yeongsan/story.js:203; guards: !F.salgMet
+ys_talkSalg_l206.1,yeongsan,ys_talkSalg_l206,살금이,"마, 마가목 열매 세 알이면 돼.\n비탈 나무에 있어… 콩 두 알도 괜찮아.",,제안,regions/yeongsan/story.js:206; guards: !F.salgDone / salgCan()
+ys_talkSalg.1,yeongsan,ys_talkSalg,살금이,"호숫가 풀이 이 산에서 제일 먼저 나.\n나, 거기서 풀 뜯을 거야.",,제안,regions/yeongsan/story.js:208
+ys_salgTrade.1,yeongsan,ys_salgTrade,살금이,"그, 그거 나한테 줄래?",,제안,regions/yeongsan/story.js:213
+ys_salgTrade.c1,yeongsan,ys_salgTrade,고르기,보따리를 펼친다,,제안,regions/yeongsan/story.js:213
+ys_salgTrade.c2,yeongsan,ys_salgTrade,고르기,아직은 안 줄래,,제안,regions/yeongsan/story.js:213
+ys_salgGive_l223.diary,yeongsan,ys_salgGive_l223,일기,"살금이에게 먹을 것을 주고 비탈의 지름길을 들었다. 두 해 전 겨울부터 호수 섬에 갓 쓴 시커먼 것이 앉아 밤마다 누굴 부른다. 그것이 아주머니 목소리로 부르자 섬의 너구리 하나가 돌아보았고, 그 뒤로는 불러도 돌아보지 않는단다.",,제안,regions/yeongsan/story.js:225; guards: arcs()
+ys_salgGive_l223.diary_2,yeongsan,ys_salgGive_l223,일기,살금이는 제 몫의 마가목을 호숫가 너구리에게 나눠 줬다. 가까이 가지 못해 멀리 놓고 돌아왔다고 한다.,,제안,regions/yeongsan/story.js:229; guards: arcs()
+ys_salgGive_l223.1,yeongsan,ys_salgGive_l223,살금이,"고, 고마워. 내 귀가 설 때마다 멈춰 줬지?\n멈춤이라고 불러도 돼?",,제안,regions/yeongsan/story.js:230; guards: arcs()
+ys_salgGive_l223.2,yeongsan,ys_salgGive_l223,살금이,비탈 끝 바위턱 밑에 디딤돌이 있어.\n눈에 묻혀서 안 보이는 거야.,,제안,regions/yeongsan/story.js:232; guards: arcs()
+ys_salgGive_l223.3,yeongsan,ys_salgGive_l223,살금이,"봄마다 내가 호숫가 풀 뜯으러 내려가는 길이야.\n가, 가서 앞발로 눈 털어 놓을게.",,제안,regions/yeongsan/story.js:233; guards: arcs()
+ys_salgGive_l223.4,yeongsan,ys_salgGive_l223,살금이,호수 섬에 갓 쓴 시커먼 게 앉았어.\n그게 오고부터 봄이 안 와…,,제안,regions/yeongsan/story.js:235; guards: arcs()
+ys_salgGive_l223.5,yeongsan,ys_salgGive_l223,살금이,"두 해 전 겨울, 큰눈 오던 밤이었어.\n그게 누굴 부르는데… 아줌마 목소리 같았어.",,제안,regions/yeongsan/story.js:237; guards: arcs()
+ys_salgGive_l223.6,yeongsan,ys_salgGive_l223,살금이,"아저씨가 돌아보더라. 그 뒤로는 불러도 안 돌아봐.\n…내 마가목을 놓고 도망치면, 먹긴 하더라.",,제안,regions/yeongsan/story.js:238; guards: arcs()
+ys_salgGive_l223.7,yeongsan,ys_salgGive_l223,속말,이제 비탈 끝 바위턱으로 호숫가에 내려갈 수 있겠다.,,제안,regions/yeongsan/story.js:239; guards: arcs()
+ys_salgGive.diary,yeongsan,ys_salgGive,일기,"살금이가 얼어붙은 비탈의 지름길을 알려 주었다. 호수 섬에 갓 쓴 시커먼 것이 앉았다. 눈 오던 밤 섬의 너구리가 그 부름에 돌아본 뒤로, 누가 불러도 돌아보지 않는다고 한다.",,제안,regions/yeongsan/story.js:242
+ys_salgGive.1,yeongsan,ys_salgGive,살금이,"고, 고마워… 머, 멈춤이.\n귀 설 때마다 멈춰 줘서.",,제안,regions/yeongsan/story.js:243
+ys_salgGive.2,yeongsan,ys_salgGive,살금이,"어, 얼어붙은 비탈 끝 바위턱 있지?\n밑에 디딤돌이 눈에 묻혀 있어.",,제안,regions/yeongsan/story.js:243
+ys_salgGive.3,yeongsan,ys_salgGive,살금이,"봄마다 내가 호숫가 풀 뜯으러 내려가는 길이야.\n가, 가서 앞발로 눈 털어 놓을게.",,제안,regions/yeongsan/story.js:244
+ys_salgGive.4,yeongsan,ys_salgGive,살금이,"지, 지금은 호수 섬에 갓 쓴 시커먼 게 앉아 있어.\n그게 오고부터 봄이 안 와…",,제안,regions/yeongsan/story.js:245
+ys_salgGive.5,yeongsan,ys_salgGive,살금이,"눈 오던 밤에 그게 누굴 부르는데,\n아줌마 목소리 같았어.",,제안,regions/yeongsan/story.js:246
+ys_salgGive.6,yeongsan,ys_salgGive,살금이,호숫가 너구리 아저씨가 돌아보더라.\n그 뒤로는 불러도 안 돌아봐.,,제안,regions/yeongsan/story.js:247
+ys_salgGive.7,yeongsan,ys_salgGive,속말,이제 비탈 끝 바위턱으로 호숫가에 내려갈 수 있겠다.,,제안,regions/yeongsan/story.js:247
+ys_salgArcChoices_l252.c1,yeongsan,ys_salgArcChoices_l252,고르기,왜 먹을 게 없어?,,제안,regions/yeongsan/story.js:252; guards: !F.yArcsSalg2
+ys_salgArcChoices_l253.c1,yeongsan,ys_salgArcChoices_l253,고르기,우리 아빠였어. 고마워.,,제안,regions/yeongsan/story.js:253; guards: F.yArcsSalg2&&F.dadDone&&!F.yArcsSalg3
+ys_salgArcChoices.c1,yeongsan,ys_salgArcChoices,고르기,길을 나선다,,제안,regions/yeongsan/story.js:254
+ys_salgArcMenu_v1.1,yeongsan,ys_salgArcMenu_v1,살금이,"이, 이젠 가까이 있어도 괜찮아.",,제안,regions/yeongsan/story.js:257
+ys_salgArcMenu_v2.1,yeongsan,ys_salgArcMenu_v2,살금이,"보, 봄이야. 그게 짚신 신고 북쪽으로 걸어가는 걸 봤어.\n…하나도 안 무서웠어.",,제안,regions/yeongsan/story.js:257
+ys_salgArcMenu_v3.1,yeongsan,ys_salgArcMenu_v3,살금이,"보, 봄이야. 섬에서 쿵 소리가 나더니 얼음이 다 갈라졌어.",,제안,regions/yeongsan/story.js:257
+ys_salgArcMenu_v4.1,yeongsan,ys_salgArcMenu_v4,살금이,"호, 호숫가 풀이 나면 좋겠다…",,제안,regions/yeongsan/story.js:257
+ys_salgFoodArc.1,yeongsan,ys_salgFoodArc,살금이,원래도 모자란데… 그 너구리한테 내 걸 줘서.,,제안,regions/yeongsan/story.js:264
+ys_salgFoodArc.2,yeongsan,ys_salgFoodArc,살금이,"가을부터 마가목을 갖다 뒀어. 가, 가까이는 못 가고.",,제안,regions/yeongsan/story.js:265
+ys_salgFoodArc.3,yeongsan,ys_salgFoodArc,살금이,놓고 도망쳤다가 보면… 먹었더라. 겨울 내내.,,제안,regions/yeongsan/story.js:266
+ys_salgFoodArc.diary,yeongsan,ys_salgFoodArc,일기,살금이는 제 몫의 마가목을 호숫가 너구리에게 나눠 줬다. 가까이 가지 못해 멀리 놓고 돌아왔다고 한다.,,제안,regions/yeongsan/story.js:268
+ys_salgThanksArc.1,yeongsan,ys_salgThanksArc,너구리,우리 아빠였어. 먹을 걸 줘서 고마워.,,제안,regions/yeongsan/story.js:275
+ys_salgThanksArc.2,yeongsan,ys_salgThanksArc,살금이,"그, 그랬구나. 네 아빠였어…",,제안,regions/yeongsan/story.js:276
+ys_salgThanksArc.3,yeongsan,ys_salgThanksArc,살금이,(살금이가 귀를 내리고 한 걸음 다가온다.),,제안,regions/yeongsan/story.js:277
+ys_salgThanksArc.4,yeongsan,ys_salgThanksArc,살금이,"이, 이제 도망 안 가도 되지?",,제안,regions/yeongsan/story.js:278
+ys_salgThanksArc.diary,yeongsan,ys_salgThanksArc,일기,아빠가 겨울을 난 건 살금이 덕분이었다. 고맙다고 하자 살금이가 귀를 내리고 내 곁으로 왔다.,,제안,regions/yeongsan/story.js:279
+ys_dadLedger.diary,yeongsan,ys_dadLedger,일기,호숫가 끝에 아빠가 있었다. 불러도 돌아보지 않았다. 모자를 보이자 아빠 손이 꺾인 챙을 폈다. 그 사이 아빠 품에 손바닥만 한 나무 패가 보였다. 끈은 엄마 매듭이었다. 손을 대자 아빠 팔이 꽉 조였다. 글씨 쪽은 아빠 가슴에 붙어 있었다.,,제안,regions/yeongsan/story.js:292
+ys_dadMeet.1,yeongsan,ys_dadMeet,너구리,"(호숫가 끝 얼음 가에 너구리 하나가 앉아 있다.\n품에 무언가를 안고, 거기 달린 끈을 묶었다 푼다.)",,제안,regions/yeongsan/story.js:298
+ys_dadMeet.2,yeongsan,ys_dadMeet,너구리,…아빠?,,제안,regions/yeongsan/story.js:299
+ys_dadMeet.3,yeongsan,ys_dadMeet,아빠,(돌아보지 않는다. 매듭만 묶었다 푼다.),,제안,regions/yeongsan/story.js:300
+ys_dadMeet.4,yeongsan,ys_dadMeet,너구리,아빠! 나야!,,제안,regions/yeongsan/story.js:301
+ys_dadMeet.5,yeongsan,ys_dadMeet,아빠,(돌아보지 않는다.),,제안,regions/yeongsan/story.js:302
+ys_dadMeet.6,yeongsan,ys_dadMeet,너구리,(앞으로 돌아가 모자를 벗어 보였다.\n아빠 모자다.),,제안,regions/yeongsan/story.js:303
+ys_dadMeet_v1.1,yeongsan,ys_dadMeet_v1,아빠,(아빠 손이 모자로 올라온다. 꺾인 챙을 편다.\n단풍골에서 날쌘 아저씨가 하던 손짓이다.),,제안,regions/yeongsan/story.js:304
+ys_dadMeet_v2.1,yeongsan,ys_dadMeet_v2,아빠,(아빠 손이 모자로 올라온다.\n꺾인 챙을 손바닥으로 편다.),,제안,regions/yeongsan/story.js:304
+ys_dadMeet.7,yeongsan,ys_dadMeet,아빠,(그뿐이다. 아빠 눈이 나를 지나 호수로 간다.),,제안,regions/yeongsan/story.js:305
+ys_dadMeet.8,yeongsan,ys_dadMeet,너구리,(챙을 펴느라 아빠 품이 조금 벌어졌다.\n손바닥만 한 나무 패에 끈이 꿰여 있다.),Rg.pics.myeongdari,제안,regions/yeongsan/story.js:307
+ys_dadMeet.9,yeongsan,ys_dadMeet,너구리,(두 번 감고 한 번 당긴 매듭.\n…엄마 매듭이다.),,제안,regions/yeongsan/story.js:308
+ys_dadMeet.10,yeongsan,ys_dadMeet,너구리,(들여다보려고 손을 대자 아빠 팔이 꽉 조인다.\n글씨 쪽은 아빠 가슴에 붙어 있다.),,제안,regions/yeongsan/story.js:309
+ys_dadMeet.11,yeongsan,ys_dadMeet,너구리,"아빠, 그거 뭐예요?\n엄마가 맨 거예요?",,제안,regions/yeongsan/story.js:310
+ys_dadMeet.12,yeongsan,ys_dadMeet,아빠,"(대답이 없다. 다시 매듭을 묶는다.\n묶었다가, 푼다.)",,제안,regions/yeongsan/story.js:311
+ys_dadMeet.13,yeongsan,ys_dadMeet,너구리,(아빠 눈은 호수 너머 섬에 가 있다.\n섬 앞 얼음 끝에 커다란 흰 새가 서 있다.),,제안,regions/yeongsan/story.js:313
+ys_talkDad_l319.1,yeongsan,ys_talkDad_l319,아빠,(아빠는 호수만 본다. 돌아보지 않는다.),,제안,regions/yeongsan/story.js:319; guards: !Rg.namesBack() / G.form
+ys_talkDad_l317_v1.1,yeongsan,ys_talkDad_l317_v1,아빠,(아빠가 매듭을 묶었다 푼다.),,제안,regions/yeongsan/story.js:322; guards: !Rg.namesBack()
+ys_talkDad_l317_v2.1,yeongsan,ys_talkDad_l317_v2,아빠,(아빠가 막대에 금을 하나 긋는다.),,제안,regions/yeongsan/story.js:322; guards: !Rg.namesBack()
+ys_talkDad_l317_v3.1,yeongsan,ys_talkDad_l317_v3,아빠,(아빠는 호수만 본다.),,제안,regions/yeongsan/story.js:322; guards: !Rg.namesBack()
+ys_talkDad_l323.c1,yeongsan,ys_talkDad_l323,고르기,아빠 곁에 앉아 있는다,,제안,regions/yeongsan/story.js:323; guards: !Rg.namesBack() / c.length
+ys_talkDad_l327.1,yeongsan,ys_talkDad_l327,아빠,(아빠가 보따리 끈의 잎사귀를 손가락으로 톡 친다.)\n…다 보인다.,,제안,regions/yeongsan/story.js:327; guards: G.form
+ys_talkDad_l329.1,yeongsan,ys_talkDad_l329,아빠,(아빠가 나를 보고 고개를 든다.),,제안,regions/yeongsan/story.js:329; guards: c.length
+ys_talkDad_l329.c1,yeongsan,ys_talkDad_l329,고르기,아빠 곁에 있는다,,제안,regions/yeongsan/story.js:329; guards: c.length
+ys_dadMain_l337.1,yeongsan,ys_dadMain_l337,아빠,(아빠가 품의 패를 쓸어 본다.\n눈은 섬 쪽에 가 있다.),,제안,regions/yeongsan/story.js:337; guards: !G.boss.dead
+ys_dadMain.1,yeongsan,ys_dadMain,아빠,"(아빠가 신목 쪽을 보고, 내 손을 꼭 쥔다.)\n…신목에 가자.",,제안,regions/yeongsan/story.js:338
+ys_dadComesBack.diary,yeongsan,ys_dadComesBack,일기,"붉은 천이 풀려 삼킨 이름들이 흩어졌다. 짐표 앞면에 아빠 이름이 돌아왔다. 어른 이름은 함부로 부르는 게 아니라고 배웠지만, 소리 내어 불렀다. 한 번, 두 번. 세 번째에 아빠가 돌아보았다.",,제안,regions/yeongsan/story.js:357
+ys_dadComesBack.1,yeongsan,ys_dadComesBack,너구리,(보따리 끈의 짐표가 따뜻하다.\n매끈하던 앞면에… 글씨가 있다.),Rg.pics.tagLetters,제안,regions/yeongsan/story.js:359
+ys_dadComesBack.2,yeongsan,ys_dadComesBack,너구리,(아빠 이름이다. 먹빛이 또렷하다.\n…나는 왜 이걸 잊고 있었지?),,제안,regions/yeongsan/story.js:360
+ys_dadComesBack.3,yeongsan,ys_dadComesBack,너구리,(얼음 녹은 물가에 아빠가 올라와 앉아 있다.\n아직 호수만 본다. 매듭을 묶었다 푼다.),Rg.pics.dadCall,제안,regions/yeongsan/story.js:361
+ys_dadComesBack.4,yeongsan,ys_dadComesBack,너구리,"(겨울엔 ""아빠"" 하고 불러도 안 돌아봤다.\n…이름이어야 해.)",,제안,regions/yeongsan/story.js:362
+ys_dadComesBack_l363.1,yeongsan,ys_dadComesBack_l363,너구리,(옹달 할머니가 그랬다.\n넋 나간 이는 이름을 세 번 불러야 돌아온다고.),,제안,regions/yeongsan/story.js:363; guards: knows('ongdal:call')
+ys_dadComesBack.5,yeongsan,ys_dadComesBack,너구리,(어른 이름은 함부로 부르는 게 아니라고 배웠다.\n…그래도.),,제안,regions/yeongsan/story.js:364
+ys_dadComesBack.6,yeongsan,ys_dadComesBack,너구리,"(모자를 고쳐 쓰고, 짐표의 글자를 소리 내어 불렀다.)",,제안,regions/yeongsan/story.js:365
+ys_dadComesBack.7,yeongsan,ys_dadComesBack,너구리,"""──!""",,제안,regions/yeongsan/story.js:366
+ys_dadComesBack.8,yeongsan,ys_dadComesBack,아빠,(매듭을 묶던 손이 멈춘다.),,제안,regions/yeongsan/story.js:367
+ys_dadComesBack.9,yeongsan,ys_dadComesBack,너구리,"""──!""",,제안,regions/yeongsan/story.js:368
+ys_dadComesBack.10,yeongsan,ys_dadComesBack,아빠,(손에서 끈이 스르르 풀린다. 어깨가 떨린다.),,제안,regions/yeongsan/story.js:369
+ys_dadComesBack.11,yeongsan,ys_dadComesBack,너구리,"(돌아보지 말라는 소리, 아빠도 들었겠지.\n…그래도 이건 그놈 소리가 아니야.)",,제안,regions/yeongsan/story.js:370
+ys_dadComesBack.12,yeongsan,ys_dadComesBack,너구리,"""──! 아빠!""",,제안,regions/yeongsan/story.js:371
+ys_dadComesBack.13,yeongsan,ys_dadComesBack,아빠,"(세 번째에, 아빠가 돌아본다.)",,제안,regions/yeongsan/story.js:372
+ys_dadComesBack.14,yeongsan,ys_dadComesBack,아빠,(아빠가 나를 한참 본다.\n손이 내 모자 챙에 닿는다.),,제안,regions/yeongsan/story.js:373
+ys_dadComesBack.15,yeongsan,ys_dadComesBack,아빠,"…모자, 잘 맞네.",,제안,regions/yeongsan/story.js:374
+ys_dadComesBack.16,yeongsan,ys_dadComesBack,너구리,…헐렁해요.,,제안,regions/yeongsan/story.js:375
+ys_dadComesBack.17,yeongsan,ys_dadComesBack,아빠,…세 번이나 불렀구나.,,제안,regions/yeongsan/story.js:376
+ys_dadComesBack_v1.1,yeongsan,ys_dadComesBack_v1,너구리,옹달 할머니가 그랬어요.\n넋은 세 번 불러야 돌아온다고.,,제안,regions/yeongsan/story.js:377
+ys_dadComesBack_v2.1,yeongsan,ys_dadComesBack_v2,너구리,그놈이 세 번 불러 데려갔으니까요.\n저도 세 번 불러 데려와야죠.,,제안,regions/yeongsan/story.js:377
+ys_dadComesBack.18,yeongsan,ys_dadComesBack,아빠,(아빠가 짧게 웃는다. 소리가 난다.),,제안,regions/yeongsan/story.js:378
+ys_dadComesBack.19,yeongsan,ys_dadComesBack,아빠,어미는.,,제안,regions/yeongsan/story.js:379
+ys_dadComesBack.20,yeongsan,ys_dadComesBack,너구리,집에 있어요. 말을 자꾸 잃어요.\n…제 이름도요.,,제안,regions/yeongsan/story.js:380
+ys_dadComesBack.21,yeongsan,ys_dadComesBack,아빠,(아빠가 눈을 감는다.\n품에서 나무 패를 꺼낸다.),,제안,regions/yeongsan/story.js:382
+ys_dadComesBack.22,yeongsan,ys_dadComesBack,아빠,(내 손에 패를 쥐여 준다.\n글씨 쪽이 위로 오게.),Rg.pics.myeongdari,제안,regions/yeongsan/story.js:383
+ys_dadComesBack.23,yeongsan,ys_dadComesBack,너구리,(…내 이름이다. 엄마 글씨로.),,제안,regions/yeongsan/story.js:384
+ys_dadComesBack.24,yeongsan,ys_dadComesBack,아빠,네 어미가 걸어 준 거다.\n…신목에 도로 걸자.,,제안,regions/yeongsan/story.js:385
+ys_dadArcChoices_l407.c1,yeongsan,ys_dadArcChoices_l407,고르기,아빠 곁에 꽂힌 막대를 본다,,제안,regions/yeongsan/story.js:407; guards: !Rg.namesBack() / !F.yArcsDad1
+ys_dadArcChoices_l410.c1,yeongsan,ys_dadArcChoices_l410,고르기,녹은 물가에 쪼그려 앉은 아빠 곁에 간다,,제안,regions/yeongsan/story.js:410; guards: F.dadBack&&!F.yArcsDad2
+ys_dadArcChoices_l411.c1,yeongsan,ys_dadArcChoices_l411,고르기,아빠 앞에 수첩을 펼친다,,제안,regions/yeongsan/story.js:411; guards: F.dadBack&&!F.yArcsDad2 / F.yArcsDad2&&F.yakDone&&!F.yArcsDad3
+ys_dadArcChoices_l412.c1,yeongsan,ys_dadArcChoices_l412,고르기,산에서 주운 대추를 건넨다,,제안,regions/yeongsan/story.js:412; guards: F.yArcsNalDad1&&!F.yArcsNalDad2
+ys_dadArcChoices_l413.c1,yeongsan,ys_dadArcChoices_l413,고르기,보따리 끈의 신표를 풀어 내민다,,제안,regions/yeongsan/story.js:413; guards: has('sinpyo')&&!F.yArcsDadSinpyo
+ys_dadArcChoices_l414.c1,yeongsan,ys_dadArcChoices_l414,고르기,옹달샘 표주박을 보여 준다,,제안,regions/yeongsan/story.js:414; guards: F.yOngdal4&&F.sangunMet&&!F.yOngdal5&&has('ongdal_gourd')
+ys_dadArcSinpyo.1,yeongsan,ys_dadArcSinpyo,너구리,"(보따리 끈에서 신표를 풀었다.)\n아빠, 이거요. 부엉 영감님이 주셨어요.",,제안,regions/yeongsan/story.js:422
+ys_dadArcSinpyo_v1.1,yeongsan,ys_dadArcSinpyo_v1,너구리,아빠 신표는 짠돌 아저씨한테 있잖아요.\n이거 아빠가 하세요.,,제안,regions/yeongsan/story.js:423
+ys_dadArcSinpyo_v2.1,yeongsan,ys_dadArcSinpyo_v2,너구리,아빠 허리춤엔 신표가 없네요.\n이거 아빠가 하세요.,,제안,regions/yeongsan/story.js:423
+ys_dadArcSinpyo_l424.1,yeongsan,ys_dadArcSinpyo_l424,아빠,(짠돌이라는 이름에 아빠가 눈을 감는다.)\n…거기 있으면 됐다.,,제안,regions/yeongsan/story.js:424; guards: jj
+ys_dadArcSinpyo.2,yeongsan,ys_dadArcSinpyo,아빠,"(아빠가 신표를 한참 들여다보더니\n내 보따리 끈에 도로 매 준다. 두 번 감고, 한 번 당겨.)",,제안,regions/yeongsan/story.js:425
+ys_dadArcSinpyo.3,yeongsan,ys_dadArcSinpyo,아빠,네 거다.,,제안,regions/yeongsan/story.js:426
+ys_dadArcSinpyo.diary,yeongsan,ys_dadArcSinpyo,일기,"아빠에게 내 신표를 드리려 했다. 아빠는 한참 들여다보더니 내 보따리 끈에 도로 매 주고, 네 거라고 했다.",,제안,regions/yeongsan/story.js:427
+ys_dadArcTally.1,yeongsan,ys_dadArcTally,너구리,(아빠 옆 눈 속에 꽂힌 막대에 금이 빼곡하다.\n하루에 하나씩이면… 두 해 치는 된다.),,제안,regions/yeongsan/story.js:433
+ys_dadArcTally.2,yeongsan,ys_dadArcTally,아빠,(아빠 엄지가 금을 쓸고 내려가다\n유난히 깊은 금에서 멈춘다. 그러고는 지나간다.),,제안,regions/yeongsan/story.js:434
+ys_dadArcTally_v1.1,yeongsan,ys_dadArcTally_v1,너구리,(깊은 금. …그놈한테 간 날일까.),,제안,regions/yeongsan/story.js:435
+ys_dadArcTally_v2.1,yeongsan,ys_dadArcTally_v2,너구리,(깊은 금. …무슨 날이었을까.),,제안,regions/yeongsan/story.js:435
+ys_dadArcTally.3,yeongsan,ys_dadArcTally,너구리,편지에 그랬잖아요. 얼음 풀리기 전에 온다고.\n얼음이 두 번 풀리고 또 얼었어요. …엄마도 저도 기다렸어요.,,제안,regions/yeongsan/story.js:436
+ys_dadArcTally.4,yeongsan,ys_dadArcTally,너구리,(아빠 금 아래에 손톱으로 금을 하나 그었다.\n오늘 몫이다.),,제안,regions/yeongsan/story.js:437
+ys_dadArcTally.5,yeongsan,ys_dadArcTally,아빠,(아빠 엄지가 내 금 앞에서 잠깐 멈춘다.\n그러고는 다시 제 금을 긋는다.),,제안,regions/yeongsan/story.js:438
+ys_dadArcTally.diary,yeongsan,ys_dadArcTally,일기,"아빠 곁 막대에 금이 빼곡했다. 하루에 하나씩, 두 해 치는 되어 보였다. 깊은 금 하나에서 아빠 엄지가 멈췄다가 지나갔다. 오늘 몫은 내가 그었다. 아빠 엄지가 내 금 앞에서 잠깐 멈췄다.",,제안,regions/yeongsan/story.js:439
+ys_dadArcMud.1,yeongsan,ys_dadArcMud,너구리,"(녹은 물가에서 아빠가 잔가지로 흙을 긋는다.\n큰 너구리 하나, 작은 너구리 하나.)",,제안,regions/yeongsan/story.js:445
+ys_dadArcMud.2,yeongsan,ys_dadArcMud,아빠,"(손이 한참 멈췄다가, 둘 사이에 하나를 더 그린다.\n셋 위에 지붕, 지붕 위로 연기 한 줄.)",,제안,regions/yeongsan/story.js:446
+ys_dadArcMud.3,yeongsan,ys_dadArcMud,너구리,엄마다.,,제안,regions/yeongsan/story.js:447
+ys_dadArcMud_l448.1,yeongsan,ys_dadArcMud_l448,너구리,(돌너머 성황당 가장 높은 가지의 흙빛 천.\n아빠가 말 안 한 소원이… 이거였을까.),,제안,regions/yeongsan/story.js:448; guards: G.f.dolneomeo_turtle1
+ys_dadArcMud.4,yeongsan,ys_dadArcMud,너구리,(모자를 벗어 내밀었다.)\n아빠 거잖아요. 돌려드릴게요.,,제안,regions/yeongsan/story.js:449
+ys_dadArcMud.5,yeongsan,ys_dadArcMud,아빠,쓰고 가.,,제안,regions/yeongsan/story.js:450
+ys_dadArcMud.6,yeongsan,ys_dadArcMud,아빠,(아빠가 모자를 도로 눌러 씌우고\n챙을 내 눈썹 위에 맞춰 준다.),,제안,regions/yeongsan/story.js:451
+ys_dadArcMud.diary,yeongsan,ys_dadArcMud,일기,"봄이 온 물가에서 아빠가 흙에 그림을 그렸다. 큰 너구리, 작은 너구리, 그 사이에 엄마. 지붕과 연기. 모자를 돌려드리려 했더니 아빠가 쓰고 가라며 도로 씌워 주었다.",,제안,regions/yeongsan/story.js:452
+ys_dadArcPalm.1,yeongsan,ys_dadArcPalm,너구리,(아빠 무릎에 수첩을 펼쳤다. 아빠가 한 장씩 넘기다\n내 그림에서 손이 자꾸 멈춘다.),,제안,regions/yeongsan/story.js:460
+ys_dadArcPalm.2,yeongsan,ys_dadArcPalm,아빠,(맨 뒤 빈 쪽에 흙 묻은 손바닥을 꾹 찍는다.),,제안,regions/yeongsan/story.js:461
+ys_dadArcPalm_v1.1,yeongsan,ys_dadArcPalm_v1,너구리,(길마다 바위랑 기둥에 찍혀 있던 그 손이다.\n이번엔 흙이 아직 젖어 있다.),,제안,regions/yeongsan/story.js:462
+ys_dadArcPalm_v2.1,yeongsan,ys_dadArcPalm_v2,너구리,(손가락이 길게 벌어진 너구리 손바닥.\n흙이 아직 젖어 있다.),,제안,regions/yeongsan/story.js:462
+ys_dadArcPalm.3,yeongsan,ys_dadArcPalm,아빠,(아빠가 내 손에도 흙을 묻혀 제 손도장 옆에 눌러 준다.\n내 손이 반쯤 된다.),,제안,regions/yeongsan/story.js:463
+ys_dadArcPalm.4,yeongsan,ys_dadArcPalm,너구리,다음 쪽은 같이 채워요. 집에 가서.,,제안,regions/yeongsan/story.js:464
+ys_dadArcPalm.5,yeongsan,ys_dadArcPalm,아빠,…그래.,,제안,regions/yeongsan/story.js:465
+ys_dadArcPalm.diary,yeongsan,ys_dadArcPalm,일기,아빠가 수첩 맨 뒤 빈 쪽에 흙 묻은 손바닥을 찍었다. 그 옆에 내 손도 찍어 주었다. 아빠 손 옆에 내 손은 반쯤이다. 다음 쪽은 집에서 같이 채우기로 했다.,,제안,regions/yeongsan/story.js:466
+ys_nalDadArcNews.1,yeongsan,ys_nalDadArcNews,너구리,"날쌘 아저씨, 아빠를 만났어요.\n근데 불러도 안 돌아봐요. 저를 못 알아봐요.",,제안,regions/yeongsan/story.js:473
+ys_nalDadArcNews.2,yeongsan,ys_nalDadArcNews,날쌘,"(지게 끈을 풀던 날쌘의 손이 멈춘다.)\n…돌아봤구나, 그 사람.",,제안,regions/yeongsan/story.js:474
+ys_nalDadArcNews.3,yeongsan,ys_nalDadArcNews,날쌘,(날쌘이 말린 대추 두 알을 끈으로 감아 이로 끊는다.\n설피를 엮을 때 그 매듭이다.),,제안,regions/yeongsan/story.js:475
+ys_nalDadArcNews.4,yeongsan,ys_nalDadArcNews,날쌘,네 아빠가 너를 알아보거든 갖다줘.\n마가목이랑 같이 갈아 먹던 사람이야.,,제안,regions/yeongsan/story.js:476
+ys_nalDadArcNews.5,yeongsan,ys_nalDadArcNews,날쌘,내가 줬다고는 하지 마. …산에서 주웠다고 해.,,제안,regions/yeongsan/story.js:477
+ys_nalDadArcNews.diary,yeongsan,ys_nalDadArcNews,일기,"날쌘에게 아빠를 만났다고, 불러도 나를 못 알아본다고 했다. 날쌘은 대추 두 알을 끈으로 묶어 맡겼다. 아빠가 나를 알아보거든 갖다주라고. 자기가 줬다고는 하지 말라고 했다.",,제안,regions/yeongsan/story.js:478
+ys_nalDadArcJujube.1,yeongsan,ys_nalDadArcJujube,너구리,"아빠, 이거… 산에서 주웠어요.",,제안,regions/yeongsan/story.js:484
+ys_nalDadArcJujube.2,yeongsan,ys_nalDadArcJujube,아빠,(아빠가 대추 끈 매듭을 엄지로 쓸어 보더니\n어깨를 들썩인다. 웃고 있다.),,제안,regions/yeongsan/story.js:485
+ys_nalDadArcJujube.3,yeongsan,ys_nalDadArcJujube,아빠,이 매듭 쓰는 놈은 하나다.,,제안,regions/yeongsan/story.js:486
+ys_nalDadArcJujube.4,yeongsan,ys_nalDadArcJujube,너구리,날쌘 아저씨가… 아빠한테 갚을 게 많대요.,,제안,regions/yeongsan/story.js:487
+ys_nalDadArcJujube.5,yeongsan,ys_nalDadArcJujube,아빠,갚을 거 없다고 해라.,,제안,regions/yeongsan/story.js:488
+ys_nalDadArcJujube.6,yeongsan,ys_nalDadArcJujube,아빠,"(대추 한 알은 아빠 입에, 한 알은 내 입에. 달다.)",,제안,regions/yeongsan/story.js:489
+ys_nalDadArcJujube.diary,yeongsan,ys_nalDadArcJujube,일기,아빠는 대추 끈의 매듭만 보고도 누가 보냈는지 알았다. 갚을 거 없다고 전하라고 했다.,,제안,regions/yeongsan/story.js:490
+ys_nalDadArcReply.1,yeongsan,ys_nalDadArcReply,너구리,아빠가 그랬어요. 갚을 거 없다고 해라.,,제안,regions/yeongsan/story.js:496
+ys_nalDadArcReply.2,yeongsan,ys_nalDadArcReply,날쌘,……산에서 주웠다고 하랬잖아.,,제안,regions/yeongsan/story.js:497
+ys_nalDadArcReply.3,yeongsan,ys_nalDadArcReply,너구리,그렇게 말했어요. 아빠가 매듭 보고 웃었어요.,,제안,regions/yeongsan/story.js:498
+ys_nalDadArcReply.4,yeongsan,ys_nalDadArcReply,날쌘,(날쌘이 한참 지게 끈만 만지작거린다.)\n…갚을 게 없으면 나는 뭘 지고 다니냐.,,제안,regions/yeongsan/story.js:499
+ys_nalDadArcReply.5,yeongsan,ys_nalDadArcReply,날쌘,말 나른 삯이야. 남한테 공짜로 짐 지우는 법은 없어.,,제안,regions/yeongsan/story.js:501
+ys_nalDadArcReply.6,yeongsan,ys_nalDadArcReply,너구리,{얻음 sesame_oil 1},,제안,regions/yeongsan/story.js:501
+ys_nalDadArcReply.7,yeongsan,ys_nalDadArcReply,날쌘,"먼저 내려가서 고갯길 봐 둘게.\n단풍골 장에서 보자, 눈길 보부상. 그땐 제값 받는다.",,제안,regions/yeongsan/story.js:502
+ys_nalDadArcReply.diary,yeongsan,ys_nalDadArcReply,일기,"아빠 말을 날쌘에게 그대로 옮겼다. 날쌘은 한참 말이 없다가, 갚을 게 없으면 뭘 지고 다니냐고 했다. 먼저 내려가 고갯길을 봐 두겠다고 했다. 단풍골 장에서 다시 보자고.",,제안,regions/yeongsan/story.js:503
+ys_ongdalArcMeet.1,yeongsan,ys_ongdalArcMeet,옹달 할미,(늙은 오소리가 금 간 솥에 눈을 퍼 담는다.)\n…물 찾아왔구먼. 샘은 얼었어.,,제안,regions/yeongsan/story.js:518
+ys_ongdalArcMeet.2,yeongsan,ys_ongdalArcMeet,옹달 할미,이 샘물은 땅 밑으로 호수에 흘러들어.\n두 해 전 겨울부터 그 물이 멎었지.,,제안,regions/yeongsan/story.js:519
+ys_ongdalArcMeet.3,yeongsan,ys_ongdalArcMeet,옹달 할미,아랫마을 사람들도 물 길으러 오다 발을 끊었어.\n내려가 봤더니 호수 섬에 갓 쓴 시커먼 게 앉았더구먼.,,제안,regions/yeongsan/story.js:520
+ys_ongdalArcMeet_l521.1,yeongsan,ys_ongdalArcMeet_l521,너구리,(남생이 할머니가 그랬지. 뭐가 지나간 자리엔\n샘이 먼저 언다고.),,제안,regions/yeongsan/story.js:521; guards: knows('dolneomeo:turtle-spring')
+ys_ongdalArcMeet.4,yeongsan,ys_ongdalArcMeet,옹달 할미,첫눈 뒤로 발을 끊은 애가 하나 있어.\n비탈에 사는 겁 많은 고라니. 내 다리론 비탈을 못 가.,,제안,regions/yeongsan/story.js:522
+ys_ongdalArcMeet.5,yeongsan,ys_ongdalArcMeet,옹달 할미,(할미가 솥 물을 표주박에 따라 마개를 막는다.)\n목화송이 모자를 보니 보부상이구먼. 이거 좀 날라 줄텨?,,제안,regions/yeongsan/story.js:525
+ys_ongdalArcMeet.6,yeongsan,ys_ongdalArcMeet,너구리,"네, 갖다드릴게요.\n비탈에 사는 고라니 맞죠?",,제안,regions/yeongsan/story.js:526
+ys_ongdalArcMeet.7,yeongsan,ys_ongdalArcMeet,옹달 할미,그려. 보부상한테 공짜 심부름은 안 시켜.\n갔다 오면 국물 한 그릇 줄 거여.,,제안,regions/yeongsan/story.js:527
+ys_ongdalArcMeet.8,yeongsan,ys_ongdalArcMeet,너구리,고맙습니다. 식기 전에 다녀올게요.,,제안,regions/yeongsan/story.js:528
+ys_ongdalArcMeet.diary,yeongsan,ys_ongdalArcMeet,일기,눈길 옹달샘이 얼어 오소리 할미가 금 간 솥에 눈을 녹여 산짐승에게 물을 주고 있었다. 비탈의 겁 많은 고라니 몫으로 표주박 물을 맡았다. 값은 국물 한 그릇.,,제안,regions/yeongsan/story.js:529
+ys_ongdalArcMeet.9,yeongsan,ys_ongdalArcMeet,속말,표주박 물을 비탈의 고라니한테 가져다주자.,,제안,regions/yeongsan/story.js:530
+ys_ongdalArcWater.1,yeongsan,ys_ongdalArcWater,너구리,옹달샘 할머니가 보낸 물이야.,,제안,regions/yeongsan/story.js:536
+ys_ongdalArcWater.2,yeongsan,ys_ongdalArcWater,살금이,할미 물이다… 연기 맛 나.\n(살금이가 반만 마시고 마개를 도로 막는다.),,제안,regions/yeongsan/story.js:537
+ys_ongdalArcWater.3,yeongsan,ys_ongdalArcWater,너구리,다 마셔도 돼.,,제안,regions/yeongsan/story.js:538
+ys_ongdalArcWater.4,yeongsan,ys_ongdalArcWater,살금이,"버, 버릇이야. 가을부터 반은 남겨서\n호숫가 그 너구리한테 날랐거든.",,제안,regions/yeongsan/story.js:539
+ys_ongdalArcWater.5,yeongsan,ys_ongdalArcWater,살금이,샘 얼고 할미 솥이 자꾸 비던데…\n내 탓 같아서 그 뒤로 못 갔어. 할미한텐 말하지 마.,,제안,regions/yeongsan/story.js:540
+ys_ongdalArcWater.diary,yeongsan,ys_ongdalArcWater,일기,"살금이에게 할미의 물을 전했다. 살금이는 반만 마셨다. 가을부터 할미 물을 반씩 남겨 호숫가 너구리에게 날랐는데, 샘이 언 뒤 솥이 자꾸 비는 게 제 탓 같아 발을 끊었다고 했다. 할미한테는 말하지 말라고.",,제안,regions/yeongsan/story.js:541
+ys_ongdalArcSoup.1,yeongsan,ys_ongdalArcSoup,너구리,갔다 왔어요. 잘 마셨대요.,,제안,regions/yeongsan/story.js:547
+ys_ongdalArcSoup.2,yeongsan,ys_ongdalArcSoup,옹달 할미,그럼 값을 쳐야지.\n(할미가 솔잎 띄운 국물을 떠 준다. 송진 냄새.),,제안,regions/yeongsan/story.js:548
+ys_ongdalArcSoup.3,yeongsan,ys_ongdalArcSoup,옹달 할미,더 추운 날엔 다래 덩굴 찧어서\n대추 하나 띄워 달여 먹어. 속이 풀려.,,제안,regions/yeongsan/story.js:549
+ys_ongdalArcSoup.4,yeongsan,ys_ongdalArcSoup,옹달 할미,근데 너 같은 꼬맹이가 이 겨울에 왜 혼자 올라와.,,제안,regions/yeongsan/story.js:550
+ys_ongdalArcSoup.5,yeongsan,ys_ongdalArcSoup,너구리,엄마가 아파요. 하던 말을 자꾸 잃어요.,,제안,regions/yeongsan/story.js:551
+ys_ongdalArcSoup.6,yeongsan,ys_ongdalArcSoup,옹달 할미,…겨울 산을 혼자 오르는 너구리는\n네가 둘째구먼. 첫째는… 국물 식는다. 마셔.,,제안,regions/yeongsan/story.js:552
+ys_ongdalArcSoup.7,yeongsan,ys_ongdalArcSoup,옹달 할미,…넌 길에서 뭐라고들 불러?,,제안,regions/yeongsan/story.js:554
+ys_ongdalArcSoup_v1.1,yeongsan,ys_ongdalArcSoup_v1,옹달 할미,많이도 받았구먼.,,제안,regions/yeongsan/story.js:556
+ys_ongdalArcSoup_v2.1,yeongsan,ys_ongdalArcSoup_v2,옹달 할미,…그려.,,제안,regions/yeongsan/story.js:556
+ys_ongdalArcSoup.8,yeongsan,ys_ongdalArcSoup,옹달 할미,저승 차사가 명부를 잃고 길을 잃은 거라더라.\n…나야 모르지. 소문이여.,,제안,regions/yeongsan/story.js:559
+ys_ongdalArcSoup.9,yeongsan,ys_ongdalArcSoup,옹달 할미,나도 마을에 내려갔다가 그게 부르는 소리에\n세 번째에 돌아봤어. 본이름 하나 뺏겼지.,,제안,regions/yeongsan/story.js:560
+ys_ongdalArcSoup.10,yeongsan,ys_ongdalArcSoup,옹달 할미,"그래도 처녀 적엔 샘골 큰애기, 시집와선 옹달댁,\n손주들한텐 할미. 부르는 이름이 많으니 솥은 아직 걸지.",,제안,regions/yeongsan/story.js:561
+ys_ongdalArcSoup.diary,yeongsan,ys_ongdalArcSoup,일기,"옹달 할미가 값이라며 솔잎 국물을 떠 주었다. 엄마가 아프다고 하니, 겨울 산을 혼자 오르는 너구리는 내가 둘째라고 했다. 할미는 마을에 내려갔다가 그놈에게 본이름 하나를 뺏겼다. 그래도 샘골 큰애기, 옹달댁, 할미로 부르는 이름이 많아 솥을 건다고 했다.",,제안,regions/yeongsan/story.js:562
+ys_momPathLine.1,yeongsan,ys_momPathLine,서술,두꺼비 할머니 댁,,제안,regions/yeongsan/story.js:567
+ys_momPathLine.2,yeongsan,ys_momPathLine,서술,메밀 고개,,제안,regions/yeongsan/story.js:567
+ys_momPathLine.3,yeongsan,ys_momPathLine,너구리,"({at_join}, 이 샘…\n엄마도 혼자 이 길을 다 지나왔구나.)",,제안,"regions/yeongsan/story.js:569; runtime expression: '('+at.join(', ')+', 이 샘…\n엄마도 혼자 이 길을 다 지나왔구나.)'"
+ys_ongdalArcKnot.1,yeongsan,ys_ongdalArcKnot,옹달 할미,"그 고라니, 내 물을 반씩 남기지? 알아.\n그래서 한 솥씩 더 끓였어. 그 애는 제 탓인 줄 알고.",,제안,regions/yeongsan/story.js:574
+ys_ongdalArcKnot.2,yeongsan,ys_ongdalArcKnot,너구리,"호숫가 너구리, 우리 아빠예요.",,제안,regions/yeongsan/story.js:575
+ys_ongdalArcKnot.3,yeongsan,ys_ongdalArcKnot,옹달 할미,"(할미가 국자를 내려놓는다.)\n…그 양반, 두 해 전 겨울에 들렀어. 그땐 말도 잘하더구먼.",,제안,regions/yeongsan/story.js:576
+ys_ongdalArcKnot.4,yeongsan,ys_ongdalArcKnot,옹달 할미,그해 여름에 너구리 하나가 혼자 지나가지 않았냐고.\n지나갔지. 볕 따가운 날. 물 한 바가지에 이걸 매 주고.,,제안,regions/yeongsan/story.js:577
+ys_ongdalArcKnot.5,yeongsan,ys_ongdalArcKnot,너구리,(할미 허리춤의 낡은 표주박 끈.\n내 보따리 매듭이랑 똑같다. 엄마가 가르쳐 준 매듭.),,제안,regions/yeongsan/story.js:578
+ys_ongdalArcKnot.6,yeongsan,ys_ongdalArcKnot,옹달 할미,그 양반이 그 매듭을 한참 만지더니\n내려올 때 물 또 얻어 마신다고 올라갔어.,,제안,regions/yeongsan/story.js:580
+ys_ongdalArcKnot.7,yeongsan,ys_ongdalArcKnot,옹달 할미,…안 내려오더구먼.,,제안,regions/yeongsan/story.js:581
+ys_ongdalArcKnot.8,yeongsan,ys_ongdalArcKnot,너구리,…지금은 저를 못 알아봐요.,,제안,regions/yeongsan/story.js:582
+ys_ongdalArcKnot.9,yeongsan,ys_ongdalArcKnot,옹달 할미,그럼 아직 물 한 바가지 빚이 있는 거여.\n빚진 이는 돌아오는 법이여.,,제안,regions/yeongsan/story.js:583
+ys_ongdalArcKnot.diary,yeongsan,ys_ongdalArcKnot,일기,옹달 할미가 두 해 전 겨울 아빠가 샘에 들렀다고 했다. 아빠는 그해 여름 혼자 지나간 너구리를 물었다. 할미의 표주박 끈은 그 너구리가 매 준 것. 내 보따리 매듭과 똑같았다. 엄마가 가르쳐 준 매듭이다.,,제안,regions/yeongsan/story.js:585
+ys_ONGDAL_CALL.1,yeongsan,ys_ONGDAL_CALL,옹달 할미,옛날엔 넋이 나가면 지붕에 올라\n북쪽 보고 이름을 세 번 불렀어. 넋은 북쪽으로 간다니까.,,제안,regions/yeongsan/story.js:591
+ys_ONGDAL_CALL.2,yeongsan,ys_ONGDAL_CALL,옹달 할미,여기가 북쪽 끝이여.\n그게 하필 여기 앉은 것도 다 그래서지.,,제안,regions/yeongsan/story.js:592
+ys_ONGDAL_CALL.3,yeongsan,ys_ONGDAL_CALL,옹달 할미,"그게 세 번 불러 데려간 건, 식구가 세 번 불러 데려오는 거여.\n옛날 고복이 그거구먼. 부르다 말면 안 돼.",,제안,regions/yeongsan/story.js:593
+ys_ONGDAL_CALL.4,yeongsan,ys_ONGDAL_CALL,옹달 할미,"초상집 문간엔 사잣밥도 차렸어. 밥 세 그릇, 짚신 세 켤레.\n데리러 온 차사 먹고 신고 가라고.",,제안,regions/yeongsan/story.js:594
+ys_ongdalArcSalg.1,yeongsan,ys_ongdalArcSalg,너구리,옹달샘 할머니가 물 반씩 남긴 거 다 아셨어.\n그 너구리 몫까지 한 솥씩 더 끓이셨대.,,제안,regions/yeongsan/story.js:598
+ys_ongdalArcSalg.2,yeongsan,ys_ongdalArcSalg,살금이,"(살금이의 귀가 확 선다.)\n그, 그럼 솥이 자꾸 빈 게…",,제안,regions/yeongsan/story.js:599
+ys_ongdalArcSalg.3,yeongsan,ys_ongdalArcSalg,살금이,봄이니까… 이번엔 내가 갈래. 샘까지.\n가져간 물 갚으러. …무서우면 중간에 한 번 쉬고.,,제안,regions/yeongsan/story.js:600
+ys_ongdalArcSalg.diary,yeongsan,ys_ongdalArcSalg,일기,살금이에게 할미가 다 알고 있었다고 전했다. 솥이 빈 건 할미가 아빠 몫까지 한 솥씩 더 끓여서였다. 살금이는 봄이니까 이번엔 제 발로 샘까지 가겠다고 했다. 그동안 가져간 물을 갚으러.,,제안,regions/yeongsan/story.js:601
+ys_ongdalArcDad.1,yeongsan,ys_ongdalArcDad,너구리,"아빠, 옹달샘 할머니가 주셨어요.\n매듭 임자한테 갖다주래요.",,제안,regions/yeongsan/story.js:607
+ys_ongdalArcDad.2,yeongsan,ys_ongdalArcDad,아빠,(아빠가 끈 매듭을 손가락으로 따라가다 멈춘다.\n눈을 감는다. 오래.),,제안,regions/yeongsan/story.js:608
+ys_ongdalArcDad.3,yeongsan,ys_ongdalArcDad,너구리,엄마 매듭 맞죠.\n저 아플 때 엄마가 여기 지나간 거죠.,,제안,regions/yeongsan/story.js:609
+ys_ongdalArcDad.4,yeongsan,ys_ongdalArcDad,아빠,…그래.,,제안,regions/yeongsan/story.js:610
+ys_ongdalArcDad.5,yeongsan,ys_ongdalArcDad,너구리,할머니가 아빠 빚도 받아 오래요. 물 한 바가지.,,제안,regions/yeongsan/story.js:611
+ys_ongdalArcDad.6,yeongsan,ys_ongdalArcDad,아빠,(아빠가 웃으며 내 손가락 셋을 펴 준다.)\n갚으러 오자. 셋이.,,제안,regions/yeongsan/story.js:612
+ys_ongdalArcDad.diary,yeongsan,ys_ongdalArcDad,일기,"아빠에게 옹달샘 표주박을 보였다. 아빠는 엄마 매듭에서 손을 멈추고 오래 눈을 감았다. 물 한 바가지 빚은 셋이서 갚으러 오자고, 내 손가락 셋을 펴 주었다.",,제안,regions/yeongsan/story.js:613
+ys_ongdalArcSpring.1,yeongsan,ys_ongdalArcSpring,옹달 할미,샘이 풀렸구먼. 솥은 이제 쉬어도 되고.\n(할미가 표주박에 첫 샘물을 받아 내 손에 쥐여 준다.),,제안,regions/yeongsan/story.js:619
+ys_ongdalArcSpring.2,yeongsan,ys_ongdalArcSpring,너구리,{얻음 ongdal_gourd 1},,제안,regions/yeongsan/story.js:619
+ys_ongdalArcSpring.3,yeongsan,ys_ongdalArcSpring,너구리,이건 할머니 거잖아요.,,제안,regions/yeongsan/story.js:620
+ys_ongdalArcSpring.4,yeongsan,ys_ongdalArcSpring,옹달 할미,끈은 내 게 아니지. 매듭 임자한테 갖다줘.\n그 양반 물 한 바가지 빚은 집에서 갚으라 하고.,,제안,regions/yeongsan/story.js:621
+ys_ongdalArcSpring.diary,yeongsan,ys_ongdalArcSpring,일기,"봄이 와 옹달샘이 풀렸다. 할미는 첫 샘물을 담은 표주박을 내게 맡겼다. 끈은 매듭 임자한테 돌려주고, 아빠의 물 한 바가지 빚은 집에서 갚게 하라고.",,제안,regions/yeongsan/story.js:622
+ys_talkOngdal_l627.1,yeongsan,ys_talkOngdal_l627,옹달 할미,(할미가 코를 킁킁거린다.)\n…낯선 짐승이구먼. 물 마시고 가.,,제안,regions/yeongsan/story.js:627; guards: G.form
+ys_talkOngdal_l630.1,yeongsan,ys_talkOngdal_l630,너구리,호숫가 끝에 우리 아빠가 있어요.\n불러도 안 돌아봐요.,,제안,regions/yeongsan/story.js:630; guards: !arcs() / F.dadDone&&!knows('ongdal:call')
+ys_talkOngdal_l628.1,yeongsan,ys_talkOngdal_l628,옹달 할미,샘이 얼어서 눈을 녹이는 중이여.\n한 모금 하고 가.,,제안,regions/yeongsan/story.js:631; guards: !arcs()
+ys_talkOngdal_l633.1,yeongsan,ys_talkOngdal_l633,옹달 할미,표주박은 비탈 고라니 몫이여.\n식기 전에 갖다줘.,,제안,regions/yeongsan/story.js:633; guards: !F.yOngdal2
+ys_talkOngdal_l635.1,yeongsan,ys_talkOngdal_l635,옹달 할미,솥은 계속 걸어 둔다.\n목마르면 또 와.,,제안,regions/yeongsan/story.js:637; guards: !F.yOngdal3
+ys_talkOngdal_l639.1,yeongsan,ys_talkOngdal_l639,옹달 할미,그게 섬에서 물러나야 호수도 샘도 풀리지.\n솥은 그때까지 걸어 둬야 혀.,,제안,regions/yeongsan/story.js:641; guards: !F.yOngdal4
+ys_talkOngdal.1,yeongsan,ys_talkOngdal,옹달 할미,표주박 잘 챙겨.\n매듭 임자 손에 쥐여 줘야 혀.,,제안,regions/yeongsan/story.js:644
+ys_ongdalArcFarewell.1,yeongsan,ys_ongdalArcFarewell,너구리,(할미가 엎어 두었던 솥을 다시 걸었다.\n솔잎 국물이 끓는다.),,제안,regions/yeongsan/story.js:650
+ys_ongdalArcFarewell.2,yeongsan,ys_ongdalArcFarewell,옹달 할미,국물 한 그릇은 내가 빚졌잖여.,,제안,regions/yeongsan/story.js:651
+ys_ongdalArcFarewell_l652.1,yeongsan,ys_ongdalArcFarewell_l652,옹달 할미,고라니가 오늘 아침 왔다 갔어. 제 발로.\n한 번 쉬고 오더구먼.,,제안,regions/yeongsan/story.js:652; guards: salgCame
+ys_ongdalArcFarewell_l653.1,yeongsan,ys_ongdalArcFarewell_l653,너구리,물 한 바가지는 셋이서 갚으러 올게요.,,제안,regions/yeongsan/story.js:653; guards: three
+ys_ongdalArcFarewell_l653.2,yeongsan,ys_ongdalArcFarewell_l653,너구리,"아빠 물 한 바가지, 꼭 갚으러 올게요.",,제안,regions/yeongsan/story.js:653; guards: three
+ys_ongdalArcFarewell_v1.1,yeongsan,ys_ongdalArcFarewell_v1,옹달 할미,셋이면 세 바가지여. …국물은 한 그릇씩만 줄 거고.,,제안,regions/yeongsan/story.js:654
+ys_ongdalArcFarewell_v2.1,yeongsan,ys_ongdalArcFarewell_v2,옹달 할미,오냐. 솥 걸어 놓고 기다리마.,,제안,regions/yeongsan/story.js:654
+ys_ongdalArcFarewell.diary,yeongsan,ys_ongdalArcFarewell,일기,내려가기 전 옹달 할미가 엎어 두었던 솥을 다시 걸어 빚진 국물을 끓여 주었다. 아빠 물 한 바가지 빚은 꼭 갚으러 오기로 했다. 할미는 솥 걸어 놓고 기다리겠다고 했다.,,제안,regions/yeongsan/story.js:655
+ys_SUMMER_AFTER.1,yeongsan,ys_SUMMER_AFTER,너구리,…엄마가 혼자 여기까지 왔어요?\n나 아플 때?,,제안,regions/yeongsan/story.js:678
+ys_SUMMER_AFTER.2,yeongsan,ys_SUMMER_AFTER,너구리,(그 여름. 할머니 약방에서 앓다 깨어 보니 엄마가 없었다.\n금방 온다던 엄마는 단풍이 들고서야 왔다.),,제안,regions/yeongsan/story.js:680
+ys_SUMMER_AFTER.3,yeongsan,ys_SUMMER_AFTER,두루미,아랫녘 늙은 두꺼비한테 이 나무 얘기를 들었다더구나.\n아비는 먼 장삿길에 있었고.,,제안,regions/yeongsan/story.js:681
+ys_SUMMER_AFTER.4,yeongsan,ys_SUMMER_AFTER,두루미,네 숨은 그날부터 나무가 쥐었다.\n그래서 네가 여기 서 있다.,,제안,regions/yeongsan/story.js:682
+ys_SUMMER_AFTER.5,yeongsan,ys_SUMMER_AFTER,두루미,"값도 그날 나무로 들었다.\n둔갑은 바로, 말은 실 끝을 당기듯 조금씩.",,제안,regions/yeongsan/story.js:683
+ys_SUMMER_AFTER.6,yeongsan,ys_SUMMER_AFTER,너구리,(돌아온 엄마는 그때부터 둔갑을 못 했다.\n그다음엔 말이 끊기고… 내 이름을 잊었다.),,제안,regions/yeongsan/story.js:684
+ys_SUMMER_AFTER.7,yeongsan,ys_SUMMER_AFTER,두루미,말 가운데 가장 귀한 말부터 나간다.\n어미가 네 이름부터 잊은 까닭이다.,,제안,regions/yeongsan/story.js:685
+ys_SUMMER_AFTER.8,yeongsan,ys_SUMMER_AFTER,너구리,아빠는요? 아빠는 왜 저렇게 됐어요?,,제안,regions/yeongsan/story.js:686
+ys_CRANE_DAD_AFTER.1,yeongsan,ys_CRANE_DAD_AFTER,너구리,…엄마 목소리로요?\n그게 아빠 이름은 어떻게 알았어요?,,제안,regions/yeongsan/story.js:692
+ys_CRANE_DAD_AFTER.2,yeongsan,ys_CRANE_DAD_AFTER,두루미,날마다 나무 앞에서 제 이름을 대며 빌었으니.\n그게 다 들었지.,,제안,regions/yeongsan/story.js:693
+ys_CRANE_DAD_AFTER.3,yeongsan,ys_CRANE_DAD_AFTER,두루미,목소리는 나무가 쥐고 있던 것이다.\n명패를 맬 때 어미가 네 이름을 부른 소리.,,제안,regions/yeongsan/story.js:694
+ys_CRANE_DAD_AFTER.4,yeongsan,ys_CRANE_DAD_AFTER,너구리,아빠는 그게 엄마가 아닌 줄 몰랐어요?,,제안,regions/yeongsan/story.js:695
+ys_CRANE_DAD_AFTER.5,yeongsan,ys_CRANE_DAD_AFTER,두루미,알았을 게다.\n돌아보지 말라는 소리도 들었고.,,제안,regions/yeongsan/story.js:696
+ys_CRANE_DAD_AFTER.6,yeongsan,ys_CRANE_DAD_AFTER,두루미,그래도 돌아봤다.\n어미 목소리를 다시는 못 들을 줄 알았겠지.,,제안,regions/yeongsan/story.js:697
+ys_CRANE_DAD_AFTER_l698.1,yeongsan,ys_CRANE_DAD_AFTER_l698,너구리,(살금이가 봤다던 게… 그 밤이었구나.),,제안,regions/yeongsan/story.js:698; guards: G.f.salgDone
+ys_CRANE_DAD_AFTER.7,yeongsan,ys_CRANE_DAD_AFTER,두루미,몸에 안은 이름은 지키는 이가 있어 끌려가지 않는다.\n그래서 네 명패는 아직 남았다.,,제안,regions/yeongsan/story.js:699
+ys_CRANE_DAD_AFTER.8,yeongsan,ys_CRANE_DAD_AFTER,너구리,(…아빠가 묶었다 풀던 매듭.\n내 명패를 붙들고 있던 거였어.),,제안,regions/yeongsan/story.js:700
+ys_craneCall.1,yeongsan,ys_craneCall,너구리,"(얼음 끝에 커다란 흰 새가 한 다리로 서 있다.\n고개는 섬 쪽, 신목만 본다.)",,제안,regions/yeongsan/story.js:716
+ys_craneCall.2,yeongsan,ys_craneCall,두루미,…거기 서거라. 지금 온다.,,제안,regions/yeongsan/story.js:717
+ys_craneCall.3,yeongsan,ys_craneCall,섬 쪽 목소리,"(섬 쪽에서 붉은 천이 바람에 날린다.)\n""학선아.""",Rg.pics.craneCall,제안,regions/yeongsan/story.js:718
+ys_craneCall.4,yeongsan,ys_craneCall,너구리,(누구를…?),,제안,regions/yeongsan/story.js:719
+ys_craneCall.5,yeongsan,ys_craneCall,섬 쪽 목소리,"""학선아.""",,제안,regions/yeongsan/story.js:720
+ys_craneCall.6,yeongsan,ys_craneCall,두루미,(흰 깃이 떨린다.)\n나를 부르는 거다. 너도 돌아보지 마라.,,제안,regions/yeongsan/story.js:721
+ys_craneCall.7,yeongsan,ys_craneCall,두루미,세 번째가 온다.\n손발 다 멈춰라.,,제안,regions/yeongsan/story.js:722
+ys_craneHoldBroke.1,yeongsan,ys_craneHoldBroke,너구리,(몸이 저절로 섬 쪽으로 반쯤 돌았다.),,제안,regions/yeongsan/story.js:726
+ys_craneHoldBroke.2,yeongsan,ys_craneHoldBroke,두루미,돌지 말라 했다.\n…또 온다.,,제안,regions/yeongsan/story.js:727
+ys_craneHoldBroke.3,yeongsan,ys_craneHoldBroke,섬 쪽 목소리,"""…학선아.""",,제안,regions/yeongsan/story.js:728
+ys_craneHoldDone.diary,yeongsan,ys_craneHoldDone,일기,"신목 섬 앞 얼음 끝에서 늙은 두루미 곁에 섰다. 섬 쪽에서 붉은 천이 날리며 ""학선아"" 하고 세 번 불렀다. 두루미를 부르는 소리였다. 세 번째에 손발을 다 멈추고 버텼다. 셋째에 돌아보면 이름이 붉은 천에 적힌단다.",,제안,regions/yeongsan/story.js:732
+ys_craneHoldDone.1,yeongsan,ys_craneHoldDone,너구리,(붉은 붓 자국이 미끄러지듯 흩어졌다.\n바람 소리만 남았다.),,제안,regions/yeongsan/story.js:733
+ys_craneHoldDone.2,yeongsan,ys_craneHoldDone,두루미,…세 번째다.\n이게 데려가는 부름이다.,,제안,regions/yeongsan/story.js:734
+ys_craneHoldDone.3,yeongsan,ys_craneHoldDone,두루미,셋째에 돌아보면 이름이 저 붉은 천에 적힌다.\n그 이름으로 산 날들도 같이 적혀 가지.,,제안,regions/yeongsan/story.js:735
+ys_craneHoldDone_l736.1,yeongsan,ys_craneHoldDone_l736,너구리,(아기 곰한테 온 소리도 세 번째가 고비였다.),,제안,regions/yeongsan/story.js:736; guards: F.yLureDone
+ys_craneHoldDraw.1,yeongsan,ys_craneHoldDraw,서술,"""학선아.""",,제안,regions/yeongsan/story.js:759
+ys_craneStory.diary,yeongsan,ys_craneStory,일기,"신목지기 두루미가 들려주었다. 내가 앓아누웠던 그 여름, 엄마가 혼자 이 섬에 와서, 내 이름을 쓴 명패를 신목 가지에 엄마 매듭으로 맸다. 값으로 둔갑과 말을 냈다. 둔갑은 그날로 나갔고 말은 조금씩 따라 나간다. 그해 겨울 아빠가 평생 모은 것을 지고 와 바치려 했지만, 그 무렵 어둑차사가 내려앉아 신목 이름을 먹었다. 이름 잃은 나무는 셈을 받지 못했다. 아빠는 내 명패를 풀어 품에 안았다. 어느 밤 어둑차사가 엄마 목소리로 아빠 이름을 세 번 불렀고, 세 번째에 아빠가 돌아봤다.",,제안,regions/yeongsan/story.js:765
+ys_craneStory.1,yeongsan,ys_craneStory,너구리,할아버지는… 누구세요?,,제안,regions/yeongsan/story.js:771
+ys_craneStory.2,yeongsan,ys_craneStory,두루미,이 섬 나무를 지키는 늙은 새다.,,제안,regions/yeongsan/story.js:772
+ys_craneStory.3,yeongsan,ys_craneStory,두루미,어미들이 아이 이름 쓴 나무 패를 가져오면\n받아서 신목 가지에 매어 주었지.,Rg.pics.myeongdari,제안,regions/yeongsan/story.js:773
+ys_craneStory.4,yeongsan,ys_craneStory,두루미,명패라 한다. 나무가 이름을 쥐고 있으면\n저승 명부가 그 아이를 못 데려간다.,,제안,regions/yeongsan/story.js:774
+ys_craneStory_l775.1,yeongsan,ys_craneStory_l775,너구리,(아빠가 품에 안고 있던 나무 패…\n그거였구나.),,제안,regions/yeongsan/story.js:775; guards: F.dadDone
+ys_craneStory.5,yeongsan,ys_craneStory,두루미,(두루미가 고개는 그대로 두고 눈만 내린다.\n내 보따리 끈에서 눈이 멈춘다.),,제안,regions/yeongsan/story.js:776
+ys_craneStory.6,yeongsan,ys_craneStory,두루미,그 매듭은 누구한테 배웠느냐.,,제안,regions/yeongsan/story.js:777
+ys_craneStory.7,yeongsan,ys_craneStory,너구리,"엄마요.\n두 번 감고, 한 번 당기는 거.",,제안,regions/yeongsan/story.js:778
+ys_craneStory.8,yeongsan,ys_craneStory,두루미,…그럼 네가 그 아이로구나.,,제안,regions/yeongsan/story.js:779
+ys_craneStory.9,yeongsan,ys_craneStory,두루미,이 얼음 끝에서 본 것을 말해 주마.\n…이 눈은 섬 쪽만 본다.,null,제안,regions/yeongsan/story.js:780
+ys_craneStory_l783.1,yeongsan,ys_craneStory_l783,너구리,(장터 등잔발 아저씨가 그랬다. 아빠가 짐을 내려놓고\n한참 집 쪽 하늘만 보더라고.),,제안,regions/yeongsan/story.js:783; guards: arcs()&&F.lampWoke
+ys_craneStory_l784.1,yeongsan,ys_craneStory_l784,너구리,(마지막 편지엔 돌아온다는 말뿐이었다.\n무슨 값을 치르러 가는지는 한 줄도 없었다. …엄마가 읽을 테니까.),,제안,regions/yeongsan/story.js:784; guards: arcs()
+ys_craneStory.10,yeongsan,ys_craneStory,너구리,할아버지는… 보고만 계셨어요?,,제안,regions/yeongsan/story.js:785
+ys_craneStory.11,yeongsan,ys_craneStory,두루미,"나는 고개를 못 돌렸다. 돌면 내 이름이 나가고,\n그럼 새 명패를 맬 이가 없지.",,제안,regions/yeongsan/story.js:786
+ys_craneStory.12,yeongsan,ys_craneStory,두루미,…부끄러운 셈이다.,,제안,regions/yeongsan/story.js:787
+ys_craneStory.13,yeongsan,ys_craneStory,너구리,섬에 앉은 그건… 뭐예요?,,제안,regions/yeongsan/story.js:788
+ys_craneStory.14,yeongsan,ys_craneStory,두루미,산사람들은 어둑차사라 부르더구나.\n저승 차사가 어둠을 뒤집어썼다고.,,제안,regions/yeongsan/story.js:790
+ys_craneStory.15,yeongsan,ys_craneStory,두루미,명부를 삼킨 구렁이가\n차사 흉내를 낸다는 이도 있고.,,제안,regions/yeongsan/story.js:791
+ys_craneStory.16,yeongsan,ys_craneStory,두루미,나는 그냥 겨울밤이 갓을 쓴 거라고 본다.\n밤이 길면 길수록 커지니.,,제안,regions/yeongsan/story.js:792
+ys_craneStory.17,yeongsan,ys_craneStory,두루미,어미가 낸 값은 나무가 쥐고 있다.\n나무가 제 이름을 잊었으니 그 셈도 묶여 있지.,,제안,regions/yeongsan/story.js:794
+ys_craneStory.18,yeongsan,ys_craneStory,두루미,그놈을 물리면 붉은 천이 풀린다.\n적힌 이름들이 임자에게 돌아가지.,,제안,regions/yeongsan/story.js:795
+ys_craneStory.19,yeongsan,ys_craneStory,두루미,"신목 이름도, 네 아비 이름도.",,제안,regions/yeongsan/story.js:796
+ys_craneStory.20,yeongsan,ys_craneStory,두루미,세 번째에는 돌아보지 마라.\n…가거라. 나는 여기서 듣고 있으마.,,제안,regions/yeongsan/story.js:797
+ys_talkCrane_l801.1,yeongsan,ys_talkCrane_l801,너구리,(커다란 흰 새가 한 다리로 서서 섬만 본다.),,제안,regions/yeongsan/story.js:801; guards: !F.dadDone
+ys_talkCrane_l801.2,yeongsan,ys_talkCrane_l801,두루미,…호숫가 끝에 가 보거라.\n거기 앉은 너구리를 보고 오너라.,,제안,regions/yeongsan/story.js:802; guards: !F.dadDone
+ys_talkCrane_l806.1,yeongsan,ys_talkCrane_l806,두루미,(두루미는 섬만 본다.)\n세 번째에는 돌아보지 마라.,,제안,regions/yeongsan/story.js:806; guards: !G.boss.dead
+ys_talkCrane_l810_v1.1,yeongsan,ys_talkCrane_l810_v1,두루미,그게 짚신을 신고 북쪽으로 갔다.\n…네 아비를 불러 오너라.,,제안,regions/yeongsan/story.js:810; guards: !F.dadBack
+ys_talkCrane_l810_v2.1,yeongsan,ys_talkCrane_l810_v2,두루미,붉은 천이 풀렸다.\n…네 아비를 불러 오너라.,,제안,regions/yeongsan/story.js:810; guards: !F.dadBack
+ys_craneSpring.diary,yeongsan,ys_craneSpring,일기,붉은 천이 풀려 이름들이 눈발처럼 흩어졌다. 두루미가 첫눈 뒤 처음으로 접었던 다리를 내리고 신목의 이름을 세 번 불렀다. 세 번째에 빈 가지 끝마다 새잎이 돋았다.,,제안,regions/yeongsan/story.js:818
+ys_craneSpring.1,yeongsan,ys_craneSpring,너구리,(붉은 천이 바람에 풀려 날아간다.\n글자 같은 것들이 눈발처럼 흩어진다.),,제안,regions/yeongsan/story.js:819
+ys_craneSpring.2,yeongsan,ys_craneSpring,두루미,(얼음 끝의 두루미가 접었던 다리를 내린다.\n첫눈 뒤 처음이다.),,제안,regions/yeongsan/story.js:820
+ys_craneSpring.3,yeongsan,ys_craneSpring,두루미,"(두루미가 신목을 올려다보며 부른다.)\n""──.""",,제안,regions/yeongsan/story.js:821
+ys_craneSpring.4,yeongsan,ys_craneSpring,너구리,(나무 이름이다. 나는 모르는 이름.),,제안,regions/yeongsan/story.js:822
+ys_craneSpring.5,yeongsan,ys_craneSpring,두루미,"""──.""",,제안,regions/yeongsan/story.js:823
+ys_craneSpring.6,yeongsan,ys_craneSpring,두루미,"""──!""",,제안,regions/yeongsan/story.js:824
+ys_craneSpring.7,yeongsan,ys_craneSpring,너구리,"(세 번째에, 빈 가지 끝마다\n연둣빛이 터졌다.)",Rg.pics.treeWakes,제안,regions/yeongsan/story.js:825
+ys_craneSpring.8,yeongsan,ys_craneSpring,두루미,"…제 이름을 기억했구나.\n불러 줄 이가 있어야 한다. 나무도, 사람도.",,제안,regions/yeongsan/story.js:826
+ys_returnPrep_l832.1,yeongsan,ys_returnPrep_l832,아빠,(아빠가 지게 끈을 고쳐 매고 남쪽을 본다.),,제안,regions/yeongsan/story.js:832; guards: first
+ys_returnPrep_v1.1,yeongsan,ys_returnPrep_v1,너구리,"엄마가 기다려요. …가자, 아빠.",,제안,regions/yeongsan/story.js:833
+ys_returnPrep_v2.1,yeongsan,ys_returnPrep_v2,너구리,"…가자, 아빠.",,제안,regions/yeongsan/story.js:833
+ys_returnPrep.c1,yeongsan,ys_returnPrep,고르기,아빠와 집으로 돌아간다,,제안,regions/yeongsan/story.js:834
+ys_returnPrep.c2,yeongsan,ys_returnPrep,고르기,조금 더 둘러보고 간다,,제안,regions/yeongsan/story.js:835
+ys_go.2,yeongsan,ys_go,속말,봄 호수를 좀 더 둘러보자. 갈 땐 아빠나 두루미 할아버지께 말씀드리고.,,제안,regions/yeongsan/story.js:835
+ys_hangMyeongpae.1,yeongsan,ys_hangMyeongpae,너구리,(아빠와 신목 아래에 섰다.\n가지마다 빈 끈 자리가 남아 있다.),,제안,regions/yeongsan/story.js:851
+ys_hangMyeongpae.2,yeongsan,ys_hangMyeongpae,너구리,(새잎 돋은 낮은 가지에 반들반들한 자리가 있다.\n엄마가 맸던 자리다.),,제안,regions/yeongsan/story.js:852
+ys_hangMyeongpae.3,yeongsan,ys_hangMyeongpae,너구리,"(명패 끈을 가지에 두 번 감고, 한 번 당겼다.\n아빠 손이 겨우내 묶던 그대로.)",Rg.pics.myeongdari,제안,regions/yeongsan/story.js:853
+ys_hangMyeongpae.4,yeongsan,ys_hangMyeongpae,아빠,(아빠가 매듭을 손끝으로 쓸어 본다.)\n…네 어미 매듭이다.,,제안,regions/yeongsan/story.js:854
+ys_hangMyeongpae.5,yeongsan,ys_hangMyeongpae,두루미,(얼음 끝의 두루미가 날아와 신목 곁에 내린다.\n처음으로 섬을 밟는다.),,제안,regions/yeongsan/story.js:855
+ys_hangMyeongpae.6,yeongsan,ys_hangMyeongpae,두루미,나무가 제 이름을 되찾았다.\n그 이름을 찾아 준 게 너다.,,제안,regions/yeongsan/story.js:856
+ys_hangMyeongpae.7,yeongsan,ys_hangMyeongpae,두루미,어미가 숨을 사 간 아이가\n나무에게 이름을 돌려줬다.,,제안,regions/yeongsan/story.js:857
+ys_hangMyeongpae.8,yeongsan,ys_hangMyeongpae,두루미,"셈이 넘친다.\n나무가 어미의 값을 돌려보낸다. 둔갑도, 말도.",,제안,regions/yeongsan/story.js:858
+ys_hangMyeongpae.9,yeongsan,ys_hangMyeongpae,너구리,…엄마가 나아요?,,제안,regions/yeongsan/story.js:859
+ys_hangMyeongpae.10,yeongsan,ys_hangMyeongpae,두루미,집에 가 보거라.,,제안,regions/yeongsan/story.js:860
+ys_hangMyeongpae.11,yeongsan,ys_hangMyeongpae,너구리,"(바람이 분다. 내 명패 곁 새잎 하나가 떨어져\n남쪽으로, 단풍골 쪽으로 날아간다.)",Rg.pics.treeWakes,제안,regions/yeongsan/story.js:861
+ys_hangMyeongpae.12,yeongsan,ys_hangMyeongpae,아빠,(아빠가 잎이 안 보일 때까지 남쪽을 본다.\n내 어깨를 쥔 손에 힘이 들어간다.),,제안,regions/yeongsan/story.js:862
+ys_hangMyeongpae_l863.1,yeongsan,ys_hangMyeongpae_l863,너구리,(선착장에 작은 배가 닿아 있다.\n노를 쥔 살금이가 이쪽을 보고 있다.),,제안,regions/yeongsan/story.js:863; guards: salgCalls
+ys_hangMyeongpae_l863.2,yeongsan,ys_hangMyeongpae_l863,살금이,"머, 멈춤이! 봄이야!",,제안,regions/yeongsan/story.js:864; guards: salgCalls
+ys_hangMyeongpae_l863.3,yeongsan,ys_hangMyeongpae_l863,너구리,(돌아보았다. 그놈 앞에서처럼.\n…이번엔 따뜻하다.),,제안,regions/yeongsan/story.js:864; guards: salgCalls
+ys_hangMyeongpae.diary,yeongsan,ys_hangMyeongpae,일기,"아빠가 겨우내 안고 있던 내 명패를 신목 가지에 엄마 매듭으로 다시 맸다. 두루미 할아버지가 처음으로 섬에 건너와, 나무가 엄마의 둔갑과 말을 돌려보낸다고 했다. 새잎 하나가 남쪽으로 날아갔다.",,제안,regions/yeongsan/story.js:867
+ys_story.1,yeongsan,ys_story,서술,언 손으로 부시를 쳐서 겨우 불을 피웠다. 여기서 숨 고르고 가자.,,제안,regions/yeongsan/story.js:878
+ys_startGangcheol_l885.diary,yeongsan,ys_startGangcheol_l885,일기,어둑차사를 부수지 않고 사잣밥을 차려 주었다. 그것은 짚신을 신고 갓을 숙인 뒤 북쪽 길로 걸어 사라졌다. 붉은 천은 두고 갔다.,,제안,regions/yeongsan/story.js:885; guards: res==='win'||res==='calm' / res==='calm'
+ys_startGangcheol_l882.diary,yeongsan,ys_startGangcheol_l882,일기,"어둑차사는 이름을 세 번 부른다. 세 번째에 손을 멈추면 이름을 지킨다. 마주 보고 있으면 그림자가 커지고, 붉은 오랏줄과 까마귀가 날아든다. 싸우는 동안 그것이 자꾸 내 발께를 내려다봤다. 갓 아래 발이 맨발이었다.",,제안,regions/yeongsan/story.js:895; guards: res==='win'||res==='calm'
+ys_hint_l882.1,yeongsan,ys_hint_l882,너구리,(세 번째엔 손을 멈춰야 해.\n그리고… 그게 자꾸 내 발을 내려다봤어.),,제안,regions/yeongsan/story.js:896; guards: res==='win'||res==='calm'
+ys_hint_l882.2,yeongsan,ys_hint_l882,너구리,(설피 밑 내 짚신을.\n그건 맨발이었어.),,제안,regions/yeongsan/story.js:897; guards: res==='win'||res==='calm'
+ys_hint_l882.3,yeongsan,ys_hint_l882,속말,준비되면 다시 섬으로 가자.,,제안,regions/yeongsan/story.js:897; guards: res==='win'||res==='calm'
+ys_startGangcheol_l899.diary,yeongsan,ys_startGangcheol_l899,일기,어둑차사 앞에서 밀려날 때 누가 내 뒷덜미를 끌어냈다. 아빠였다. 아빠는 나를 내가 피워 둔 불가에 내려놓았다. 나를 알아본 건 아니었다. 아빠는 제 발자국을 되짚어 호숫가로 돌아갔다.,,제안,regions/yeongsan/story.js:902; guards: res==='win'||res==='calm' / G.f.nameDadPullDue
+ys_startGangcheol_l899.1,yeongsan,ys_startGangcheol_l899,너구리,(뒷덜미가 확 당겨졌다.\n누가 나를 불가까지 끌어낸다.),,제안,regions/yeongsan/story.js:903; guards: res==='win'||res==='calm' / G.f.nameDadPullDue
+ys_startGangcheol_l899.2,yeongsan,ys_startGangcheol_l899,너구리,…아빠?,,제안,regions/yeongsan/story.js:904; guards: res==='win'||res==='calm' / G.f.nameDadPullDue
+ys_startGangcheol_l899.3,yeongsan,ys_startGangcheol_l899,너구리,"(아빠다. 한 팔엔 나무 패를 안은 채 나를 불 곁에 내려놓고,\n나를 보지도 않고 제 발자국을 되짚어 돌아간다.)",,제안,regions/yeongsan/story.js:905; guards: res==='win'||res==='calm' / G.f.nameDadPullDue
+ys_startGangcheol_l899.4,yeongsan,ys_startGangcheol_l899,너구리,(알아본 건 아니었다.\n그래도 손은 왔다.),,제안,regions/yeongsan/story.js:906; guards: res==='win'||res==='calm' / G.f.nameDadPullDue
+ys_homeReply_l916.1,yeongsan,ys_homeReply_l916,너구리,(돌아온 까치가 두 날개를 둥글게 모아 가슴에 댔다.),,제안,regions/yeongsan/story.js:917; guards: parcel.itemId
+ys_homeReply_l916.2,yeongsan,ys_homeReply_l916,너구리,(엄마가 내가 보낸 걸 그렇게 품고 있었나 보다.),,제안,regions/yeongsan/story.js:917; guards: parcel.itemId
+ys_homeReply_l916.3,yeongsan,ys_homeReply_l916,너구리,(돌아온 까치가 날개 끝으로 호수 물길을 그렸다.),,제안,regions/yeongsan/story.js:918; guards: parcel.itemId
+ys_homeReply_l916.4,yeongsan,ys_homeReply_l916,너구리,(엄마가 내 그림을 손끝으로 따라갔나 보다.),,제안,regions/yeongsan/story.js:918; guards: parcel.itemId
+ys_goHome.diary,yeongsan,ys_goHome,일기,신목 가지에 내 명패를 다시 걸었다. 이제 아빠와 집으로 간다.,,제안,regions/yeongsan/story.js:926
+ys_goHome.1,yeongsan,ys_goHome,아빠,(아빠가 제 지게를 내려놓고 내 보따리를 옮겨 싣는다.\n오래된 끈을 풀어 내 어깨에 맞게 고쳐 맨다.),,제안,regions/yeongsan/story.js:928
+ys_goHome.2,yeongsan,ys_goHome,아빠,(등에 닿는 받침을 살피고 끈을 한 번 더 당긴다.\n아빠가 양손을 놓아도 지게가 꼭 붙어 있다.),,제안,regions/yeongsan/story.js:929
+ys_goHome.3,yeongsan,ys_goHome,아빠,(아빠가 내 어깨를 두드리고 남쪽을 가리킨다.)\n…가자.,,제안,regions/yeongsan/story.js:930
+ys_goHome.4,yeongsan,ys_goHome,너구리,"가자, 아빠. 엄마한테.",,제안,regions/yeongsan/story.js:931
+ys_goHome_l932.1,yeongsan,ys_goHome_l932,너구리,(내가 그려 둔 열두 도장 위에서 아빠 손이 멈췄다.\n뒤에 올 이들 보라고 찍은 손을 내가 따라왔다.),,제안,regions/yeongsan/story.js:933; guards: !CLASSIC&&stampCount()>=12
+ys_goHome_l932.2,yeongsan,ys_goHome_l932,아빠,(아빠가 내 발 옆에 발을 나란히 놓는다.\n이번에는 둘이서 돌아간다.),,제안,regions/yeongsan/story.js:934; guards: !CLASSIC&&stampCount()>=12
+ys_unpackBefore.1,yeongsan,ys_unpackBefore,서술,(집에 닿으니 엄마는 잠들어 있었다. 나는 머리맡에 앉아 보따리를 푼다.),,제안,regions/yeongsan/story.js:945
+ys_unpackBefore_l946.1,yeongsan,ys_unpackBefore_l946,서술,"(두꺼비 할머니가 간직해 온 포대기 끈. 내가 앓던 그 여름, 엄마가 나를 업고 할머니 약방에 왔던 끈이다.)",,제안,regions/yeongsan/story.js:946; guards: knows('galchamgol:arc-toad-wrap')
+ys_unpackBefore_l947.1,yeongsan,ys_unpackBefore_l947,서술,(메밀댁 아주머니가 돌려준 꽃수 보자기. 귀퉁이 꽃은 엄마 솜씨다.),,제안,regions/yeongsan/story.js:947; guards: knows('dolneomeo:flower-bojagi')
+ys_unpackBefore_l948.1,yeongsan,ys_unpackBefore_l948,서술,(옹달샘 표주박. 끈은 엄마가 맨 매듭 그대로다.),,제안,regions/yeongsan/story.js:948; guards: has('ongdal_gourd')
+ys_unpackBefore_l951.1,yeongsan,ys_unpackBefore_l951,서술,"(다람쥐 형제가 골라 준 도토리 두 알. 큰 것 하나, 작은 것 하나.)",,제안,regions/yeongsan/story.js:951; guards: acorn
+ys_unpackBefore_v1.1,yeongsan,ys_unpackBefore_v1,서술,"(하나씩 경대 위에 올린다. 엄마가 혼자 지나간 길을, 거꾸로 내가 따라 돌아왔다.)",,제안,regions/yeongsan/story.js:952
+ys_unpackBefore_v2.1,yeongsan,ys_unpackBefore_v2,서술,(하나씩 경대 위에 올린다. 길에서 쓴 수첩도 그 곁에.),,제안,regions/yeongsan/story.js:952
+ys_unpackBefore_v3.1,yeongsan,ys_unpackBefore_v3,서술,(길에서 쓴 수첩을 경대 위에 올려 둔다.),,제안,regions/yeongsan/story.js:952
+ys_unpackAfter_l958.1,yeongsan,ys_unpackAfter_l958,서술,(엄마가 경대 위 포대기 끈을 집어 손끝으로 오래 쓸어 본다. 그러고는 내 손목에 한 번 감아 준다.),,제안,regions/yeongsan/story.js:958; guards: knows('galchamgol:arc-toad-wrap')
+ys_unpackAfter_l959.1,yeongsan,ys_unpackAfter_l959,서술,"(꽃수 보자기는 엄마 무릎에 올렸다. 메밀댁 아주머니 말도 전해야지. 매듭, 잘 배웠다고.)",,제안,regions/yeongsan/story.js:959; guards: knows('dolneomeo:flower-bojagi')
+ys_unpackAfter_l960_v1.1,yeongsan,ys_unpackAfter_l960_v1,서술,(아빠가 표주박을 엄마 손에 쥐여 주고 손가락 셋을 편다. 물 한 바가지 빚은 셋이서 갚으러 간다.),,제안,regions/yeongsan/story.js:960; guards: has('ongdal_gourd')
+ys_unpackAfter_l960_v2.1,yeongsan,ys_unpackAfter_l960_v2,서술,(아빠가 표주박을 엄마 손에 쥐여 준다. 엄마가 매듭을 손끝으로 따라간다.),,제안,regions/yeongsan/story.js:960; guards: has('ongdal_gourd')
+ys_unpackAfter_l962.1,yeongsan,ys_unpackAfter_l962,서술,(도토리 두 알은 엄마랑 하나씩 나눠 쥐었다.),,제안,"regions/yeongsan/story.js:962; guards: F.galArcBros3&&has('acorn_gift',2)"
+ys_unpackAfter_l963.1,yeongsan,ys_unpackAfter_l963,서술,"(봄이다. 여울이랑 약속한 대로, 엄마랑 개울에 빨래하러 가야지.)",,제안,regions/yeongsan/story.js:963; guards: F.galArcOtter3
+ys_unpackAfter_l964.1,yeongsan,ys_unpackAfter_l964,서술,(큰 장터에도 들러야지. 부엉 영감님 장부의 빈 이름 칸에 {jo_n} 적으러.),,제안,"regions/yeongsan/story.js:964; guards: F.jangteoArcsKid2; runtime expression: '(큰 장터에도 들러야지. 부엉 영감님 장부의 빈 이름 칸에 '+jo(n,'을','를')+' 적으러.)'"
+ys_LEAF_LINE.1,yeongsan,ys_LEAF_LINE,서술,"(경대 위 엄마의 마른 잎이 초록빛을 되찾았다. 잠든 엄마 입술에 대 보니, 삐익, 내 잎과 같은 소리가 났다.)",,제안,regions/yeongsan/story.js:969
+ys_newTagLine.1,yeongsan,ys_newTagLine,서술,"(그날 밤 아빠가 박달나무 패를 깎았다. 앞면에 {n}, 뒷면에 流. 아빠 짐표 곁에 나란히 지게에 단다.)",,제안,"regions/yeongsan/story.js:970; runtime expression: '(그날 밤 아빠가 박달나무 패를 깎았다. 앞면에 '+n+', 뒷면에 流. 아빠 짐표 곁에 나란히 지게에 단다.)'"
+ys_endExtra.1,yeongsan,ys_endExtra,서술,(방 안에 반딧불이 가득 찬다. 예전처럼.),,제안,regions/yeongsan/story.js:977
+ys_endExtra.2,yeongsan,ys_endExtra,서술,"(빛이 한데 모여 엄마가 되고, 엄마가 내 얼굴을 쓰다듬는다.)",,제안,regions/yeongsan/story.js:978
+ys_endExtra.3,yeongsan,ys_endExtra,서술,"엄마: ""…네 얼굴은 하나도 안 잊었어. 이름만 비었지.""",,제안,regions/yeongsan/story.js:979
+ys_endExtra.4,yeongsan,ys_endExtra,서술,"엄마: ""…이제 다 생각났어. 엄마가 불러 줄게.""",,제안,regions/yeongsan/story.js:981
+ys_call.1,yeongsan,ys_call,서술,"엄마: ""{jo_n}.""",,제안,"regions/yeongsan/story.js:986; runtime expression: '엄마: ""'+jo(n,'아','야')+'.""'"
+ys_call.2,yeongsan,ys_call,서술,"엄마: ""{jo_n}, 어서 와.""",,제안,"regions/yeongsan/story.js:986; runtime expression: '엄마: ""'+jo(n,'아','야')+', 어서 와.""'"
+ys_call.3,yeongsan,ys_call,서술,"너구리: ""네, 엄마.""",,제안,regions/yeongsan/story.js:987
+ys_call.4,yeongsan,ys_call,서술,(아빠는 말없이 웃으며 두 팔로 우리를 감싼다.),,제안,regions/yeongsan/story.js:987
+ys_go.3,yeongsan,ys_go,서술,"엄마: ""{jo_n}.""",,제안,"regions/yeongsan/story.js:1009; runtime expression: '엄마: ""'+jo(n,'아','야')+'.""'"
+ys_go_l1010.1,yeongsan,ys_go_l1010,서술,"엄마: ""{jo_n}, 어서 와.""",,제안,"regions/yeongsan/story.js:1011; guards: owner===G&&wrap.isConnected; runtime expression: '엄마: ""'+jo(n,'아','야')+', 어서 와.""'"
+ys_go_l1010.2,yeongsan,ys_go_l1010,서술,"너구리: ""네, 엄마.""",,제안,regions/yeongsan/story.js:1012; guards: owner===G&&wrap.isConnected
+ys_go_l1010.3,yeongsan,ys_go_l1010,서술,(아빠는 말없이 웃으며 두 팔로 우리를 감싼다.),,제안,regions/yeongsan/story.js:1013; guards: owner===G&&wrap.isConnected
+ys_salg_talk_l1049.1,yeongsan,ys_salg_talk_l1049,살금이,"아, 아빠 만났구나…\n궁금해서 따라와 봤어.",,제안,regions/yeongsan/story.js:1050; guards: !CLASSIC / G.zone==='shore'&&G.f.dadDone&&arcs()&&!G.f.yArcsSalg3
+ys_story_l1032.1,yeongsan,ys_story_l1032,속말,어디선가 솥 끓는 소리가 난다. 눈 녹는 냄새도.,,제안,regions/yeongsan/story.js:1056; guards: !CLASSIC
+ys_goal_l1063.1,yeongsan,ys_goal_l1063,할 일,너구리 보부상 · 끝,,제안,regions/yeongsan/story.js:1063; guards: G.ended
+ys_goal_l1068.1,yeongsan,ys_goal_l1068,할 일,집으로 돌아가기,,제안,regions/yeongsan/story.js:1068; guards: F.yakDone
+ys_goal_l1068.2,yeongsan,ys_goal_l1068,할 일,신목 가지에 내 명패를 다시 걸었다. 아빠와 함께 엄마가 기다리는 집으로 떠나자.,,제안,regions/yeongsan/story.js:1068; guards: F.yakDone
+ys_goal_l1069.1,yeongsan,ys_goal_l1069,할 일,집으로 돌아가기,,제안,regions/yeongsan/story.js:1069; guards: F.nameGiven
+ys_goal_l1069.2,yeongsan,ys_goal_l1069,할 일,셈을 마쳤다. 두루미 할아버지께 인사하고 아빠와 집으로 가자.,,제안,regions/yeongsan/story.js:1069; guards: F.nameGiven
+ys_goal_l1071.1,yeongsan,ys_goal_l1071,할 일,명패 다시 걸기,,제안,regions/yeongsan/story.js:1071; guards: G.boss.dead&&F.dadBack
+ys_goal_l1071.2,yeongsan,ys_goal_l1071,할 일,아빠가 겨우내 안고 있던 내 명패를 건네주었다. 신목 곁 두루미 할아버지께 가서 명패를 다시 걸자.,,제안,regions/yeongsan/story.js:1071; guards: G.boss.dead&&F.dadBack
+ys_goal_l1072.1,yeongsan,ys_goal_l1072,할 일,아빠 데려오기,,제안,regions/yeongsan/story.js:1072; guards: G.boss.dead
+ys_goal_l1072.2,yeongsan,ys_goal_l1072,할 일,붉은 천이 풀리고 봄이 왔다. 두루미 할아버지께 가서 아빠를 불러 오자.,,제안,regions/yeongsan/story.js:1072; guards: G.boss.dead
+ys_goal_l1073.1,yeongsan,ys_goal_l1073,할 일,어둑차사와 맞서기,,제안,regions/yeongsan/story.js:1073; guards: F.sangunMet
+ys_goal_l1073.2,yeongsan,ys_goal_l1073,할 일,두루미 할아버지께 엄마와 아빠의 지난 일을 들었다. 섬의 어둑차사와 맞서자. 세 번째 부름엔 손을 멈추자.,,제안,regions/yeongsan/story.js:1073; guards: F.sangunMet
+ys_goal_l1074.1,yeongsan,ys_goal_l1074,할 일,신목 섬 건너기,,제안,regions/yeongsan/story.js:1074; guards: F.yCraneCall
+ys_goal_l1074.2,yeongsan,ys_goal_l1074,할 일,세 번째 부름을 버텼다. 얼음 끝의 두루미 할아버지께 다시 말을 걸자.,,제안,regions/yeongsan/story.js:1074; guards: F.yCraneCall
+ys_goal_l1075.1,yeongsan,ys_goal_l1075,할 일,신목 섬 건너기,,제안,regions/yeongsan/story.js:1075; guards: F.dadDone
+ys_goal_l1075.2,yeongsan,ys_goal_l1075,할 일,아빠는 엄마 매듭이 매인 나무 패를 품에 안고 놓지 않는다. 언 호수를 건너 섬 앞 얼음 끝의 흰 새에게 가 보자.,,제안,regions/yeongsan/story.js:1075; guards: F.dadDone
+ys_goal_l1076.1,yeongsan,ys_goal_l1076,할 일,아빠 만나기,,제안,regions/yeongsan/story.js:1076; guards: F.dadMet
+ys_goal_l1076.2,yeongsan,ys_goal_l1076,할 일,아빠는 불러도 돌아보지 않는다. 호숫가 끝 얼음 가의 아빠 곁에 다시 가 보자.,,제안,regions/yeongsan/story.js:1076; guards: F.dadMet
+ys_goal_l1077.1,yeongsan,ys_goal_l1077,할 일,아빠 찾기,,제안,"regions/yeongsan/story.js:1077; guards: mapVisited(Rg.id,'shore')"
+ys_goal_l1077.2,yeongsan,ys_goal_l1077,할 일,호숫가 끝 얼음 가에 너구리 하나가 앉아 있다. 다가가 보자.,,제안,"regions/yeongsan/story.js:1077; guards: mapVisited(Rg.id,'shore')"
+ys_goal_l1078.1,yeongsan,ys_goal_l1078,할 일,아빠 찾기,,제안,regions/yeongsan/story.js:1078; guards: !F.nalYTalk
+ys_goal_l1078.2,yeongsan,ys_goal_l1078,할 일,아빠는 북쪽 영산으로 갔다. 눈 덮인 산 어귀에 길손 움막 불빛이 보인다. 불빛을 따라가 보자.,,제안,regions/yeongsan/story.js:1078; guards: !F.nalYTalk
+ys_goal_l1079.1,yeongsan,ys_goal_l1079,할 일,눈이 허리까지 쌓여 설피가 있어야 한다. 날쌘 아저씨가 다래 덩굴 둘이랑 짚 한 단이면 엮어 주신단다.,,제안,regions/yeongsan/story.js:1081; guards: !F.seolpi
+ys_goal_l1082.1,yeongsan,ys_goal_l1082,할 일,설피 마련하기,,제안,regions/yeongsan/story.js:1082; guards: !F.seolpi / vineOK()&&bindOK()
+ys_goal_l1082.2,yeongsan,ys_goal_l1082,할 일,설피 재료가 모였다. 길손 움막의 날쌘 아저씨께 건네자.,,제안,regions/yeongsan/story.js:1082; guards: !F.seolpi / vineOK()&&bindOK()
+ys_goal_l1083.1,yeongsan,ys_goal_l1083,할 일,설피 마련하기,,제안,regions/yeongsan/story.js:1083; guards: !F.seolpi / !vineOK()
+ys_goal_l1083.2,yeongsan,ys_goal_l1083,할 일,{why} 눈 밑에 묻힌 다래 덩굴을 베자. ({value}/2),,제안,regions/yeongsan/story.js:1083; guards: !F.seolpi / !vineOK(); runtime expression: why+' 눈 밑에 묻힌 다래 덩굴을 베자. ('+(G.inv.darae_vine||0)+'/2)'
+ys_goal_l1079.2,yeongsan,ys_goal_l1079,할 일,설피 마련하기,,제안,regions/yeongsan/story.js:1084; guards: !F.seolpi
+ys_goal_l1079.3,yeongsan,ys_goal_l1079,할 일,{why} 움막 처마 밑에서 짚 한 단을 찾자.,,제안,regions/yeongsan/story.js:1084; guards: !F.seolpi; runtime expression: why+' 움막 처마 밑에서 짚 한 단을 찾자.'
+ys_goal_l1086.1,yeongsan,ys_goal_l1086,할 일,호숫가 가는 길 찾기,,제안,regions/yeongsan/story.js:1086; guards: !F.salgMet
+ys_goal_l1086.2,yeongsan,ys_goal_l1086,할 일,설피를 신었다. 얼어붙은 비탈에서 고라니를 보면 놀라지 않게 살금살금 다가가 길을 물어보자. 귀를 세우면 멈추자.,,제안,regions/yeongsan/story.js:1086; guards: !F.salgMet
+ys_goal_l1087.1,yeongsan,ys_goal_l1087,할 일,살금이가 마가목 열매 세 알이나 콩 두 알을 주면 호숫가 지름길을 알려 준댔다.,,제안,regions/yeongsan/story.js:1087; guards: !F.salgDone
+ys_goal_l1087.2,yeongsan,ys_goal_l1087,할 일,호숫가 가는 길 찾기,,제안,regions/yeongsan/story.js:1088; guards: !F.salgDone
+ys_goal_l1087_v1.1,yeongsan,ys_goal_l1087_v1,할 일,{why} 살금이에게 건네자.,,제안,"regions/yeongsan/story.js:1088; guards: !F.salgDone; runtime expression: m>=3||has('kong',2)?why+' 살금이에게 건네자.':why+' 비탈 나무의 빨간 마가목 열매를 따자. ('+m+'/3)'"
+ys_goal_l1087_v2.1,yeongsan,ys_goal_l1087_v2,할 일,{why} 비탈 나무의 빨간 마가목 열매를 따자. ({m}/3),,제안,"regions/yeongsan/story.js:1088; guards: !F.salgDone; runtime expression: m>=3||has('kong',2)?why+' 살금이에게 건네자.':why+' 비탈 나무의 빨간 마가목 열매를 따자. ('+m+'/3)'"
+ys_goal.1,yeongsan,ys_goal,할 일,호숫가 가는 길 찾기,,제안,regions/yeongsan/story.js:1089
+ys_goal.2,yeongsan,ys_goal,할 일,살금이가 눈을 털어 둔 비탈 끝 바위턱의 디딤돌을 밟고 호숫가로 내려가자.,,제안,regions/yeongsan/story.js:1089
+ys_story_title.1,yeongsan,ys_story_title,할 일,고라니에게 옹달샘 물 날라 주기,,제안,regions/yeongsan/story.js:1094
+ys_text_y_ongdal_water_v1.1,yeongsan,ys_text_y_ongdal_water_v1,할 일,옹달 할머니가 비탈의 살금이 몫으로 표주박 물을 맡기셨다. 너구리 모습으로 살금이에게 갖다주자.,,제안,regions/yeongsan/story.js:1095
+ys_text_y_ongdal_water_v2.1,yeongsan,ys_text_y_ongdal_water_v2,할 일,옹달 할머니가 비탈의 겁 많은 고라니 몫으로 표주박 물을 맡기셨다. 고라니에게 살금살금 다가가 말을 트고 물을 건네자.,,제안,regions/yeongsan/story.js:1095
+ys_story_title.2,yeongsan,ys_story_title,할 일,날쌘 아저씨와 아빠 사이 말 나르기,,제안,regions/yeongsan/story.js:1097
+ys_text_y_nal_jujube_v1.1,yeongsan,ys_text_y_nal_jujube_v1,할 일,"아빠가 날쌘 아저씨께 ""갚을 거 없다""고 전하라 하셨다. 길손 움막의 날쌘 아저씨께 그 말을 전하자.",,제안,regions/yeongsan/story.js:1098
+ys_text_y_nal_jujube_v2.1,yeongsan,ys_text_y_nal_jujube_v2,할 일,아빠가 나를 알아본다. 날쌘 아저씨가 맡긴 대추 두 알을 아빠께 드리자. 산에서 주웠다고 하랬다.,,제안,regions/yeongsan/story.js:1098
+ys_text_y_nal_jujube_v3.1,yeongsan,ys_text_y_nal_jujube_v3,할 일,날쌘 아저씨가 대추 두 알을 맡기셨다. 아빠가 나를 알아보거든 갖다드리랬다.,,제안,regions/yeongsan/story.js:1098
+ys_story_title.3,yeongsan,ys_story_title,할 일,표주박 매듭 임자에게 돌려주기,,제안,regions/yeongsan/story.js:1102
+ys_text_y_ongdal_gourd.1,yeongsan,ys_text_y_ongdal_gourd,할 일,옹달 할머니가 첫 샘물을 담은 표주박을 맡기셨다. 끈은 매듭 임자한테 돌려주랬다. 집에 가면 쥐여 드리자.,,제안,regions/yeongsan/story.js:1103
+ys_locked_l1113_v1.1,yeongsan,ys_locked_l1113_v1,서술,다래 덩굴 둘은 설피 엮을 몫이다. 하나가 더 있어야 한다.,,제안,regions/yeongsan/story.js:1114; guards: !CLASSIC
+ys_talkNutcracker.1,yeongsan,ys_talkNutcracker,잣까마귀,(흰 점 박힌 작은 새가 눈을 헤집다 고개를 든다.)\n없어! 여기도 없어!,,제안,regions/yeongsan/story.js:1149
+ys_talkNutcracker.2,yeongsan,ys_talkNutcracker,잣까마귀,가을에 잣을 묻어 뒀는데 눈이 다 덮었어.\n나무마다 이름을 붙여 놔서 안 잊을 줄 알았지.,,제안,regions/yeongsan/story.js:1150
+ys_talkNutcracker.3,yeongsan,ys_talkNutcracker,잣까마귀,"""굽은 할배"" 밑이었어.\n…어느 게 굽은 할배였더라?",,제안,regions/yeongsan/story.js:1151
+ys_talkNutcracker.c1,yeongsan,ys_talkNutcracker,고르기,허리 굽은 소나무 밑을 판다,,제안,regions/yeongsan/story.js:1152
+ys_talkNutcracker.c2,yeongsan,ys_talkNutcracker,고르기,곧게 선 잣나무 밑을 판다,,제안,regions/yeongsan/story.js:1153
+ys_talkNutcracker.c3,yeongsan,ys_talkNutcracker,고르기,나중에 같이 찾을게,,제안,regions/yeongsan/story.js:1154
+ys_nutDig_l1160.1,yeongsan,ys_nutDig_l1160,너구리,(허리 굽은 소나무 밑 눈을 헤쳤다.\n흙 속에 잣이 소복하다.),,제안,regions/yeongsan/story.js:1160; guards: right
+ys_nutDig_l1160.2,yeongsan,ys_nutDig_l1160,잣까마귀,있다! 굽은 할배 맞네!,,제안,regions/yeongsan/story.js:1160; guards: right
+ys_nutDig_l1160.3,yeongsan,ys_nutDig_l1160,너구리,(곧은 나무 밑엔 아무것도 없다.),,제안,regions/yeongsan/story.js:1161; guards: right
+ys_nutDig_l1160.4,yeongsan,ys_nutDig_l1160,잣까마귀,"거긴 ""곧은 형님""이야! 굽은 건 저쪽!",,제안,regions/yeongsan/story.js:1161; guards: right
+ys_nutDig_l1160.5,yeongsan,ys_nutDig_l1160,너구리,(옆의 허리 굽은 소나무 밑을 헤쳤다.\n잣이 소복하다.),,제안,regions/yeongsan/story.js:1162; guards: right
+ys_nutDig.1,yeongsan,ys_nutDig,잣까마귀,"봐, 이름을 붙여 두면 안 잊어.\n이름이 없으면 그냥 나무야.",,제안,regions/yeongsan/story.js:1163
+ys_nutDig.2,yeongsan,ys_nutDig,잣까마귀,우리 할머니의 할머니는 저승 이름 적힌 종이를\n물고 가다 떨어뜨렸대. 그래서 죽는 데 순서가 없어졌다나.,,제안,regions/yeongsan/story.js:1164
+ys_nutDig.3,yeongsan,ys_nutDig,잣까마귀,"그 종이는 구렁이가 삼켰대. 호수 섬의 갓 쓴 그거,\n그 구렁이가 차사 흉내 내는 거래.",,제안,regions/yeongsan/story.js:1166
+ys_nutDig.4,yeongsan,ys_nutDig,잣까마귀,"…난 몰라, 소문이야.\n그러니 우리 집안은 이름 하나는 꼭 쥐고 다녀.",,제안,regions/yeongsan/story.js:1167
+ys_nutDig.5,yeongsan,ys_nutDig,너구리,{얻음 jat 2},,제안,regions/yeongsan/story.js:1168
+ys_nutDig.6,yeongsan,ys_nutDig,잣까마귀,찾아 준 값이야. 굽은 할배 몫에서 둘.,,제안,regions/yeongsan/story.js:1168
+ys_nutDig.diary,yeongsan,ys_nutDig,일기,"잣까마귀가 나무마다 붙인 이름으로 잣 묻은 자리를 기억하고 있었다. 눈에 덮인 ""굽은 할배""를 같이 찾았다. 이름을 붙여 두면 안 잊는다고 했다. 까마귀 집안엔 저승 이름 적힌 종이를 떨어뜨린 할머니 이야기가 내려온단다. 그 종이를 삼킨 구렁이가 섬의 갓 쓴 것이라는 소문도 있단다.",,제안,regions/yeongsan/story.js:1169
+ys_otterShow.1,yeongsan,ys_otterShow,낚시하는 수달,"(수달이 비탈 위로 올라가 배를 깔고 엎드린다.\n쭉, 눈 위를 미끄러져 내려온다.)",,제안,regions/yeongsan/story.js:1177
+ys_otterShow.2,yeongsan,ys_otterShow,낚시하는 수달,(그대로 얼음 구멍에 쏙 들어간다. 잠깐 뒤\n빙어를 물고 고개를 내민다.),,제안,regions/yeongsan/story.js:1178
+ys_otterShow.3,yeongsan,ys_otterShow,낚시하는 수달,헤헤. 다리 짧은 건 이럴 때 좋아.,,제안,regions/yeongsan/story.js:1179
+ys_otterShow.4,yeongsan,ys_otterShow,낚시하는 수달,"너도 해 봐. 배 깔고, 꼬리로 방향만 잡아.",,제안,regions/yeongsan/story.js:1180
+ys_otterShow.c1,yeongsan,ys_otterShow,고르기,배를 깔고 따라 미끄러진다,,제안,regions/yeongsan/story.js:1181
+ys_otterShow.c2,yeongsan,ys_otterShow,고르기,오늘은 구경만 할게,,제안,regions/yeongsan/story.js:1182
+ys_otterLearn.1,yeongsan,ys_otterLearn,너구리,(배를 깔고 엎드렸다. 쭉… 눈이 볼에 튄다.),,제안,regions/yeongsan/story.js:1188
+ys_otterLearn.2,yeongsan,ys_otterLearn,너구리,(몸이 길고 납작해지는 것 같다.\n보따리 끈의 잎사귀가 떨린다.),,제안,regions/yeongsan/story.js:1189
+ys_otterLearn.3,yeongsan,ys_otterLearn,낚시하는 수달,"오, 제법인데? 얼음 구멍은 숨 참고 들어가.\n얼음 밑에 떨어진 것들이 꽤 있어.",,제안,regions/yeongsan/story.js:1190
+ys_otterLearn.4,yeongsan,ys_otterLearn,너구리,{얻음 bingeo 2},,제안,regions/yeongsan/story.js:1191
+ys_otterLearn.5,yeongsan,ys_otterLearn,낚시하는 수달,아침에 잡은 빙어야. 같이 놀아 준 값.\n눈에 묻어 두면 안 상해.,,제안,regions/yeongsan/story.js:1191
+ys_otterLearn.diary,yeongsan,ys_otterLearn,일기,"낚시하는 수달이 눈 비탈을 배로 미끄러져 얼음 구멍에 쏙 들어갔다. 따라 하다 보니 몸이 길고 납작해졌다. 수달은 몸이 낮아서 미끄러지고, 숨을 참아서 물속을 본다.",,제안,regions/yeongsan/story.js:1193
+ys_talkOtter.1,yeongsan,ys_talkOtter,낚시하는 수달,"쉿. 방금 찌가 움직였어. …아니, 내 꼬리였네.",,제안,regions/yeongsan/story.js:1199
+ys_talkOtter.2,yeongsan,ys_talkOtter,낚시하는 수달,겨울엔 이 구멍 하나로만 호수를 봐.\n물고기는 얼음 밑에 다 모였는데 말이야.,,제안,regions/yeongsan/story.js:1200
+ys_talkOtter.3,yeongsan,ys_talkOtter,낚시하는 수달,보여 줄까? 우린 이렇게 다녀.,,제안,regions/yeongsan/story.js:1201
+ys_talkOtter.c1,yeongsan,ys_talkOtter,고르기,수달이 하는 걸 지켜본다,,제안,regions/yeongsan/story.js:1202
+ys_talkOtter.c2,yeongsan,ys_talkOtter,고르기,다음에 볼게,,제안,regions/yeongsan/story.js:1203
+ys_journeyLines_l1213.1,yeongsan,ys_journeyLines_l1213,늙은 까치,"단풍골 감나무 꼭대기 네 알,\n네가 남겨 둔 거 봤다.",,제안,regions/yeongsan/story.js:1213; guards: nick('gal_kkachibap')
+ys_journeyLines_l1214.1,yeongsan,ys_journeyLines_l1214,늙은 까치,돌너머에선 맷돌이 네 손을 알아봤다지.,,제안,regions/yeongsan/story.js:1214; guards: nick('dol_stone_hand')
+ys_journeyLines_l1215.1,yeongsan,ys_journeyLines_l1215,늙은 까치,장터에선 신표까지 받았고.,,제안,regions/yeongsan/story.js:1215; guards: has('sinpyo')
+ys_journeyLines_l1216.1,yeongsan,ys_journeyLines_l1216,늙은 까치,네가 부친 것들은 내가 다 네 엄마 손에 놓았다.,,제안,"regions/yeongsan/story.js:1216; guards: ['galchamgol','dolneomeo','jangteo'].some(id=>knows('home:'+id))"
+ys_journeyLines_l1217.1,yeongsan,ys_journeyLines_l1217,늙은 까치,"단풍골에서 여기까지, 그 짧은 다리로.",,제안,regions/yeongsan/story.js:1217; guards: !L.length
+ys_magpieFarewell.1,yeongsan,ys_magpieFarewell,늙은 까치,지붕에서 다 봤다. 네 아비를 찾았구나.\n(까치가 한쪽 발을 들었다 천천히 내린다.),,제안,regions/yeongsan/story.js:1224
+ys_magpieFarewell.2,yeongsan,ys_magpieFarewell,늙은 까치,처음 봤을 땐 보따리가 너보다 컸는데.,,제안,regions/yeongsan/story.js:1226
+ys_magpieFarewell.3,yeongsan,ys_magpieFarewell,늙은 까치,…그런데 걱정이구나.\n네 아비도 내가 물어 온 소식 하나에 혼자 저리 갔지.,,제안,regions/yeongsan/story.js:1227
+ys_magpieFarewell.4,yeongsan,ys_magpieFarewell,늙은 까치,이름 먹는 놈 앞에 너 혼자 세우는 게\n이 늙은 날개로는 제일 무겁다.,,제안,regions/yeongsan/story.js:1228
+ys_magpieFarewell.5,yeongsan,ys_magpieFarewell,늙은 까치,그래도 넌 혼자가 아니다.\n길에서 너를 불러 준 이가 몇이냐.,,제안,regions/yeongsan/story.js:1229
+ys_magpieFarewell_v1.1,yeongsan,ys_magpieFarewell_v1,너구리,{short_join}…\n그렇게들 불러 줬어요.,,제안,"regions/yeongsan/story.js:1230; runtime expression: short.length?short.join(', ')+'…\n그렇게들 불러 줬어요.':'…그냥 꼬마요.'"
+ys_magpieFarewell_v2.1,yeongsan,ys_magpieFarewell_v2,너구리,…그냥 꼬마요.,,제안,regions/yeongsan/story.js:1230
+ys_magpieFarewell_v1.2,yeongsan,ys_magpieFarewell_v1,늙은 까치,그렇지. 그 이름들은 부른 이들이 쥐고 있다.\n쉽게 안 뺏긴다.,,제안,regions/yeongsan/story.js:1231
+ys_magpieFarewell_v2.2,yeongsan,ys_magpieFarewell_v2,늙은 까치,그래도 내가 아가라고 불렀지.\n그것도 부르는 소리다.,,제안,regions/yeongsan/story.js:1231
+ys_magpieFarewell.6,yeongsan,ys_magpieFarewell,늙은 까치,(까치가 꽁지에서 깃 하나를 부리로 뽑는다.),,제안,regions/yeongsan/story.js:1232
+ys_magpieFarewell.7,yeongsan,ys_magpieFarewell,늙은 까치,"누가 부르거든 이걸 쥐어라.\n내가 ""아가"" 하고 부르던 소리가 귓가에 날 게다.",,제안,regions/yeongsan/story.js:1233
+ys_magpieFarewell.8,yeongsan,ys_magpieFarewell,늙은 까치,그건 사람 소리다. 돌아봐도 되는 소리.,,제안,regions/yeongsan/story.js:1234
+ys_magpieFarewell.9,yeongsan,ys_magpieFarewell,너구리,{얻음 magpie_feather 1},,제안,regions/yeongsan/story.js:1235
+ys_magpieFarewell.10,yeongsan,ys_magpieFarewell,늙은 까치,네 아비 찾았다는 소식은\n젊은 것들 편에 벌써 부쳤다.,,제안,regions/yeongsan/story.js:1236
+ys_magpieFarewell.11,yeongsan,ys_magpieFarewell,늙은 까치,"네 엄마가 답을 보냈더구나. 한참 가슴에 손을 대고 있다가,\n말없이 문 쪽을 가리켰다지.",,제안,regions/yeongsan/story.js:1237
+ys_magpieFarewell.12,yeongsan,ys_magpieFarewell,너구리,문이요?,,제안,regions/yeongsan/story.js:1238
+ys_magpieFarewell.13,yeongsan,ys_magpieFarewell,늙은 까치,열어 두겠다는 게지. 네가 들어올 문이니까.,,제안,regions/yeongsan/story.js:1239
+ys_magpieFarewell.14,yeongsan,ys_magpieFarewell,늙은 까치,이게 내 마지막 남쪽 길이다.\n봄 배달은 젊은 것들한테 넘겼다.,,제안,regions/yeongsan/story.js:1240
+ys_magpieFarewell.15,yeongsan,ys_magpieFarewell,늙은 까치,네 집 감나무 꼭대기에서 기다리마.\n셋이 걸어오는 걸 보련다.,,제안,regions/yeongsan/story.js:1241
+ys_magpieFarewell.16,yeongsan,ys_magpieFarewell,너구리,"…조심히 가세요, 어르신.",,제안,regions/yeongsan/story.js:1242
+ys_magpieFarewell_v1.3,yeongsan,ys_magpieFarewell_v1,늙은 까치,"오냐. 몸 성히 오너라, 까치밥 보부상.",,제안,regions/yeongsan/story.js:1243
+ys_magpieFarewell_v2.3,yeongsan,ys_magpieFarewell_v2,늙은 까치,"오냐. 몸 성히 오너라, 아가.",,제안,regions/yeongsan/story.js:1243
+ys_magpieFarewell.17,yeongsan,ys_magpieFarewell,너구리,"(까치가 날개를 편다. 한 번, 두 번.\n남쪽 하늘로 작아진다.)",,제안,regions/yeongsan/story.js:1244
+ys_magpieFarewell.18,yeongsan,ys_magpieFarewell,너구리,(오래 올려다봤다.),,제안,regions/yeongsan/story.js:1245
+ys_magpieFarewell.diary,yeongsan,ys_magpieFarewell,일기,"까치 어르신이 지금까지 온 길을 짚어 주셨다. 당신이 물어 온 소식에 아빠가 혼자 이 호수로 왔다며 걱정하시다가, 길에서 나를 불러 준 이들이 있으니 혼자가 아니라고 하셨다. 누가 부르거든 쥐라며 꽁지깃을 뽑아 주셨다. 엄마는 소식을 듣고 문 쪽을 가리켰다고 한다. 어르신은 마지막 남쪽 길로 먼저 떠나셨다. 집 감나무에서 기다리신단다.",,제안,regions/yeongsan/story.js:1246
+ys_talkMagpie_l1258.1,yeongsan,ys_talkMagpie_l1258,늙은 까치,호숫가 끝 돌에 가 보거라.\n나는 지붕에서 보고 있으마.,,제안,regions/yeongsan/story.js:1258; guards: !G.f.dadDone / G.f.yMagpieWhy
+ys_talkMagpie_l1250_v1.1,yeongsan,ys_talkMagpie_l1250_v1,늙은 까치,"아가, 또 만났구나.\n…이 늙은 날개로 여기까지 오르느라 혼났다.",,제안,regions/yeongsan/story.js:1259; guards: !G.f.dadDone
+ys_talkMagpie_l1250_v2.1,yeongsan,ys_talkMagpie_l1250_v2,늙은 까치,"아가, 여기까지 왔구나.\n…이 늙은 날개로 오르느라 혼났다.",,제안,regions/yeongsan/story.js:1259; guards: !G.f.dadDone
+ys_talkMagpie_l1250.1,yeongsan,ys_talkMagpie_l1250,너구리,어르신이 여기까지 어떻게요?,,제안,regions/yeongsan/story.js:1260; guards: !G.f.dadDone
+ys_talkMagpie_l1250.2,yeongsan,ys_talkMagpie_l1250,늙은 까치,네 엄마가 나를 보고 북쪽을 가리키더라.\n말은 없어도 안다. 가서 보고 오라는 게지.,,제안,regions/yeongsan/story.js:1261; guards: !G.f.dadDone
+ys_talkMagpie_l1250.3,yeongsan,ys_talkMagpie_l1250,늙은 까치,"네가 제 아비를 만나는지,\n이 늙은 눈으로 보고 전해 달라는 게다.",,제안,regions/yeongsan/story.js:1262; guards: !G.f.dadDone
+ys_talkMagpie_l1250.4,yeongsan,ys_talkMagpie_l1250,늙은 까치,네 아비 마지막 편지를 네 집 문턱에 놓은 게 나다.\n북쪽으로 간다던 그 편지.,,제안,regions/yeongsan/story.js:1263; guards: !G.f.dadDone
+ys_talkMagpie_l1250.5,yeongsan,ys_talkMagpie_l1250,늙은 까치,돌너머에선 영산 호수에 첫얼음이 잡혔다는 소식을\n내가 물어 왔고. 그 밤에 네 아비가 짐을 쌌다더구나.,,제안,regions/yeongsan/story.js:1264; guards: !G.f.dadDone
+ys_talkMagpie_l1250.6,yeongsan,ys_talkMagpie_l1250,늙은 까치,…내 부리가 네 아비를 이 호수로 보낸 셈이다.\n그러니 끝은 내 눈으로 봐야지.,,제안,regions/yeongsan/story.js:1265; guards: !G.f.dadDone
+ys_talkMagpie_l1250.7,yeongsan,ys_talkMagpie_l1250,늙은 까치,그런데 까치는 집 있는 데서만 겨울을 난다.\n이 마을이 호수 앞 마지막 지붕이야.,,제안,regions/yeongsan/story.js:1266; guards: !G.f.dadDone
+ys_talkMagpie_l1250.8,yeongsan,ys_talkMagpie_l1250,늙은 까치,밤이면 호수 쪽에서 누가 이름을 부르기도 하고.\n이 마을 이들은 불러도 돌아보지 않더라.,,제안,regions/yeongsan/story.js:1267; guards: !G.f.dadDone
+ys_talkMagpie_l1250.9,yeongsan,ys_talkMagpie_l1250,늙은 까치,그래서 더는 못 간다.\n여기 지붕에서 지켜보마.,,제안,regions/yeongsan/story.js:1268; guards: !G.f.dadDone
+ys_talkMagpie_l1250.10,yeongsan,ys_talkMagpie_l1250,늙은 까치,"아까 지붕에서 보니, 호숫가 끝 돌에\n너구리 하나가 꼼짝 않고 앉아 있더라.",,제안,regions/yeongsan/story.js:1269; guards: !G.f.dadDone
+ys_talkMagpie_l1250.11,yeongsan,ys_talkMagpie_l1250,너구리,…아빠예요?,,제안,regions/yeongsan/story.js:1270; guards: !G.f.dadDone
+ys_talkMagpie_l1250.12,yeongsan,ys_talkMagpie_l1250,늙은 까치,이 겨울 언 호수에 너구리가 올 까닭이\n달리 뭐가 있겠느냐.,,제안,regions/yeongsan/story.js:1271; guards: !G.f.dadDone
+ys_talkMagpie_l1250.13,yeongsan,ys_talkMagpie_l1250,늙은 까치,그런데 지붕에서 몇 번을 울어도\n고개 한 번 안 들더라.,,제안,regions/yeongsan/story.js:1272; guards: !G.f.dadDone
+ys_talkMagpie_l1250.14,yeongsan,ys_talkMagpie_l1250,늙은 까치,…가서 네 눈으로 보거라.,,제안,regions/yeongsan/story.js:1273; guards: !G.f.dadDone
+ys_talkMagpie_l1250.diary,yeongsan,ys_talkMagpie_l1250,일기,"호숫가 마을 어귀에서 까치 어르신을 만났다. 엄마가 말 대신 북쪽을 가리켜, 내가 아빠를 만나는지 보고 오라고 보내셨단다. 아빠 마지막 편지를 날라 준 것도, 돌너머에서 호수에 첫얼음이 잡혔다는 소식을 물어 온 것도 어르신이었다. 그 소식에 아빠가 떠났으니 끝은 당신 눈으로 보시겠단다. 까치는 집 있는 데서만 겨울을 나서 호수 앞 마지막 지붕에서 지켜보신다. 호숫가 끝 돌에 너구리 하나가 앉아 있는데, 어르신이 울어도 고개를 안 든다고 하셨다. 아빠일 거라고.",,제안,regions/yeongsan/story.js:1274; guards: !G.f.dadDone
+ys_text_y_slope_hoof_v1.1,yeongsan,ys_text_y_slope_hoof_v1,서술,살금이 발굽이 닿았던 좁은 돌턱이다.\n내 발도 옆으로 놓으니 꼭 맞는다.,,제안,regions/yeongsan/story.js:1289
+ys_text_y_slope_hoof_v2.1,yeongsan,ys_text_y_slope_hoof_v2,서술,반들반들한 비탈이다. 고라니 발자국이\n중간에서 뚝 끊겼다. 어디를 디딘 걸까?,,제안,regions/yeongsan/story.js:1289
+ys_text_y_shore_boat_v1.1,yeongsan,ys_text_y_shore_boat_v1,서술,얼음에 붙었던 배가 물 위에 떴다.\n겨울에 걸어간 길로 이젠 노를 저어 가네.,,제안,regions/yeongsan/story.js:1294
+ys_text_y_shore_boat_v2.1,yeongsan,ys_text_y_shore_boat_v2,서술,배 밑까지 얼음이 꼭 붙잡고 있다.\n뱃전의 녹은 자국은 봄마다 생긴 걸까?,,제안,regions/yeongsan/story.js:1294
+ys_text_y_shore_bowl_v1.1,yeongsan,ys_text_y_shore_bowl_v1,서술,살금이가 아빠 몫 마가목을 놓고 가던 돌이다.\n오목한 데 씨가 아직 남았다.,,제안,regions/yeongsan/story.js:1297
+ys_text_y_shore_bowl_v2.1,yeongsan,ys_text_y_shore_bowl_v2,서술,돌의 오목한 곳에 마가목 씨가 남았다.\n누가 일부러 놓고 간 것 같다.,,제안,regions/yeongsan/story.js:1297
+ys_examines.1,yeongsan,ys_examines,너구리,바위 무늬는 닳았고 옆 눈자국은 새것이다.\n같은 발이 아주 먼 날을 건너 다시 왔구나.,Rg.pics.shorePrints,제안,regions/yeongsan/story.js:1300
+ys_examines.2,yeongsan,ys_examines,너구리,섬 입구에 느슨하게 걸린 금줄이 있다.\n눈 밑에서도 하얀 종이술 끝이 보인다.,Rg.pics.treeRope,제안,regions/yeongsan/story.js:1303
+ys_text_y_tree_root_v1.1,yeongsan,ys_text_y_tree_root_v1,서술,뿌리 사이로 물이 졸졸 흐른다.\n산이 작게 말하는 소리 같다.,,제안,regions/yeongsan/story.js:1306
+ys_text_y_tree_root_v2.1,yeongsan,ys_text_y_tree_root_v2,서술,얼음 밑으로도 뿌리가 뻗어 있다.\n이 나무는 겨울에도 호수를 붙들고 있었네.,,제안,regions/yeongsan/story.js:1306
+ys_text_y_tree_bud_v1.1,yeongsan,ys_text_y_tree_bud_v1,서술,"금줄 위 가지마다 연둣빛 새잎이 났다.\n느티나무야, 겨울에도 안 죽었구나.",,제안,regions/yeongsan/story.js:1309
+ys_text_y_tree_bud_v2.1,yeongsan,ys_text_y_tree_bud_v2,서술,빈 가지 끝에 단단한 겨울눈이 있다.\n나뭇가지도 손을 꼭 쥐고 봄을 기다리네.,,제안,regions/yeongsan/story.js:1309
+ys_story_wanderers.1,yeongsan,ys_story_wanderers,속말,눈 속을 부리로 콕콕 헤집는 소리가 난다.,,제안,regions/yeongsan/story.js:1319
+ys_story_wanderers.2,yeongsan,ys_story_wanderers,서술,"굽은 할배, 곧은 형님, 외눈 바위…\n이번엔 눈 와도 안 잊어.",,제안,regions/yeongsan/story.js:1320
+ys_greeting_wanderers_v1.1,yeongsan,ys_greeting_wanderers_v1,서술,구멍이 호수만큼 커졌네.\n이젠 배 위에서 기다려야겠다.,,제안,regions/yeongsan/story.js:1322
+ys_greeting_wanderers_v2.1,yeongsan,ys_greeting_wanderers_v2,서술,"배 깔고 미끄러지는 거, 잊지 마.\n얼음 구멍 밑엔 떨어진 게 꽤 있어.",,제안,regions/yeongsan/story.js:1322
+ys_strangers.1,yeongsan,ys_strangers,살금이,"누, 누구세요…\n가까이 오지 마세요…",,제안,regions/yeongsan/strangers.js:10
+ys_talk_l14.1,yeongsan,ys_talk_l14,살금이,"(살금이가 귀를 세우고 한참 본다.)\n…수, 수달이네. 물가에서 자주 봐.",,제안,regions/yeongsan/strangers.js:15; guards: form==='otter'&&strangerOnce('ys_salg_otter')
+ys_talk_l14.2,yeongsan,ys_talk_l14,살금이,먹을 게 없어서… 줄 건 없어.,,제안,regions/yeongsan/strangers.js:16; guards: form==='otter'&&strangerOnce('ys_salg_otter')
+ys_talk_l17.1,yeongsan,ys_talk_l17,너구리,(살금이가 귀를 세우고 바위 뒤로 뒷걸음질 친다.),,제안,regions/yeongsan/strangers.js:17; guards: form==='owl'
+ys_strangers.2,yeongsan,ys_strangers,날쌘,이 높은 데까지 손님이라니.\n산 위 물건은 값이 비싸.,,제안,regions/yeongsan/strangers.js:21
+ys_talk_l24.diary,yeongsan,ys_talk_l24,일기,"영산에서도 날쌘은 손님에게 두 배를 불렀다. 단풍골부터 여기까지, 나한테만은 값을 부풀리지 않았다.",,제안,regions/yeongsan/strangers.js:24; guards: strangerOnce('ys_nal_price')
