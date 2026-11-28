@@ -25,7 +25,6 @@ j_gukbap_cook,jangteo,뭉근 할멈,,,,장국밥 가마솥 곁 떠돌이(길손)
 j_straw,jangteo,청설모 할아범,,,,,,,,제안,웹 region.js:468
 j_kite,jangteo,얼레,,,,,,,,제안,웹 region.js:468
 j_bean,jangteo,까투리 아주머니,,,,,,,,제안,웹 region.js:469
-j_gukbap_cook,jangteo,뭉근 할멈,,,,,,,,제안,웹 region.js:469
 j_yut,jangteo,바둑 노인들,,,,,,,,제안,웹 region.js:469
 j_magpie,jangteo,늙은 까치,,,,,,,,제안,웹 region.js:471
 j_boar,jangteo,알밤이,,,,,,,,제안,웹 region.js:472
@@ -33,3 +32,4 @@ j_jjandol,jangteo,짠돌,,,,,,,,제안,웹 story.js:627
 j_deungjan,jangteo,등잔발,,,,,,,,제안,웹 story.js:635
 j_haengsu,jangteo,말뚝 행수,,,,,,,,제안,웹 story.js:758
 j_jongjong,jangteo,종종이,,,,,,,,제안,웹 story.js:759
+y_lost_jige,yeongsan,빈 지게 할아버지,,,,호숫가 마을. 이름을 되찾으면 갑돌 할아버지,,,,제안,"웹 region.js:295 lost('y_lost_jige','빈 지게 할아버지','갑돌 할아버지'), 결정 D-1557"

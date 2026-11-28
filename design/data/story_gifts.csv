@@ -9,3 +9,42 @@ brothers_dongsaeng,galchamgol,ssari,1,제안,C++판 이야기(m4)가 GDScript �
 chick,galchamgol,acorn,2,제안,C++판 이야기(m4)가 GDScript 대본의 주는 물건을 모은 것. 대본은 id 로 이 표를 읽는다
 gam,galchamgol,acorn,2,제안,C++판 이야기(m4)가 GDScript 대본의 주는 물건을 모은 것. 대본은 id 로 이 표를 읽는다
 dodam_otter,galchamgol,acorn,1,제안,C++판 이야기(m4)가 GDScript 대본의 주는 물건을 모은 것. 대본은 id 로 이 표를 읽는다
+jt_bueong_pay:jat,jangteo,jat,2,제안,웹 story.js:1334
+jt_morak_memil:memil_powder,jangteo,memil_powder,1,제안,웹 story.js:1029
+jt_morak_memil_plain:memil_powder,jangteo,memil_powder,1,제안,웹 story.js:1029
+jt_morak_quern:yakgwa,jangteo,yakgwa,1,제안,웹 story.js:1266
+jt_yeot_trade:ssal,jangteo,ssal,8,제안,웹 story.js:1113
+jt_yeot_dad:dad_yeot,jangteo,dad_yeot,1,제안,웹 story.js:1100
+jt_yeot_junk_give_horn:hobakyeot,jangteo,hobakyeot,3,제안,웹 story.js:1189
+jt_yeot_junk_give_gat:hobakyeot,jangteo,hobakyeot,3,제안,웹 story.js:1189
+jt_inn_fire_done:ssal,jangteo,ssal,1,제안,웹 story.js:986
+jt_inn_fire_done_unmet:ssal,jangteo,ssal,1,제안,웹 story.js:990
+jt_lantern_thanks:gotgam,jangteo,gotgam,2,제안,웹 story.js:928
+jt_haengsu_morning:gotgam,jangteo,gotgam,2,제안,웹 story.js:721
+jt_haengsu_morning:solbang_cheong,jangteo,solbang_cheong,1,제안,웹 story.js:721
+jt_jongjong_morning:gunbam,jangteo,gunbam,2,제안,웹 story.js:744
+jt_morak_pair_back:injeolmi,jangteo,injeolmi,1,제안,웹 story.js:1053
+jt_yeot_return:hobakyeot,jangteo,hobakyeot,2,제안,웹 story.js:40
+jt_yeot_return_dad:dad_yeot,jangteo,dad_yeot,1,제안,웹 story.js:53
+jt_kite_arc3:gangjeong,jangteo,gangjeong,2,제안,웹 story.js:178
+jt_jj_arc2:salt,jangteo,salt,1,제안,웹 story.js:388
+jt_jj_morak_salt:garaetteok,jangteo,garaetteok,1,제안,웹 story.js:424
+jt_jj_arc5:salt,jangteo,salt,1,제안,웹 story.js:582
+jt_lamp_arrive:gunbam,jangteo,gunbam,2,제안,웹 story.js:479
+jt_lamp_arc2_oil:honey,jangteo,honey,1,제안,웹 story.js:518
+jt_kite_fix:yugwa,jangteo,yugwa,2,제안,웹 region.js:124
+jt_straw_help:jip,jangteo,jip,2,제안,웹 region.js:167
+jt_bean_help:kong,jangteo,kong,1,제안,웹 region.js:189
+jt_gukbap_promise:jip,jangteo,jip,1,제안,웹 region.js:274
+jt_gukbap_meju:nurungji,jangteo,nurungji,2,제안,웹 region.js:254
+jt_boar_bed:jat,jangteo,jat,2,제안,웹 region.js:285
+jt_baduk_pay_bold:gunbam,jangteo,gunbam,2,제안,웹 story.js:904
+jt_baduk_pay_steady:gotgam,jangteo,gotgam,1,제안,웹 story.js:904
+jt_bueong_give:sinpyo,jangteo,sinpyo,1,제안,웹 story.js:1354
+jt_bueong_give:dad_memo,jangteo,dad_memo,1,제안,웹 story.js:1354
+jt_boss_die:nundok_horn,jangteo,nundok_horn,1,제안,웹 story.js:1521
+jt_dok_calm:dokkaebibul,jangteo,dokkaebibul,1,제안,웹 story.js:1413
+jt_dokkaebi_bear:kong,jangteo,kong,1,제안,웹 story.js:1410
+jt_guest_yeotbang,jangteo,honey,1,제안,웹 strangers.js:10
+jt_guest_morak,jangteo,memiltteok,1,제안,웹 strangers.js:13
+jt_guest_nal,jangteo,kong,1,제안,웹 strangers.js:28

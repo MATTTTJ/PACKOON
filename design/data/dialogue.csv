@@ -3926,3 +3926,14 @@ ys_talk_l14.2,yeongsan,ys_talk_l14,살금이,먹을 게 없어서… 줄 건 없
 ys_talk_l17.1,yeongsan,ys_talk_l17,너구리,(살금이가 귀를 세우고 바위 뒤로 뒷걸음질 친다.),,제안,regions/yeongsan/strangers.js:17; guards: form==='owl'
 ys_strangers.2,yeongsan,ys_strangers,날쌘,이 높은 데까지 손님이라니.\n산 위 물건은 값이 비싸.,,제안,regions/yeongsan/strangers.js:21
 ys_talk_l24.diary,yeongsan,ys_talk_l24,일기,"영산에서도 날쌘은 손님에게 두 배를 불렀다. 단풍골부터 여기까지, 나한테만은 값을 부풀리지 않았다.",,제안,regions/yeongsan/strangers.js:24; guards: strangerOnce('ys_nal_price')
+ys_salg_feather_ask.1,yeongsan,ys_salg_feather_ask,살금이,"그놈이 북쪽 비탈로 걸어가는 걸 봤어.
+이제 안 돌아오겠지?",,제안,"결정 D-1558 C++판: 어둑차사가 떠난 뒤(salgDone), 아이가 언 까마귀 깃을 지니고 살금이에게 말을 걸면 한 번. 들은 뒤 교환 창에 깃 부탁(t_salgeumi_scale)이 보인다. 살금이는 비탈에서 그것이 걸어가는 걸 봤다(D-1181)"
+ys_salg_feather_ask.2,yeongsan,ys_salg_feather_ask,살금이,"어, 보따리에 삐죽 나온 거, 그놈 깃이지?
+녹지도 않고 서리가 앉았네.",,제안,
+ys_salg_feather_ask.3,yeongsan,ys_salg_feather_ask,살금이,그거 나한테 줄래? 마가목 열매 두 알 줄게.,,제안,
+stranger_credit.take,전체,stranger_credit,화면,외상으로 받는다,,제안,웹 engine/forms.js:461. 결정 D-1511 (M8b)
+stranger_credit.repay,전체,stranger_credit,화면,외상을 갚는다,,제안,웹 engine/forms.js:458
+stranger_credit.limit,전체,stranger_credit,화면,(이번 고을 손님 교환은 다 했다),,제안,웹 engine/forms.js:463
+stranger_credit.select,전체,stranger_credit,손님,…,,제안,웹 engine/forms.js:469. 말하는이는 고른 손님
+stranger_debt_repaid.1,전체,stranger_debt_repaid,너구리,(장부에서 내 외상 줄이 지워졌다. 갚고 나니 어깨가 가볍다.),,제안,웹 engine/forms.js:493
+stranger_debt_repaid.diary,전체,stranger_debt_repaid,일기,수리부엉이 모습으로 진 외상을 갚았다. 장부의 내 줄이 지워졌다. 아빠도 남의 빚을 이렇게 지워 주었을까.,,제안,웹 engine/forms.js:492
