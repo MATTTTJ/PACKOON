@@ -2902,3 +2902,45 @@ gal_path_blocked_plain.1,galchamgol,gal_path_blocked_plain,속말,"칡덩굴이 
 날 선 연장이 있어야겠어.",,제안,C++판: galchamgol_field.gd:27
 gal_barrier_wrong_tool.1,galchamgol,gal_barrier_wrong_tool,속말,곡괭이로는 안 끊겨. 날 선 연장이 있어야겠다.,,제안,C++판: galchamgol_field.gd:48 (낫 없이 금줄 칡을 칠 때)
 gal_barrier_cut.1,galchamgol,gal_barrier_cut,속말,끊었다! 길이 열렸어.,,제안,C++판: galchamgol_field.gd:55 (금줄 칡을 끊었을 때)
+ui_bag.help,전체,ui_bag,화면,   방향키 고르기   E 먹기·넣기   C 가공대   F 먹기   I·Esc 닫기,,확정,GDScript bag_window.gd:206
+ui_trade.help,전체,ui_trade,화면,←→ 내 보따리·상대 물건   ↑↓ 고르기   E 고르기·얹기   Tab 내놓을 것·흥정   Backspace 빼기   Enter 제안하기   Esc 닫기,,확정,GDScript trade_window.gd:176
+ui_craft.help,전체,ui_craft,화면,Q·R 가보   ↑↓ 재료   E 넣기   1·2·3 꺼내기   ←→ 가공법   F 채우기   Space·X·J 가공하기   Esc 닫기,,확정,GDScript craft_window.gd:230
+ui_food.help,전체,ui_food,화면,↑↓ 고르기   E 먹기   Esc 닫기,,확정,GDScript food_window.gd:65
+ui_gift.help,전체,ui_gift,화면,↑↓ 고르기   E 내밀기   Esc 닫기,,확정,GDScript gift_window.gd:78
+ui_note.help,전체,ui_note,화면,←→ 장 넘기기   ↑↓ 굴리기   N·Esc 닫기,,확정,GDScript notebook_window.gd:114
+ui_feedback.hint,전체,ui_feedback,화면,피드백할 곳을 마우스로 누르세요  ·  Esc 취소,,확정,GDScript feedback_pad.gd:61
+ui_feedback.kind,전체,ui_feedback,화면,분류,,확정,GDScript feedback_pad.gd:89
+ui_feedback.bug,전체,ui_feedback,화면,버그,,확정,GDScript feedback_pad.gd:9
+ui_feedback.picture,전체,ui_feedback,화면,그림,,확정,GDScript feedback_pad.gd:9
+ui_feedback.text,전체,ui_feedback,화면,글,,확정,GDScript feedback_pad.gd:9
+ui_feedback.controls,전체,ui_feedback,화면,조작감,,확정,GDScript feedback_pad.gd:9
+ui_feedback.other,전체,ui_feedback,화면,기타,,확정,GDScript feedback_pad.gd:9
+ui_feedback.placeholder,전체,ui_feedback,화면,"내용을 적어 주세요(무엇이 어떻게 이상한지, 어떻게 되면 좋을지)",,확정,GDScript feedback_pad.gd:97
+ui_feedback.save,전체,ui_feedback,화면,저장 (Ctrl+Enter),,확정,GDScript feedback_pad.gd:103
+ui_feedback.repick,전체,ui_feedback,화면,다시 찍기,,확정,GDScript feedback_pad.gd:104
+ui_feedback.cancel,전체,ui_feedback,화면,취소 (Esc),,확정,GDScript feedback_pad.gd:105
+ui_feedback.new_doc,전체,ui_feedback,화면,새 문서 시작,,확정,GDScript feedback_pad.gd:5
+ui_feedback.folder,전체,ui_feedback,화면,문서 폴더 열기,,확정,GDScript feedback_pad.gd:110
+ui_feedback.empty,전체,ui_feedback,화면,내용을 적어 주세요.,,확정,GDScript feedback_pad.gd:228
+ui_feedback.write_failed,전체,ui_feedback,화면,문서를 쓰지 못했습니다: {path},,확정,GDScript feedback_pad.gd:246
+ui_feedback.context,전체,ui_feedback,화면,"{region} · {zone} · 화면 ({sx}, {sy}) · 게임 안 x {wx}, y {wy}\n{scene}",,확정,GDScript feedback_pad.gd:166
+ui_dev.title,전체,ui_dev,화면,개발자 창,,확정,GDScript dev_panel.gd:111
+ui_dev.close,전체,ui_dev,화면,닫기 (` · F1 · Esc),,확정,GDScript dev_panel.gd:114
+ui_dev.go,전체,ui_dev,화면,바로 가기,,확정,GDScript dev_panel.gd:21
+ui_dev.battle,전체,ui_dev,화면,연습 전투,,확정,GDScript dev_panel.gd:21
+ui_dev.rewind,전체,ui_dev,화면,장면 되감기,,확정,GDScript dev_panel.gd:21
+ui_dev.state,전체,ui_dev,화면,상태,,확정,GDScript dev_panel.gd:302
+ui_dev.flags,전체,ui_dev,화면,진행값,,확정,GDScript dev_panel.gd:399
+ui_dev.previous,전체,ui_dev,화면,직전으로,,확정,GDScript dev_panel.gd:265
+ui_dev.heal,전체,ui_dev,화면,체력 채우기 ({n}/{total}),,확정,GDScript dev_panel.gd:384
+ui_dev.nicknames,전체,ui_dev,화면,별명 전부 얻기 ({n}/{total}),,확정,GDScript dev_panel.gd:390
+ui_dev.context,전체,ui_dev,화면,{region} · {zone} · x {x}. 여기서 바꾼 것은 저장에 남습니다.,,확정,GDScript dev_panel.gd:116
+ui_dev.put,전체,ui_dev,화면,넣기,,확정,GDScript dev_panel.gd:332
+ui_dev.battle_hint,전체,ui_dev,화면,결과 창을 닫으면 싸우기 직전 상태로 돌아옵니다. 얻은 것과 진행값은 남지 않습니다.,,확정,GDScript dev_panel.gd:244
+ui_feedback.scene_talk,전체,ui_feedback,화면,"대화: {who} ""{text}""",,확정,GDScript feedback_pad.gd:177
+ui_feedback.scene_battle,전체,ui_feedback,화면,전투: {name},,확정,GDScript feedback_pad.gd:179
+ui_feedback.build,전체,ui_feedback,화면,판 {label},,확정,GDScript feedback_pad.gd:180
+ui_feedback.document_started,전체,ui_feedback,화면,새 문서: {path} (다음 저장부터 여기에 쌓입니다),,확정,GDScript feedback_pad.gd:319
+jt_morak_quern_ask.1,jangteo,jt_morak_quern_ask,모락,"시루는 깨었는데, 떡집 맷돌은 아직 금이 간 채야.\n설 지나면 쌀 갈러 오는 손님이 줄을 설 텐데.",,제안,"결정 D-1555 C++판: 김 올리기를 마친 뒤(morakPowder) 말을 걸면 한 번. 들은 뒤 교환 창에 맷돌 때우기 부탁(t_morak_quern)이 보인다"
+jt_morak_quern_ask.2,jangteo,jt_morak_quern_ask,모락,"고운 돌가루라도 있으면 물에 개어 금을 메우련만,\n이 장터엔 그런 게 없네.",,제안,
+jt_morak_quern_ask.3,jangteo,jt_morak_quern_ask,너구리,돌가루요? 돌너머 돌쇠 할배 작업장에 잔뜩 쌓여 있었어요.,,제안,
