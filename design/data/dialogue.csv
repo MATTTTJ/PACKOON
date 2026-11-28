@@ -3937,3 +3937,21 @@ stranger_credit.limit,전체,stranger_credit,화면,(이번 고을 손님 교환
 stranger_credit.select,전체,stranger_credit,손님,…,,제안,웹 engine/forms.js:469. 말하는이는 고른 손님
 stranger_debt_repaid.1,전체,stranger_debt_repaid,너구리,(장부에서 내 외상 줄이 지워졌다. 갚고 나니 어깨가 가볍다.),,제안,웹 engine/forms.js:493
 stranger_debt_repaid.diary,전체,stranger_debt_repaid,일기,수리부엉이 모습으로 진 외상을 갚았다. 장부의 내 줄이 지워졌다. 아빠도 남의 빚을 이렇게 지워 주었을까.,,제안,웹 engine/forms.js:492
+ys_nal_met_frag.1,yeongsan,ys_nal_met_frag,글조각,여기서 기다린 것도,,제안,"웹 regions/yeongsan/story.js:172 ({met} 자리) 원문(결정 D-1511, M9b 가 찾은 빠진 글)"
+ui_stranger.swap,전체,ui_stranger,화면,같은 품 맞바꾸기,,제안,"웹 engine/forms.js:460 원문(결정 D-1511, M9b 가 찾은 빠진 글)"
+ys_ui.next,yeongsan,ys_ui,화면,다음 ▸,,제안,"웹 regions/yeongsan/story.js:993 원문(결정 D-1511, M9b 가 찾은 빠진 글)"
+ys_ui.ask_name,yeongsan,ys_ui,화면,엄마가 부르는 내 이름,,제안,"웹 regions/yeongsan/story.js:1003 원문(결정 D-1511, M9b 가 찾은 빠진 글)"
+ys_ui.call,yeongsan,ys_ui,화면,부르기,,제안,"웹 regions/yeongsan/story.js:1005 원문(결정 D-1511, M9b 가 찾은 빠진 글)"
+ys_ui.summer_title,yeongsan,ys_ui,화면,그 여름,,제안,"웹 regions/yeongsan/cinematic.js:305 원문(결정 D-1511, M9b 가 찾은 빠진 글)"
+ys_ui.summer_sub,yeongsan,ys_ui,화면,두루미가 본 것,,제안,"웹 regions/yeongsan/cinematic.js:305 원문(결정 D-1511, M9b 가 찾은 빠진 글)"
+ys_ui.snowfall_title,yeongsan,ys_ui,화면,그 겨울,,제안,"웹 regions/yeongsan/cinematic.js:351 원문(결정 D-1511, M9b 가 찾은 빠진 글)"
+ys_ui.replay,yeongsan,ys_ui,화면,두루미가 본 것 다시 보기,,제안,"웹 regions/yeongsan/cinematic.js:441 원문(결정 D-1511, M9b 가 찾은 빠진 글)"
+ys_ui.end_kicker,yeongsan,ys_ui,화면,너구리 보부상 · 끝,,제안,"웹 regions/yeongsan/region.js:17 원문(결정 D-1511, M9b 가 찾은 빠진 글)"
+ys_ui.end_head,yeongsan,ys_ui,화면,봄,,제안,"웹 regions/yeongsan/region.js:17 원문(결정 D-1511, M9b 가 찾은 빠진 글)"
+ys_ui.enter_kicker,yeongsan,ys_ui,화면,마지막 산,,제안,"웹 regions/yeongsan/region.js:13 원문(결정 D-1511, M9b 가 찾은 빠진 글)"
+ys_ui.enter_head,yeongsan,ys_ui,화면,북쪽 영산,,제안,"웹 regions/yeongsan/region.js:13 원문(결정 D-1511, M9b 가 찾은 빠진 글)"
+ys_ui.enter_start,yeongsan,ys_ui,화면,영산으로 오르기,,제안,"웹 regions/yeongsan/region.js:13 원문(결정 D-1511, M9b 가 찾은 빠진 글)"
+ui_names.none,전체,ui_names,화면,댈 이름이 없다.,,제안,"웹 engine/battle-names.js:311 원문(결정 D-1511, M9b 가 찾은 빠진 글)"
+ui_names.book,전체,ui_names,화면,이름,,제안,"웹 engine/battle-names.js:428 원문(결정 D-1511, M9b 가 찾은 빠진 글)"
+ui_battle.calm_label,전체,ui_battle,화면,진정,,제안,"웹 regions/yeongsan/enemies.js:870 원문(결정 D-1511, M9b 가 찾은 빠진 글)"
+ui_battle.ledger_name,전체,ui_battle,화면,적패지,,제안,"웹 regions/yeongsan/enemies.js:522 원문(결정 D-1511, M9b 가 찾은 빠진 글)"

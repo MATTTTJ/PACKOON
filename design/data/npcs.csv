@@ -33,3 +33,10 @@ j_deungjan,jangteo,등잔발,,,,,,,,제안,웹 story.js:635
 j_haengsu,jangteo,말뚝 행수,,,,,,,,제안,웹 story.js:758
 j_jongjong,jangteo,종종이,,,,,,,,제안,웹 story.js:759
 y_lost_jige,yeongsan,빈 지게 할아버지,,,,호숫가 마을. 이름을 되찾으면 갑돌 할아버지,,,,제안,"웹 region.js:295 lost('y_lost_jige','빈 지게 할아버지','갑돌 할아버지'), 결정 D-1557"
+"y_lost_loom","yeongsan","물레 앞 아주머니","","","","길손","","","","제안","웹 region.js:281"
+"y_lost_kid","yeongsan","문간 아이","","","","길손","","","","제안","웹 region.js:304"
+"y_lost_bear","yeongsan","문간 곰 아주머니","","","","길손","","","","제안","웹 region.js:314"
+"y_bear_cub","yeongsan","아기 곰","","","","길손","","","","제안","웹 region.js:325"
+"y_nutcracker","yeongsan","잣까마귀","","","","길손","","","","제안","웹 story.js:1319"
+"y_otter_wait","yeongsan","낚시하는 수달","","","","길손","","","","제안","웹 story.js:1321"
+"y_magpie_farewell","yeongsan","늙은 까치","","","","길손","","","","제안","웹 story.js:1327"
