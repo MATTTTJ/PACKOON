@@ -2,3 +2,6 @@
 gal_powder_pedlar,가루 보부상,도담,galchamgol,제안,GDScript game_state.gd NICKNAMES 를 옮김(C++판)
 gal_quiet_steps,사뿐발 보부상,꺼병이,galchamgol,제안,GDScript game_state.gd NICKNAMES 를 옮김(C++판)
 gal_kkachibap,까치밥 보부상,늙은 까치,galchamgol,제안,GDScript game_state.gd NICKNAMES 를 옮김(C++판)
+dol_stone_hand,돌손,돌쇠 할배,dolneomeo,제안,GDScript game_state.gd NICKNAMES 를 옮김(C++판)
+dol_pack_friend,짐 동무,산토끼 짐꾼,dolneomeo,제안,GDScript game_state.gd NICKNAMES 를 옮김(C++판)
+dol_windbreak,바람막이,늙은 까치,dolneomeo,제안,GDScript game_state.gd NICKNAMES 를 옮김(C++판)
