@@ -12,3 +12,12 @@ t_dolsoe_eye,dolneomeo,dolsoe,t_dolsoe_eye,dolsoe_eye_ask,,,dolsoeEye,창,제안
 t_ppuri,dolneomeo,ppuri,t_ppuri,ppuri_first,,,ppuriPassed,창,제안,결정 D-1552
 t_musoe,galchamgol,musoe,t_musoe,musoe_battle_tool,,,musoeDone,대화,제안,"결정 D-1552: 무쇠의 시험을 마친 뒤 숯을 청한다. 교환 창이 아니라 대화 안 '건네기'로 건네지만 같은 QuestBook 판정을 쓴다. 시험 숯을 받은 판(musoeCoal, D-139)의 숯 2 는 C++판 이야기 작업에서 표로 정한다"
 t_musoe_poultice,galchamgol,toad,t_musoe_poultice,musoe_poultice_ask,root 1 until nalDone,musoe_poultice_keep,galPoultice,대화,제안,결정 D-1552: 무쇠 삼촌 다리 찜질(GDScript musoe.gd:137-165)을 부탁으로. 날쌘 숯값 몫 칡뿌리 하나를 남긴다
+t_yeotbang,jangteo,yeotbang,t_yeotbang,jt_yeot_first,,,yeotDone,창,제안,결정 D-1554. 솔방울을 청하는 줄 jt_yeot_first.2. 밤에 처음 만나면 jt_yeot_first_hush.2 에서 같은 부탁을 듣는다
+t_nal_jangteo,jangteo,nal,t_nal_jangteo,jt_nal_menu,,,nalJDone,창,제안,결정 D-1554. 값을 말하는 줄 jt_nal_menu.1(쌀가루 하나면 팥 하나…). 가루를 이미 들고 있어도 처음 한 번은 이 줄을 말한다(웹은 '빈손은 아니네?' 로 바꿔 값을 말하지 않았다)
+t_morak,jangteo,morak,t_morak,jt_morak_first,,,morakPowder,창,제안,결정 D-1554. 쌀가루 세 됫박을 청하는 줄 jt_morak_first.6
+t_bueong,jangteo,bueong,t_bueong,jt_bueong_first,,,bueongDone,창,제안,결정 D-1554. 팥시루떡을 청하는 줄 jt_bueong_first.4(밤). jt_bueong_first_plain.3 도 같은 부탁을 듣는다
+t_craft_market,jangteo,nal,t_craft_market,jt_nal_market,solbang 5 until yeotDone,jt_nal_market_keep,jxCraftMarket,창,제안,결정 D-1554. 솔방울 셋을 청하는 줄 jt_nal_market.3. 엿방울 몫 솔방울 다섯은 남긴다(웹 D-147 을 D-1552 로 바꿈)
+t_morak_quern,jangteo,morak,t_morak_quern,jt_morak_quern_ask,,,morakQuern,창,제안,결정 D-1555. 웹에는 돌가루를 청하는 줄이 없었다. 김 올리기를 마친 뒤 모락이 깨진 떡집 맷돌 걱정을 하는 새 장면(jt_morak_quern_ask)에서 듣는다
+t_yeotbang_horn,jangteo,yeotbang,t_yeotbang_horn,jt_yeot_junk_ask,,,yeotHorn,창,제안,결정 D-1554. 얼음 뿔을 꺼내 보인 뒤(jt_yeot_junk_horn) jt_yeot_junk_ask.1 에서 듣는다. 갓과 따로 듣는다(웹은 한 진행값으로 둘을 같이 열었다)
+t_yeotbang_gat,jangteo,yeotbang,t_yeotbang_gat,jt_yeot_junk_ask,,,yeotGat,창,제안,결정 D-1554. 검은 갓을 꺼내 보인 뒤(jt_yeot_junk_gat) jt_yeot_junk_ask.1 에서 듣는다. 뿔을 먼저 보였어도 갓을 보일 때 다시 묻는다
+t_jangteo_meju,jangteo,j_gukbap_cook,t_jangteo_meju,jt_gukbap_first,,,jxGukbapDone,대화,제안,결정 D-1556. 메주를 청하는 줄 jt_gukbap_first.9(그럼 하나 쑤어다 주련?). 웹 region.js 의 길손 부탁을 표로 옮겼다. 대화 안에서 건넨다
