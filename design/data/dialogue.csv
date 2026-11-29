@@ -3955,3 +3955,10 @@ ui_names.none,전체,ui_names,화면,댈 이름이 없다.,,제안,"웹 engine/b
 ui_names.book,전체,ui_names,화면,이름,,제안,"웹 engine/battle-names.js:428 원문(결정 D-1511, M9b 가 찾은 빠진 글)"
 ui_battle.calm_label,전체,ui_battle,화면,진정,,제안,"웹 regions/yeongsan/enemies.js:870 원문(결정 D-1511, M9b 가 찾은 빠진 글)"
 ui_battle.ledger_name,전체,ui_battle,화면,적패지,,제안,"웹 regions/yeongsan/enemies.js:522 원문(결정 D-1511, M9b 가 찾은 빠진 글)"
+ui_field.pickup,전체,ui_field,화면,%s 줍기,,제안,F:/Proto_Games/Packoon/scenes/field/field.gd:2072
+ui_field.enter,전체,ui_field,화면,들어가기,,제안,F:/Proto_Games/Packoon/scenes/field/field.gd:2047
+ui_field.blocked,전체,ui_field,화면,아직 닫힌 길,,제안,F:/Proto_Games/Packoon/scenes/field/field.gd:2048
+ui_field.vista,전체,ui_field,화면,바라보기,,제안,F:/Proto_Games/Packoon/scenes/field/field.gd:2050
+ui_field.stamp,전체,ui_field,화면,희미한 자국 살펴보기,,제안,F:/Proto_Games/Packoon/scenes/field/field.gd:2052
+ui_field.examine,전체,ui_field,화면,조사하기,,제안,F:/Proto_Games/Packoon/scenes/field/field.gd:2054
+ui_field.talk_suffix,전체,ui_field,화면,에게 말 걸기,,제안,F:/Proto_Games/Packoon/scenes/field/field.gd:2058
