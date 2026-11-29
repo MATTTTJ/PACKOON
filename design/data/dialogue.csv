@@ -3955,3 +3955,12 @@ ui_field.vista,전체,ui_field,화면,바라보기,,제안,F:/Proto_Games/Packoo
 ui_field.stamp,전체,ui_field,화면,희미한 자국 살펴보기,,제안,F:/Proto_Games/Packoon/scenes/field/field.gd:2052
 ui_field.examine,전체,ui_field,화면,조사하기,,제안,F:/Proto_Games/Packoon/scenes/field/field.gd:2054
 ui_field.talk_suffix,전체,ui_field,화면,에게 말 걸기,,제안,F:/Proto_Games/Packoon/scenes/field/field.gd:2058
+ui_dev.full_kit,전체,ui_dev,화면,둔갑 넷·곡괭이·벼린 낫 갖추고,,확정,GDScript dev_panel.gd / field.gd
+ui_dev.battle_finished,전체,ui_dev,화면,연습 전투를 마쳤습니다. 싸우기 직전으로 돌아왔습니다,,확정,GDScript dev_panel.gd / field.gd
+ui_dev.restart_confirm,전체,ui_dev,화면,(F9 를 한 번 더 누르면 저장을 지우고 처음부터 합니다),,확정,GDScript dev_panel.gd / field.gd
+ui_dev.held_tool,전체,ui_dev,화면,(시험) 든 연장: %s,,확정,GDScript dev_panel.gd / field.gd
+ui_dev.sickle,전체,ui_dev,화면,아빠 낫,,확정,GDScript dev_panel.gd / field.gd
+ui_dev.pickaxe,전체,ui_dev,화면,곡괭이,,확정,GDScript dev_panel.gd / field.gd
+ui_dev.save_busy,전체,ui_dev,화면,(지금은 저장할 수 없습니다),,확정,GDScript dev_panel.gd / field.gd
+ui_dev.saved,전체,ui_dev,화면,(저장했습니다),,확정,GDScript dev_panel.gd / field.gd
+ui_dev.save_failed,전체,ui_dev,화면,(저장하지 못했습니다),,확정,GDScript dev_panel.gd / field.gd
