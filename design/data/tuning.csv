@@ -348,3 +348,5 @@ quern_inlay_rgb,맷돌,맷돌 그림 inlay_rgb,12576480,px 또는 RGB,D-1570: �
 quern_lesson_size,맷돌,맷돌 수업 그림틀 크기,160,px,D-1570: 대화 아래 회전 그림 크기,제안
 advance_hint_inset_x,ui_kit,E 키캡 오른쪽 여백,20,px,D-1565: 대화와 경치 창의 E 키캡 여백,제안
 advance_hint_inset_y,ui_kit,E 키캡 아래쪽 여백,10,px,D-1565: 대화와 경치 창의 E 키캡 여백,제안
+field_talk_gap,필드 대화,대화 중 인물 사이 여백,4,필드 px,D-1579: NPC와 주인공의 반너비 합에 더하는 여백. 그림 픽셀은 ArtKit.unit으로 필드 좌표로 환산한다.,확정
+field_talk_move_seconds,필드 대화,대화 자리 이동 시간,0.16,초,D-1579: 걷기 동작으로 이동하며 이차 감속을 적용하고 입력을 잠근다.,확정
