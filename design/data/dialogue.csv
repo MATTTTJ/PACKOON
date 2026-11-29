@@ -2889,17 +2889,12 @@ kku_mud_ask.1,dolneomeo,kku_mud_ask,꾸벅이,하암… 둥지 틈으로… 찬�
 kku_mud_ask.2,dolneomeo,kku_mud_ask,꾸벅이,진흙이라도… 바르면 좋을 텐데… 쿨…,,제안,
 kku_mud_ask.3,dolneomeo,kku_mud_ask,너구리,진흙이 생기면 가져다줄게.,,제안,
 dolsoe_eye_ask.1,dolneomeo,dolsoe_eye_ask,돌쇠 할배,뿔영감 말로는 성황당 돌무더기가 무너졌다더구나.,,제안,결정 D-1552 C++판: 차를 드리고, 골렘 핵을 깨 이긴 뒤(눈돌이 빠진 길) 할배에게 말을 걸면 한 번. 뿔영감이 길을 살피러 올라가 본 일(ppuri_broken)을 할배가 전해 들었다. 들은 뒤 교환 창에 눈돌 부탁(t_dolsoe_eye)이 보인다
-dolsoe_eye_ask.2,dolneomeo,dolsoe_eye_ask,돌쇠 할배,"그런데 눈돌 하나가 빠졌다지. 이끼 낀 동그란 돌이다.
-내 눈으로는 찾기가 어렵구나. 보거든 가져다다오.",,제안,할배는 돌무더기를 쌓고 돌봐 온 석수라 눈돌 생김을 안다
+dolsoe_eye_ask.2,dolneomeo,dolsoe_eye_ask,돌쇠 할배,그런데 눈돌 하나가 빠졌다지. 이끼 낀 동그란 돌이다.\n내 눈으로는 찾기가 어렵구나. 보거든 가져다다오.,,제안,할배는 돌무더기를 쌓고 돌봐 온 석수라 눈돌 생김을 안다
 dolsoe_eye_ask.3,dolneomeo,dolsoe_eye_ask,너구리,찾아볼게요.,,제안,
-gal_path_blocked_sickle.1,galchamgol,gal_path_blocked_sickle,속말,"칡이 금줄을 타고 길까지 늘어졌네.
-낫으로 걷어 내자.",,제안,C++판: GDScript galchamgol_field.gd:22 blocked_say 글 그대로(낫을 들었을 때)
-gal_path_blocked_dad.1,galchamgol,gal_path_blocked_dad,속말,"칡이 금줄 길을 덮었어. 곡괭이로는 안 끊겨.
-삼촌한테 아빠 낫을 받아야겠어.",,제안,C++판: galchamgol_field.gd:24 (단서 m1 을 안 뒤)
-gal_path_blocked_forge.1,galchamgol,gal_path_blocked_forge,속말,"칡이 금줄 길을 덮었어. 곡괭이로는 안 끊겨.
-대장간 무쇠 삼촌한테 날 선 연장이 있댔지.",,제안,C++판: galchamgol_field.gd:26 (도담 교환 뒤)
-gal_path_blocked_plain.1,galchamgol,gal_path_blocked_plain,속말,"칡덩굴이 금줄 길을 막았네.
-날 선 연장이 있어야겠어.",,제안,C++판: galchamgol_field.gd:27
+gal_path_blocked_sickle.1,galchamgol,gal_path_blocked_sickle,속말,칡이 금줄을 타고 길까지 늘어졌네.\n낫으로 걷어 내자.,,제안,C++판: GDScript galchamgol_field.gd:22 blocked_say 글 그대로(낫을 들었을 때)
+gal_path_blocked_dad.1,galchamgol,gal_path_blocked_dad,속말,칡이 금줄 길을 덮었어. 곡괭이로는 안 끊겨.\n삼촌한테 아빠 낫을 받아야겠어.,,제안,C++판: galchamgol_field.gd:24 (단서 m1 을 안 뒤)
+gal_path_blocked_forge.1,galchamgol,gal_path_blocked_forge,속말,칡이 금줄 길을 덮었어. 곡괭이로는 안 끊겨.\n대장간 무쇠 삼촌한테 날 선 연장이 있댔지.,,제안,C++판: galchamgol_field.gd:26 (도담 교환 뒤)
+gal_path_blocked_plain.1,galchamgol,gal_path_blocked_plain,속말,칡덩굴이 금줄 길을 막았네.\n날 선 연장이 있어야겠어.,,제안,C++판: galchamgol_field.gd:27
 gal_barrier_wrong_tool.1,galchamgol,gal_barrier_wrong_tool,속말,곡괭이로는 안 끊겨. 날 선 연장이 있어야겠다.,,제안,C++판: galchamgol_field.gd:48 (낫 없이 금줄 칡을 칠 때)
 gal_barrier_cut.1,galchamgol,gal_barrier_cut,속말,끊었다! 길이 열렸어.,,제안,C++판: galchamgol_field.gd:55 (금줄 칡을 끊었을 때)
 ui_bag.help,전체,ui_bag,화면,   방향키 고르기   E 먹기·넣기   C 가공대   F 먹기   I·Esc 닫기,,확정,GDScript bag_window.gd:206
@@ -3926,10 +3921,8 @@ ys_talk_l14.2,yeongsan,ys_talk_l14,살금이,먹을 게 없어서… 줄 건 없
 ys_talk_l17.1,yeongsan,ys_talk_l17,너구리,(살금이가 귀를 세우고 바위 뒤로 뒷걸음질 친다.),,제안,regions/yeongsan/strangers.js:17; guards: form==='owl'
 ys_strangers.2,yeongsan,ys_strangers,날쌘,이 높은 데까지 손님이라니.\n산 위 물건은 값이 비싸.,,제안,regions/yeongsan/strangers.js:21
 ys_talk_l24.diary,yeongsan,ys_talk_l24,일기,"영산에서도 날쌘은 손님에게 두 배를 불렀다. 단풍골부터 여기까지, 나한테만은 값을 부풀리지 않았다.",,제안,regions/yeongsan/strangers.js:24; guards: strangerOnce('ys_nal_price')
-ys_salg_feather_ask.1,yeongsan,ys_salg_feather_ask,살금이,"그놈이 북쪽 비탈로 걸어가는 걸 봤어.
-이제 안 돌아오겠지?",,제안,"결정 D-1558 C++판: 어둑차사가 떠난 뒤(salgDone), 아이가 언 까마귀 깃을 지니고 살금이에게 말을 걸면 한 번. 들은 뒤 교환 창에 깃 부탁(t_salgeumi_scale)이 보인다. 살금이는 비탈에서 그것이 걸어가는 걸 봤다(D-1181)"
-ys_salg_feather_ask.2,yeongsan,ys_salg_feather_ask,살금이,"어, 보따리에 삐죽 나온 거, 그놈 깃이지?
-녹지도 않고 서리가 앉았네.",,제안,
+ys_salg_feather_ask.1,yeongsan,ys_salg_feather_ask,살금이,그놈이 북쪽 비탈로 걸어가는 걸 봤어.\n이제 안 돌아오겠지?,,제안,"결정 D-1558 C++판: 어둑차사가 떠난 뒤(salgDone), 아이가 언 까마귀 깃을 지니고 살금이에게 말을 걸면 한 번. 들은 뒤 교환 창에 깃 부탁(t_salgeumi_scale)이 보인다. 살금이는 비탈에서 그것이 걸어가는 걸 봤다(D-1181)"
+ys_salg_feather_ask.2,yeongsan,ys_salg_feather_ask,살금이,"어, 보따리에 삐죽 나온 거, 그놈 깃이지?\n녹지도 않고 서리가 앉았네.",,제안,
 ys_salg_feather_ask.3,yeongsan,ys_salg_feather_ask,살금이,그거 나한테 줄래? 마가목 열매 두 알 줄게.,,제안,
 stranger_credit.take,전체,stranger_credit,화면,외상으로 받는다,,제안,웹 engine/forms.js:461. 결정 D-1511 (M8b)
 stranger_credit.repay,전체,stranger_credit,화면,외상을 갚는다,,제안,웹 engine/forms.js:458
