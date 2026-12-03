@@ -323,34 +323,11 @@ field_item_outline_rgb,ui_kit,D-1561: 외곽선 색 #fff0cc,16773324,RGB,D-1561:
 field_mistletoe_scale,ui_kit,D-1566: 겨우살이 기존 그림 대비 배율,0.5,배,D-1566: 겨우살이 기존 그림 대비 배율,제안
 field_chick_mother_gap,필드 인물,D-1563: 어미 왼쪽에서 기다리는 간격,12,px,D-1563: 어미 왼쪽에서 기다리는 간격,제안
 look_marker_height,필드 UI,D-1568: 조사 좌표 위 표식 간격,54,화면 px,D-1568: 조사 좌표 위 표식 간격,제안
-quern_turn_seconds,맷돌,D-1570: 수업에서 한 바퀴 도는 시간,2,초,D-1570: 수업에서 한 바퀴 도는 시간,제안
 musoe_shockwave_scale,전투 효과,D-1573: 충격파 표시 배율,0.6666666666666666,배,D-1573: 충격파 표시 배율,제안
 kudzu_impact_shake_frames,전투 효과,D-1574: 칡뿌리 충격의 짧은 흔들림,10,프레임,D-1574: 칡뿌리 충격의 짧은 흔들림,제안
 kudzu_impact_fx_seconds,전투 효과,D-1574: 무거운 충격 잔상,0.3,초,D-1574: 무거운 충격 잔상,제안
 golem_snowball_count_scale,돌 골렘,D-1575: 눈덩이 투척 수 배율,0.7,배,D-1575: 눈덩이 투척 수 배율,제안
 golem_aftermath_alpha,전투 효과,D-1577: 골렘 공격 후 효과 불투명도,0.45,배,D-1577: 골렘 공격 후 효과 불투명도,제안
-quern_canvas,맷돌,맷돌 그림 canvas,40,px 또는 RGB,D-1570: 웹 craft.js의 옆에서 본 맷돌 좌표와 색,제안
-quern_base_x,맷돌,맷돌 그림 base_x,6,px 또는 RGB,D-1570: 웹 craft.js의 옆에서 본 맷돌 좌표와 색,제안
-quern_base_y,맷돌,맷돌 그림 base_y,24,px 또는 RGB,D-1570: 웹 craft.js의 옆에서 본 맷돌 좌표와 색,제안
-quern_base_w,맷돌,맷돌 그림 base_w,28,px 또는 RGB,D-1570: 웹 craft.js의 옆에서 본 맷돌 좌표와 색,제안
-quern_base_h,맷돌,맷돌 그림 base_h,5,px 또는 RGB,D-1570: 웹 craft.js의 옆에서 본 맷돌 좌표와 색,제안
-quern_top_x,맷돌,맷돌 그림 top_x,8,px 또는 RGB,D-1570: 웹 craft.js의 옆에서 본 맷돌 좌표와 색,제안
-quern_top_y,맷돌,맷돌 그림 top_y,18,px 또는 RGB,D-1570: 웹 craft.js의 옆에서 본 맷돌 좌표와 색,제안
-quern_top_w,맷돌,맷돌 그림 top_w,24,px 또는 RGB,D-1570: 웹 craft.js의 옆에서 본 맷돌 좌표와 색,제안
-quern_top_h,맷돌,맷돌 그림 top_h,6,px 또는 RGB,D-1570: 웹 craft.js의 옆에서 본 맷돌 좌표와 색,제안
-quern_center_x,맷돌,맷돌 그림 center_x,20,px 또는 RGB,D-1570: 웹 craft.js의 옆에서 본 맷돌 좌표와 색,제안
-quern_radius,맷돌,맷돌 그림 radius,9,px 또는 RGB,D-1570: 웹 craft.js의 옆에서 본 맷돌 좌표와 색,제안
-quern_handle_y,맷돌,맷돌 그림 handle_y,9,px 또는 RGB,D-1570: 웹 craft.js의 옆에서 본 맷돌 좌표와 색,제안
-quern_handle_w,맷돌,맷돌 그림 handle_w,2,px 또는 RGB,D-1570: 웹 craft.js의 옆에서 본 맷돌 좌표와 색,제안
-quern_handle_h,맷돌,맷돌 그림 handle_h,10,px 또는 RGB,D-1570: 웹 craft.js의 옆에서 본 맷돌 좌표와 색,제안
-quern_motifs,맷돌,맷돌 그림 motifs,3,px 또는 RGB,D-1570: 웹 craft.js의 옆에서 본 맷돌 좌표와 색,제안
-quern_motif_y,맷돌,맷돌 그림 motif_y,21,px 또는 RGB,D-1570: 웹 craft.js의 옆에서 본 맷돌 좌표와 색,제안
-quern_base_rgb,맷돌,맷돌 그림 base_rgb,9210500,px 또는 RGB,D-1570: 웹 craft.js의 옆에서 본 맷돌 좌표와 색,제안
-quern_top_rgb,맷돌,맷돌 그림 top_rgb,10723738,px 또는 RGB,D-1570: 웹 craft.js의 옆에서 본 맷돌 좌표와 색,제안
-quern_handle_rgb,맷돌,맷돌 그림 handle_rgb,7029795,px 또는 RGB,D-1570: 웹 craft.js의 옆에서 본 맷돌 좌표와 색,제안
-quern_rim_rgb,맷돌,맷돌 그림 rim_rgb,12894907,px 또는 RGB,D-1570: 웹 craft.js의 옆에서 본 맷돌 좌표와 색,제안
-quern_inlay_rgb,맷돌,맷돌 그림 inlay_rgb,12576480,px 또는 RGB,D-1570: 웹 craft.js의 옆에서 본 맷돌 좌표와 색,제안
-quern_lesson_size,맷돌,맷돌 수업 그림틀 크기,160,px,D-1570: 대화 아래 회전 그림 크기,제안
 advance_hint_inset_x,ui_kit,E 키캡 오른쪽 여백,20,px,D-1565: 대화와 경치 창의 E 키캡 여백,제안
 advance_hint_inset_y,ui_kit,E 키캡 아래쪽 여백,10,px,D-1565: 대화와 경치 창의 E 키캡 여백,제안
 field_talk_gap,필드 대화,대화 중 인물 사이 여백,4,필드 px,D-1579: NPC와 주인공의 반너비 합에 더하는 여백. 그림 픽셀은 ArtKit.unit으로 필드 좌표로 환산한다.,확정

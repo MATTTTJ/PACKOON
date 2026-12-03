@@ -862,7 +862,7 @@ D-1566,ui_kit,겨우살이는 기존 바닥 그림의 절반 크기로 가져온
 D-1567,필드 도장,참나무 옹이 손도장 그림은 조사 좌표 바로 위에 아랫변을 맞춰 발판에 가려지지 않게 놓는다. 나무 소품의 밑동 기준으로 따로 배치하지 않는다.,채택,대장 피드백 PR129 (2026-11-28·29),core/src/view/scene.cpp,PackoonCpp docs/FB129_REPORT.md,해당 결정 표시의 변경을 되돌린다
 D-1568,필드 UI,바라보기와 살펴보기 표식은 각 상호작용 좌표에서 같은 높이만큼 위에 놓는다. 높이는 tuning.csv에서 읽는다.,채택,대장 피드백 PR129 (2026-11-28·29),core/src/ui_model/look_markers.cpp,PackoonCpp docs/FB129_REPORT.md,해당 결정 표시의 변경을 되돌린다
 D-1569,필드 UI,바라보기는 이미 본 곳도 매번 경치와 속말을 보여 준다. 수첩 기록은 처음에만 추가한다.,채택,대장 피드백 PR129 (2026-11-28·29),core/src/regions/dolneomeo/field_story.cpp,PackoonCpp docs/FB129_REPORT.md,해당 결정 표시의 변경을 되돌린다
-D-1570,맷돌,맷돌 가공과 돌쇠의 맷돌 수업에서 윗돌 손잡이와 무늬가 실시간으로 회전한다. 아랫돌은 고정한다. 웹 가공 장면을 참고하며 회전 시간은 tuning.csv에서 읽는다.,채택,대장 피드백 PR129 (2026-11-28·29),core/src/view/quern.cpp,PackoonCpp docs/FB129_REPORT.md,해당 결정 표시의 변경을 되돌린다
+D-1570,맷돌,가공 창의 맷돌·절구·시루와 돌쇠 수업 그림 279는 craft_anim의 전체 캔버스 프레임과 장마다_ms를 사용한다. 맷돌은 16장·75ms로 위에서 보아 반시계 방향으로 돈다. 그림 279는 202×139이며 시루에는 기존 steam 효과를 쓴다. 사각형 맷돌 그림과 사용하지 않는 quern_* 도형·색 조정값을 폐기한다.,채택,대장 피드백 PR129 (2026-11-28·29),gdext/src/art_animation.cpp; tools/art/import_craft.py,docs/PR129_ART_REPORT.md,해당 결정 표시의 변경을 되돌린다
 D-1571,대화,돌쇠에게 맷돌을 배운 뒤에는 하던 이야기 계속하기 선택지를 빼고 아직 남은 구체적인 화제를 보여 준다. 기존 화제와 대사 및 선택지 id는 보존한다.,채택,대장 피드백 PR129 (2026-11-28·29),core/src/regions/dolneomeo/dolsoe.cpp,PackoonCpp docs/FB129_REPORT.md,해당 결정 표시의 변경을 되돌린다
 D-1572,지도,화면에서 본 살펴보기 지점을 지도에 이름으로 표시한다. 이름은 기존 지점 label을 사용하며 소원 천도 포함한다.,채택,대장 피드백 PR129 (2026-11-28·29),core/src/ui_model/atlas.cpp,PackoonCpp docs/FB129_REPORT.md,해당 결정 표시의 변경을 되돌린다
 D-1573,전투 효과,무쇠가 내려친 뒤의 충격파를 기존 크기의 3분의 2로 표시한다. 공격 판정과 시간은 바꾸지 않는다. differs by decision D-1573.,채택,대장 피드백 PR129 (2026-11-28·29),gdext/src/battle_view.cpp,PackoonCpp docs/FB129_REPORT.md,해당 결정 표시의 변경을 되돌린다
