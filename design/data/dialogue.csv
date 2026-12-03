@@ -3964,3 +3964,6 @@ ui_dev.pickaxe,전체,ui_dev,화면,곡괭이,,확정,GDScript dev_panel.gd / fi
 ui_dev.save_busy,전체,ui_dev,화면,(지금은 저장할 수 없습니다),,확정,GDScript dev_panel.gd / field.gd
 ui_dev.saved,전체,ui_dev,화면,(저장했습니다),,확정,GDScript dev_panel.gd / field.gd
 ui_dev.save_failed,전체,ui_dev,화면,(저장하지 못했습니다),,확정,GDScript dev_panel.gd / field.gd
+ui_settings.text_size,전체,ui_settings,화면,글자 크기 · {size},,제안,결정 D-1584 일시정지 창의 글자 크기 줄
+ui_settings.normal,전체,ui_settings,화면,보통,,제안,결정 D-1584 글자 크기 16
+ui_settings.large,전체,ui_settings,화면,크게,,제안,결정 D-1584 글자 크기 32
